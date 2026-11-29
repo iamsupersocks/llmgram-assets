@@ -1,0 +1,101 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-ac3c09287c3b",
+  "name": "Fontvela Icons 1.1.0 (587 free thin line icons, GPLv2+)",
+  "summary": "587 hand-drawn thin line icons on a 24px grid in 23 categories, usable as an icon-font-style CSS class, SVG sprite, single SVG files or a WordPress plugin (block, Elementor tab, shortcode). Four stroke weights (1 / 1.25 / 1.5 / 2 px). Free and open source; a paid Pro tier adds extra styles and icons.",
+  "category": "icons-ui",
+  "tags": [
+    "icons",
+    "svg",
+    "line-icons",
+    "css",
+    "wordpress",
+    "elementor",
+    "gpl"
+  ],
+  "publisher": {
+    "name": "FEKBD",
+    "url": "https://fekbd.com/"
+  },
+  "resource_url": "https://fontvela.com/icons/",
+  "download_url": "https://fontvela.com/download/",
+  "access": {
+    "model": "open-source",
+    "license": "GPL-2.0-or-later",
+    "license_url": "https://fontvela.com/download/",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0; optional Fontvela Pro (paid) adds 1,000 Ultra Thin icons, duotone/gradient, animations",
+    "notes": "README: free for personal and commercial projects, including templates you sell. GPL copyleft applies to redistributing the icon files themselves."
+  },
+  "procedure": [
+    "Go to fontvela.com/download",
+    "Download fontvela-html-1.1.0.zip (HTML/CSS/SVG package) or fontvela-1.1.0.zip (WordPress plugin)",
+    "Copy the css folder and link one stylesheet, then use <i class=\"fv fv-home\"></i>; or use the SVG sprite / single SVGs",
+    "Or link https://fontvela.com/v1/css/fontvela.css directly"
+  ],
+  "stats": {
+    "count": "587 icons, 23 categories",
+    "size": "HTML package 355 KB (598 files)",
+    "formats": [
+      "SVG",
+      "CSS",
+      "JSON"
+    ],
+    "cadence": "1.0.0 and 1.1.0 both released 2026-11-28"
+  },
+  "source": {
+    "url": "https://x.com/fekbd_com/status/2126924802275635609",
+    "author": "@fekbd_com",
+    "published_at": "2026-11-29T06:22:43Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 66,
+    "why": "Primary publisher post; complete free set downloadable without account, clear GPLv2+ terms with commercial use stated. Brand-new project from a small studio with a Pro upsell; general web/UI icons rather than game-specific."
+  },
+  "image": {
+    "url": "https://fontvela.com/assets/img/og.png",
+    "alt": "Fontvela banner 'Icons, light as a sail.' with a grid of thin line icons (camera, heart, rocket, plane, gift, bike, book)",
+    "credit": "FEKBD / Fontvela"
+  },
+  "verification": {
+    "checked_at": "2026-11-29T08:30:56Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 149471 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-11-29T08:30:56Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-11-29T08:30:56Z",
+  "history": [
+    {
+      "operation_id": "a81686a2-42f7-48f1-9ee4-33290596bf49",
+      "action": "submit",
+      "at": "2026-11-29T08:30:56Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "73dc33284f93f36736e54fc8747c18f43c8a84afc6b6b8063f5446fb56f6a9b4",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
