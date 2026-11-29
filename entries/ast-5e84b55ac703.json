@@ -1,0 +1,107 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-5e84b55ac703",
+  "name": "TRELLIS Studio 3.15.4 (local image-to-3D, PBR, rigging & export studio)",
+  "summary": "Free MIT-licensed Windows desktop/server app built around Microsoft TRELLIS.2 and UniRig: image-to-3D generation with PBR textures, mesh cleanup and LODs, humanoid/creature auto-rigging, 84 authored humanoid motions, optional Kimodo/UniMate text-to-motion, and export to Blender, Unity and Unreal. Runs on your own GPU, no cloud or subscription; also exposes a REST API and MCP.",
+  "category": "tools",
+  "tags": [
+    "image-to-3d",
+    "trellis",
+    "unirig",
+    "rigging",
+    "pbr",
+    "local",
+    "windows",
+    "unity",
+    "unreal",
+    "blender",
+    "mcp"
+  ],
+  "publisher": {
+    "name": "yoslo59",
+    "url": "https://github.com/yoslo59"
+  },
+  "resource_url": "https://github.com/yoslo59/TRELLIS-Studio",
+  "download_url": "https://github.com/yoslo59/TRELLIS-Studio/releases/latest",
+  "access": {
+    "model": "open-source",
+    "license": "MIT (Studio code); bundled models under their own licenses",
+    "license_url": "https://github.com/yoslo59/TRELLIS-Studio/blob/main/LICENSE",
+    "commercial_use": "restricted",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Studio code MIT. Optional parts carry other terms: UniMate checkpoint CC BY-NC 4.0, UltraTex non-commercial (FLUX.2 Klein 9B terms), DINOv3 license must be accepted. Unsigned Windows installer (verify SHA256SUMS)."
+  },
+  "procedure": [
+    "Open the GitHub releases page and download TRELLIS-Studio-3.15.4-Setup-x64.exe plus SHA256SUMS.txt",
+    "Verify the hash, run the setup and choose Desktop (single user) or Server edition",
+    "In Setup, pick TRELLIS.2 image-to-3D and use 'Check this PC' to validate GPU, driver and disk space; optional components (UniRig, Kimodo, UniMate, Pixal3D) install via WSL2",
+    "Alternatively download the source ZIP and run 'Install TRELLIS Studio.cmd' then 'Open TRELLIS.cmd'"
+  ],
+  "stats": {
+    "count": "",
+    "size": "Installer 19.8 MB (models downloaded during setup)",
+    "formats": [
+      "GLB",
+      "FBX",
+      "OBJ",
+      "PNG",
+      "WebP"
+    ],
+    "cadence": "Frequent releases (3.15.2 to 3.15.4 in 4 days)"
+  },
+  "source": {
+    "url": "https://x.com/yoslo/status/2126819322785910801",
+    "author": "@yoslo",
+    "published_at": "2026-11-28T23:23:35Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 74,
+    "why": "Primary author post; actively developed MIT studio (106 stars) wrapping TRELLIS.2 + UniRig into a full local asset pipeline with engine export. Windows/NVIDIA only and several optional components are non-commercial, hence restricted."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/yoslo59/TRELLIS-Studio/main/docs/screenshots/studio-showcase.jpg",
+    "alt": "TRELLIS Studio model showcase: three textured characters, a police building, an armored van and a radio workstation prop",
+    "credit": "yoslo59 / TRELLIS Studio README"
+  },
+  "verification": {
+    "checked_at": "2026-11-29T08:30:48Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 221385 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-11-29T08:30:48Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-11-29T08:30:48Z",
+  "history": [
+    {
+      "operation_id": "4362b4f0-5967-43e9-a9a3-268d95991c4e",
+      "action": "submit",
+      "at": "2026-11-29T08:30:48Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "8eb9a3cc2bd7b626e5c7a15b5d458ed861c3d3707224cf72ee15ce8e3cee72bd",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
