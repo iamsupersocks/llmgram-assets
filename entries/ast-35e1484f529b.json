@@ -69,7 +69,7 @@
     "credit": "RoMo Hands project page"
   },
   "verification": {
-    "checked_at": "2026-11-29T08:31:05Z",
+    "checked_at": "2026-11-29T08:31:20Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -89,12 +89,12 @@
       "detail": "image/png, 516360 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-11-29T08:31:05Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-11-29T08:31:05Z",
+  "updated_at": "2026-11-29T08:31:20Z",
   "history": [
     {
       "operation_id": "a42ecf1a-cd70-4f89-a5bf-1ce27c657e11",
@@ -104,6 +104,15 @@
       "payload_sha256": "cf59465fb614362e4ed6e87cef22ea05de9989ba1967347e611ff75dfc4ac958",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "0807fb61-dc5b-4e2d-a68f-c6d642ff3c42",
+      "action": "update",
+      "at": "2026-11-29T08:31:20Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "118785212e1154ff448fc60427ebd99160de9bce2847410b4235455225c09c56",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
