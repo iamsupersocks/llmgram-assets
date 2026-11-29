@@ -1,0 +1,109 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-35e1484f529b",
+  "name": "RoMo Hands (542K text-to-hand-motion dataset, NeurIPS 2026)",
+  "summary": "Large-scale bimanual hand-motion dataset from Roblox, ANU and Rutgers: ~541,929 in-the-wild MANO sequences (884 h, 95.5M frames at 30 fps) with five caption levels from action tag to detailed finger-articulation description, a 393-D bimanual representation and a benchmark for diffusion, masked-token and autoregressive generators. Useful for training/evaluating text-to-hand animation.",
+  "category": "datasets",
+  "tags": [
+    "hand-motion",
+    "mocap",
+    "text-to-motion",
+    "mano",
+    "bimanual",
+    "dataset",
+    "roblox",
+    "neurips-2026"
+  ],
+  "publisher": {
+    "name": "Roblox Research (with ANU, Rutgers)",
+    "url": "https://romodataset.github.io/"
+  },
+  "resource_url": "https://romodataset.github.io/romo-hands/",
+  "download_url": "https://huggingface.co/datasets/RoMoDataset/RoMo-Hands",
+  "access": {
+    "model": "research-only",
+    "license": "CC-BY-NC-4.0 (+ MANO license)",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "commercial_use": "no",
+    "signup_required": true,
+    "price": "$0",
+    "notes": "Gated on Hugging Face (auto-approval): HF account, affiliation and a non-commercial research checkbox required; must also comply with separate MANO license terms."
+  },
+  "procedure": [
+    "Open the Hugging Face dataset page RoMoDataset/RoMo-Hands and sign in",
+    "Fill the access form (affiliation, confirm non-commercial research use) and accept CC BY-NC 4.0 + MANO terms",
+    "Download the litdata chunks, splits and Mean/Std files (about 151 GB total)",
+    "Use the RoMo motion-toolbox on GitHub to load and visualise sequences; the project page also offers a 33 MB supplementary zip"
+  ],
+  "stats": {
+    "count": "541,929 sequences, 884 h, 95.5M frames",
+    "size": "~151 GB on Hugging Face",
+    "formats": [
+      "litdata .bin",
+      "npy",
+      "txt"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/cutetoxicguy/status/2126858688585662723",
+    "author": "@cutetoxicguy",
+    "published_at": "2026-11-29T02:00:01Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://huggingface.co/datasets/RoMoDataset/RoMo-Hands",
+      "author": "RoMoDataset",
+      "published_at": null,
+      "kind": "huggingface"
+    }
+  ],
+  "verdict": {
+    "score": 68,
+    "why": "Real, large and well-documented hand-motion dataset with primary project page and HF repo; fills a gap (finger-level motion). Non-commercial research only and gated, so limited for production use."
+  },
+  "image": {
+    "url": "https://romodataset.github.io/romo-hands/static/teaser.png",
+    "alt": "RoMo Hands teaser: circular chart of 54 categories, 2,050 sub-categories, 541K+ clips and 884+ hours with example captioned hand motions",
+    "credit": "RoMo Hands project page"
+  },
+  "verification": {
+    "checked_at": "2026-11-29T08:31:05Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 516360 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-11-29T08:31:05Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-11-29T08:31:05Z",
+  "history": [
+    {
+      "operation_id": "a42ecf1a-cd70-4f89-a5bf-1ce27c657e11",
+      "action": "submit",
+      "at": "2026-11-29T08:31:05Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "cf59465fb614362e4ed6e87cef22ea05de9989ba1967347e611ff75dfc4ac958",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
