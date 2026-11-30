@@ -58,7 +58,7 @@
   ],
   "verdict": {
     "score": 72,
-    "why": "Fresh 1.3.0 release on Blender's official extension platform, GPL-3.0-or-later, no signup. Retopology is a real pain point and the Band/Fill previews are a differentiator vs plain LoopTools. Young project (5 GitHub stars, 3 reviews, 5.0)."
+    "why": "Fresh 1.3.0 release on Blender's official extension platform, GPL-3.0-or-later, no signup. Retopology is a real pain point and the Band/Fill previews are a differentiator vs plain LoopTools. Young project (5 GitHub stars, 3 reviews, 5.0). Verified 2026-11-30: page 200, zip sha256 matches, manifest license GPL-3.0-or-later."
   },
   "image": {
     "url": "https://extensions.blender.org//media/thumbnails/60/603e359958c4d6698d2fc55f650d3817587db9d3d1890a044d0d9dd6bdb687a9_1920x1080.webp",
@@ -66,7 +66,7 @@
     "credit": "Freedomwalk / Blender Extensions"
   },
   "verification": {
-    "checked_at": "2026-11-30T08:34:34Z",
+    "checked_at": "2026-11-30T08:35:04Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -86,12 +86,12 @@
       "detail": "image/webp, 41386 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-11-30T08:34:34Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-11-30T08:34:34Z",
+  "updated_at": "2026-11-30T08:35:04Z",
   "history": [
     {
       "operation_id": "61e42e7f-3458-4e5a-adfb-2036c58f975b",
@@ -101,6 +101,15 @@
       "payload_sha256": "5aa353d7b31d5e8fbe7b93b56a5e2163f2ee91caa6578c38e8ad2942f72673db",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "88a235d4-4e4c-4d8b-833a-f18a259096bc",
+      "action": "update",
+      "at": "2026-11-30T08:35:04Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "a306499095958ac8ef56e5995c0778ad44431b4b1131a6f0fc960c4d6d872493",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
