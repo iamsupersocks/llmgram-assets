@@ -56,7 +56,7 @@
   "related_sources": [],
   "verdict": {
     "score": 62,
-    "why": "Fresh, genuinely free, commercial-use kit with clear license and engine-ready formats (FBX/GLB/.blend), no AI. Small (16 pieces) first pack from a new creator, flat-color style only."
+    "why": "Fresh, genuinely free, commercial-use kit with clear license and engine-ready formats (FBX/GLB/.blend), no AI. Small (16 pieces) first pack from a new creator, flat-color style only. Verified 2026-11-30: zip downloaded at $0 without account, 16 FBX + 16 GLB + .blend, LICENSE.txt read."
   },
   "image": {
     "url": "https://img.itch.zone/aW1nLzMzMDQ5ODMwLnBuZw==/original/pdKpDK.png",
@@ -64,7 +64,7 @@
     "credit": "GOBA GAMES"
   },
   "verification": {
-    "checked_at": "2026-11-30T08:34:43Z",
+    "checked_at": "2026-11-30T08:35:08Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -84,12 +84,12 @@
       "detail": "image/png, 1561119 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-11-30T08:34:43Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-11-30T08:34:43Z",
+  "updated_at": "2026-11-30T08:35:08Z",
   "history": [
     {
       "operation_id": "a3033777-7166-432b-b6ed-f6ea60e5f7b3",
@@ -99,6 +99,15 @@
       "payload_sha256": "4a858bd24de410976b54cbfd212b34112517901ac91a8fc102cb7ca73ae6441d",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "25bd07ea-b7ef-47f5-bea2-690c2c008cd3",
+      "action": "update",
+      "at": "2026-11-30T08:35:08Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "90e08f08f7f59606c3c92411bc32fd2f9e677a49fdc33a424491584b4e1c178e",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
