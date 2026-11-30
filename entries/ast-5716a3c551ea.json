@@ -1,0 +1,104 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-5716a3c551ea",
+  "name": "Low Poly Dungeon Starter Pack (16 free modular low-poly models, FBX/GLB/.blend)",
+  "summary": "Free modular low-poly dungeon kit: stone wall, doorway wall, door, 2x2 m floor tile, pillar, stairs, barrel, crate, chest, table, stool, wall torch, skull, potion, key and candle. Snaps to a 2 m grid with bottom-center pivots, real-world scale, 2,701 faces total, 12 shared flat-color materials (no textures), emissive flames. FBX for Unity/Unreal, GLB for Godot/web, plus the Blender source scene. Creator states no generative AI was used.",
+  "category": "3d-models",
+  "tags": [
+    "low-poly",
+    "dungeon",
+    "modular",
+    "game-assets",
+    "godot",
+    "unity",
+    "blender",
+    "fbx",
+    "glb",
+    "fantasy"
+  ],
+  "publisher": {
+    "name": "GOBA GAMES",
+    "url": "https://goba-games.itch.io/"
+  },
+  "resource_url": "https://goba-games.itch.io/low-poly-dungeon-starter-pack",
+  "download_url": "https://goba-games.itch.io/low-poly-dungeon-starter-pack",
+  "access": {
+    "model": "free",
+    "license": "GOBA GAMES pack license (LICENSE.txt in zip; summary on itch page)",
+    "license_url": "https://goba-games.itch.io/low-poly-dungeon-starter-pack",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 (name your own price)",
+    "notes": "Personal and commercial use, modify freely, credit not required. No resale/redistribution of the models, no uploading to asset stores, no AI/ML training."
+  },
+  "procedure": [
+    "Open https://goba-games.itch.io/low-poly-dungeon-starter-pack",
+    "Click 'Download Now', then 'No thanks, just take me to the downloads' (or tip)",
+    "Download LowPoly_Dungeon_Starter_Pack_v1.0.zip (8.1 MB) and use the FBX, GLB or .blend files"
+  ],
+  "stats": {
+    "count": "16 models (each as FBX and GLB) + .blend demo scene",
+    "size": "8.1 MB",
+    "formats": [
+      "fbx",
+      "glb",
+      "blend",
+      "png"
+    ],
+    "cadence": "v1.0 released 2026-11-30"
+  },
+  "source": {
+    "url": "https://x.com/gobagames16/status/2127262831276171283",
+    "author": "@gobagames16",
+    "published_at": "2026-11-30T04:45:56Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 62,
+    "why": "Fresh, genuinely free, commercial-use kit with clear license and engine-ready formats (FBX/GLB/.blend), no AI. Small (16 pieces) first pack from a new creator, flat-color style only."
+  },
+  "image": {
+    "url": "https://img.itch.zone/aW1nLzMzMDQ5ODMwLnBuZw==/original/pdKpDK.png",
+    "alt": "Low-poly dungeon room: stone wall with wooden door, torches, barrels, crate, chest, table with stools on a tiled floor",
+    "credit": "GOBA GAMES"
+  },
+  "verification": {
+    "checked_at": "2026-11-30T08:34:43Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 1561119 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-11-30T08:34:43Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-11-30T08:34:43Z",
+  "history": [
+    {
+      "operation_id": "a3033777-7166-432b-b6ed-f6ea60e5f7b3",
+      "action": "submit",
+      "at": "2026-11-30T08:34:43Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "4a858bd24de410976b54cbfd212b34112517901ac91a8fc102cb7ca73ae6441d",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
