@@ -60,7 +60,7 @@
   ],
   "verdict": {
     "score": 60,
-    "why": "Fresh, MIT, direct download, solves a real render/sim bottleneck (per-frame subdivision) with a documented trick. Single niche node; Houdini-only."
+    "why": "Fresh, MIT, direct download, solves a real render/sim bottleneck (per-frame subdivision) with a documented trick. Single niche node; Houdini-only. Verified 2026-11-30: .hda 200 (12 KB, committed 11-30), LICENSE MIT read, image viewed."
   },
   "image": {
     "url": "https://raw.githubusercontent.com/MysteryPancake/Houdini-Fun/main/images/hdas/fast_animated_subdivide.png",
@@ -68,7 +68,7 @@
     "credit": "MysteryPancake"
   },
   "verification": {
-    "checked_at": "2026-11-30T08:34:53Z",
+    "checked_at": "2026-11-30T08:35:09Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -88,12 +88,12 @@
       "detail": "image/png, 1672219 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-11-30T08:34:53Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-11-30T08:34:53Z",
+  "updated_at": "2026-11-30T08:35:09Z",
   "history": [
     {
       "operation_id": "17b308ba-e71f-45fb-a57e-2ebdd847b19a",
@@ -103,6 +103,15 @@
       "payload_sha256": "c1f7acbfa4a6842e009a1d34eaec7740cdd9ca790fc754d32b9f0c127972dad4",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "f7dc0e1b-9968-4d01-bc6b-951a300d2ace",
+      "action": "update",
+      "at": "2026-11-30T08:35:09Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "36817837f22e539c0df1e49afdfc5ed5a886adfe2b5a4917e6be29d294b22eeb",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
