@@ -66,7 +66,7 @@
     "credit": "Bforartists"
   },
   "verification": {
-    "checked_at": "2026-12-01T08:40:49Z",
+    "checked_at": "2026-12-01T08:41:14Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -86,12 +86,12 @@
       "detail": "image/jpg, 66417 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-01T08:40:49Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-01T08:40:49Z",
+  "updated_at": "2026-12-01T08:41:14Z",
   "history": [
     {
       "operation_id": "30a2c292-c88b-45bc-9cf1-c23ef857f1f4",
@@ -101,6 +101,15 @@
       "payload_sha256": "f0d16354c0c670477a88bea6ffda4c33e83926dd7177d944ea5951380bec1dcc",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "3d3c04e6-9d78-45bc-8e3a-af96f726e911",
+      "action": "update",
+      "at": "2026-12-01T08:41:14Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "6efbdc0b08a6ec71f04ec41d4fa94774518e2be7a796663a117cd4be1f571c79",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
