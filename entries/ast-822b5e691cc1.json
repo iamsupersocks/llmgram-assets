@@ -1,0 +1,110 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-822b5e691cc1",
+  "name": "Directed Ocean (MIT WebGPU/WebGL2 FFT ocean simulation)",
+  "summary": "Zero-dependency real-time ocean: 3-cascade FFT waves (JONSWAP spectrum), GPU buoyancy for a buoy and barge, ballistic slam spray, procedural foam and coastal shoal shading. Runs on WebGPU with automatic WebGL2 fallback, no build step, bundler or downloaded assets; ~0.37 ms/frame on WebGPU. Useful as a drop-in water base or reference for web games and visualisations.",
+  "category": "simulation",
+  "tags": [
+    "ocean",
+    "water",
+    "fft",
+    "webgpu",
+    "webgl2",
+    "buoyancy",
+    "wgsl",
+    "shader",
+    "open-source"
+  ],
+  "publisher": {
+    "name": "Directed Games (Jan Grebski)",
+    "url": "https://directedgames.com/"
+  },
+  "resource_url": "https://github.com/directed-games/directed-ocean",
+  "download_url": "https://codeload.github.com/directed-games/directed-ocean/zip/refs/heads/main",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/directed-games/directed-ocean/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT: keep the copyright and licence notice. Live demo at directedgames.com/packages/directed-ocean/."
+  },
+  "procedure": [
+    "Open https://github.com/directed-games/directed-ocean (or try the live demo at https://directedgames.com/packages/directed-ocean/)",
+    "Download the ZIP (about 3.6 MB, 23 files) or git clone the repo",
+    "Serve the folder with any static server (e.g. python3 -m http.server 8000) and open it in a WebGPU or WebGL2 browser; add ?backend=webgl2 to force the fallback"
+  ],
+  "stats": {
+    "count": "23 files, 3 FFT cascades",
+    "size": "zip ~3.6 MB",
+    "formats": [
+      "JS",
+      "WGSL",
+      "GLSL",
+      "HTML"
+    ],
+    "cadence": "first release 2026-11-30"
+  },
+  "source": {
+    "url": "https://x.com/jgrebski/status/2127524438006530380",
+    "author": "@jgrebski",
+    "published_at": "2026-11-30T22:05:28Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://directedgames.com/packages/directed-ocean/",
+      "author": "Directed Games",
+      "published_at": null,
+      "kind": "website"
+    }
+  ],
+  "verdict": {
+    "score": 80,
+    "why": "Fresh (repo created 11-30), author-published MIT code with a working live demo, documented architecture and benchmarks; complements Ultra Water (three.js) as a zero-dependency WebGPU option. Small project so far (9 stars)."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/directed-games/directed-ocean/HEAD/screenshots/ocean-buoy-overview.png",
+    "alt": "Directed Ocean demo: open sea with a red buoy and the wind, wavelength and camera controls panel",
+    "credit": "Directed Games"
+  },
+  "verification": {
+    "checked_at": "2026-12-01T08:40:42Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 1186081 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-01T08:40:42Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-01T08:40:42Z",
+  "history": [
+    {
+      "operation_id": "02354a05-b572-40de-b3f4-ba1ac5603e8d",
+      "action": "submit",
+      "at": "2026-12-01T08:40:42Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "0ebe3a4ecfca2a549ee3c75cb0735405e20d3aca3d5149b6518424dca7944324",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
