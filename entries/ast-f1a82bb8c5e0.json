@@ -74,7 +74,7 @@
     "credit": "@Forhanix (README screenshot)"
   },
   "verification": {
-    "checked_at": "2026-12-01T08:41:00Z",
+    "checked_at": "2026-12-01T08:41:14Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -94,12 +94,12 @@
       "detail": "image/jpg, 144682 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-01T08:41:00Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-01T08:41:00Z",
+  "updated_at": "2026-12-01T08:41:14Z",
   "history": [
     {
       "operation_id": "82484e24-7194-467f-9e7d-a243c157652a",
@@ -109,6 +109,15 @@
       "payload_sha256": "e2337442d9427d361c41193df5b5b8f15637173ddda348e4dd18a2887e798ded",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "8440136f-70ad-463f-b57d-b049b33071cc",
+      "action": "update",
+      "at": "2026-12-01T08:41:14Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "1ab39176126be8cc9e709943f4eb57510e759218a27dad358c01b071d780d9af",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
