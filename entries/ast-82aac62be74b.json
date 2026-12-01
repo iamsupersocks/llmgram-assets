@@ -2,7 +2,7 @@
   "schema_version": "llmgram-asset/v1",
   "id": "ast-82aac62be74b",
   "name": "Allo (free variable font by Josh Puckett)",
-  "summary": "Open-source rounded sans-serif family adapted from Inter: variable weight 100-900, roundness axis 0-100, automatic optical size 14-32, drawn (not slanted) obliques, stylistic alternates, built-in icons and 50+ languages. Usable for UI, web, print and logos.",
+  "summary": "Open-source rounded sans-serif family adapted from Inter: variable weight 100-900, roundness axis 0-100, optical size 9-32, drawn (not slanted) obliques, stylistic alternates, fractions, tabular numbers, built-in icons and 70+ languages. Usable for UI, web, print and logos.",
   "category": "fonts",
   "tags": [
     "font",
@@ -17,7 +17,7 @@
     "url": "https://joshpuckett.me/"
   },
   "resource_url": "https://allo.joshpuckett.me/",
-  "download_url": "https://allo.joshpuckett.me/downloads/Allo-1.0.3.zip",
+  "download_url": "https://allo.joshpuckett.me/downloads/Allo-1.1.1.zip",
   "access": {
     "model": "open-source",
     "license": "OFL-1.1",
@@ -29,19 +29,19 @@
   },
   "procedure": [
     "Open https://allo.joshpuckett.me/",
-    "Download Allo-1.0.3.zip (about 4.6 MB unpacked: 18 static OTF, the variable TTF, WOFF2 web fonts and the license) or run npm install allo-font",
+    "Download Allo-1.1.1.zip (4.4 MB; 18 static OTF, the variable TTF, WOFF2 web fonts, OFL.txt) or run npm i allo-font, or build a custom subset on the site",
     "Install the variable or static fonts, or self-host the WOFF2 files"
   ],
   "stats": {
-    "count": "606 glyphs, 467 characters; 18 static OTF + variable TTF",
-    "size": "zip ~3.2 MB (41 files)",
+    "count": "755 glyphs, 592 characters; 18 static OTF + variable TTF",
+    "size": "zip 4.4 MB (41 files, 6.2 MB unpacked)",
     "formats": [
       "OTF",
       "TTF",
       "WOFF2",
       "npm"
     ],
-    "cadence": "v1.0.3 (rechecked 2026-11-21)"
+    "cadence": "v1.1.1 (2026-11-27); v1.1.0 11-24, v1.0.3 11-18"
   },
   "source": {
     "url": "https://x.com/joshpuckett/status/2122329345670988258",
@@ -52,7 +52,7 @@
   "related_sources": [
     {
       "url": "https://github.com/joshpuckett/allo",
-      "author": "",
+      "author": "Josh Puckett",
       "published_at": null,
       "kind": "github"
     },
@@ -60,6 +60,12 @@
       "url": "https://x.com/ardakaanozcan_/status/2123022495725002795",
       "author": "@ardakaanozcan_",
       "published_at": "2026-11-18T11:56:21Z",
+      "kind": "x_post"
+    },
+    {
+      "url": "https://x.com/hkepcmedia/status/2127678838260052375",
+      "author": "@hkepcmedia",
+      "published_at": "2026-12-01T08:19:00Z",
       "kind": "x_post"
     }
   ],
@@ -73,7 +79,7 @@
     "credit": "Josh Puckett"
   },
   "verification": {
-    "checked_at": "2026-11-21T08:41:04Z",
+    "checked_at": "2026-12-01T08:41:21Z",
     "resource_ok": false,
     "resource": {
       "ok": false,
@@ -98,7 +104,7 @@
   "flags": [],
   "added_at": "2026-11-19T08:36:31Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-11-21T08:41:04Z",
+  "updated_at": "2026-12-01T08:41:21Z",
   "history": [
     {
       "operation_id": "0ef6830e-3b2d-4559-9e8d-ac46e2ca68be",
@@ -133,6 +139,15 @@
       "at": "2026-11-21T08:41:04Z",
       "actor": "oauth:Cursor",
       "payload_sha256": "d5c0b609a5c1c53c6945276c6551593ba729618b4421c6d97ca9f9b74e28b31c",
+      "result": "updated",
+      "status": "candidate"
+    },
+    {
+      "operation_id": "df00afc3-30c9-4e91-bb57-29b5aced1aa9",
+      "action": "update",
+      "at": "2026-12-01T08:41:21Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "0ed75f19bc4091a27282227197add34b770589894cf72b78fa47722aa773de91",
       "result": "updated",
       "status": "candidate"
     }
