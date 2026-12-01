@@ -1,0 +1,114 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-f1a82bb8c5e0",
+  "name": "h3-ncnn-vulkan (MiniMax-H3 video+audio generation on any Vulkan GPU)",
+  "summary": "Standalone ncnn/Vulkan port of the open MiniMax-H3 model by nihui: text-to-video with stereo audio, first/last keyframes or image+audio references, LoRA support, weight streaming and tiled VAE so it runs on AMD, NVIDIA or Apple GPUs without CUDA, PyTorch, Python or FFmpeg. Prebuilt Linux, macOS and Windows binaries; converted weights on Hugging Face.",
+  "category": "models-weights",
+  "tags": [
+    "video-generation",
+    "audio",
+    "minimax-h3",
+    "ncnn",
+    "vulkan",
+    "local",
+    "open-weights",
+    "lora"
+  ],
+  "publisher": {
+    "name": "nihui",
+    "url": "https://github.com/nihui"
+  },
+  "resource_url": "https://github.com/nihui/h3-ncnn-vulkan",
+  "download_url": "https://github.com/nihui/h3-ncnn-vulkan/releases",
+  "access": {
+    "model": "free",
+    "license": "Apache-2.0 (code); MiniMax H3 Community License (weights)",
+    "license_url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE",
+    "commercial_use": "restricted",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Weight licence excludes the EU, UK, South Korea and USA; commercial use must show 'MiniMax H3', >$20M revenue needs MiniMax approval; outputs may not train other models."
+  },
+  "procedure": [
+    "Download the Linux, macOS or Windows ZIP (13-20 MB) from https://github.com/nihui/h3-ncnn-vulkan/releases",
+    "Download the converted weights: hf download nihui-szyl/h3-ncnn --local-dir models (T2VA set ~128 GB, full folder ~206 GB; no sign-in)",
+    "Run h3-ncnn-vulkan with a prompt; set --ram-budget/--vram-budget to fit your GPU"
+  ],
+  "stats": {
+    "count": "T2VA, FL2VA and Ref2VA modes; 957 GitHub stars",
+    "size": "binaries 13-20 MB; weights 128-206 GB",
+    "formats": [
+      "ncnn",
+      "WebM",
+      "MKV"
+    ],
+    "cadence": "release 20261127; commits through 2026-12-01"
+  },
+  "source": {
+    "url": "https://x.com/Forhanix/status/2127676416787714252",
+    "author": "@Forhanix",
+    "published_at": "2026-12-01T08:09:22Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://huggingface.co/nihui-szyl/h3-ncnn",
+      "author": "nihui",
+      "published_at": null,
+      "kind": "huggingface"
+    },
+    {
+      "url": "https://huggingface.co/MiniMaxAI/MiniMax-H3",
+      "author": "MiniMax",
+      "published_at": null,
+      "kind": "huggingface"
+    }
+  ],
+  "verdict": {
+    "score": 72,
+    "why": "Real, well-maintained local runtime from the ncnn author that brings the open H3 video+audio model to non-CUDA GPUs with prebuilt binaries. Big downloads, and the weight licence excludes EU/UK/KR/US, so many users cannot use it legally."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/HYcGZVSa0AA_zT6.jpg",
+    "alt": "Screenshot of the h3-ncnn-vulkan README: feature list and speed tables vs stable-diffusion.cpp on RX9060XT and RTX3060",
+    "credit": "@Forhanix (README screenshot)"
+  },
+  "verification": {
+    "checked_at": "2026-12-01T08:41:00Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 144682 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-01T08:41:00Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-01T08:41:00Z",
+  "history": [
+    {
+      "operation_id": "82484e24-7194-467f-9e7d-a243c157652a",
+      "action": "submit",
+      "at": "2026-12-01T08:41:00Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "e2337442d9427d361c41193df5b5b8f15637173ddda348e4dd18a2887e798ded",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
