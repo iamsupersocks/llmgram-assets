@@ -70,7 +70,7 @@
     "credit": "Directed Games"
   },
   "verification": {
-    "checked_at": "2026-12-01T08:40:42Z",
+    "checked_at": "2026-12-01T08:41:10Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -90,12 +90,12 @@
       "detail": "image/png, 1186081 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-01T08:40:42Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-01T08:40:42Z",
+  "updated_at": "2026-12-01T08:41:10Z",
   "history": [
     {
       "operation_id": "02354a05-b572-40de-b3f4-ba1ac5603e8d",
@@ -105,6 +105,15 @@
       "payload_sha256": "0ebe3a4ecfca2a549ee3c75cb0735405e20d3aca3d5149b6518424dca7944324",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "5cff5dee-18d2-42be-985e-66b60b7d3fed",
+      "action": "update",
+      "at": "2026-12-01T08:41:10Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "1384d9e5199078d9b169112c63a627133d9ab8b4f4a70e0a151935d10266f103",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
