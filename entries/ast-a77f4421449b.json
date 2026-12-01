@@ -1,0 +1,106 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-a77f4421449b",
+  "name": "Bforartists Icons (2,168 free SVG interface icons)",
+  "summary": "Browser page and ZIP of every interface icon of Bforartists (the Blender fork), straight from its source tree: 2,168 full-colour SVG icons with stable names, a CORS-open hotlink URL per icon, a CSS-mask one-colour mode and an index.json listing. Handy for Blender/Bforartists add-on docs, tool UIs and tutorials.",
+  "category": "icons-ui",
+  "tags": [
+    "icons",
+    "svg",
+    "blender",
+    "bforartists",
+    "ui",
+    "gpl",
+    "open-source"
+  ],
+  "publisher": {
+    "name": "Bforartists",
+    "url": "https://www.bforartists.co/"
+  },
+  "resource_url": "https://assets.bforartists.co/icons/",
+  "download_url": "https://assets.bforartists.co/icons/bforartists-icons.zip",
+  "access": {
+    "model": "open-source",
+    "license": "GPL-2.0-or-later",
+    "license_url": "https://github.com/Bforartists/Bforartists/blob/master/COPYING",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Icons are part of the Bforartists GPL source (page footer: GPL v2 or later); copyleft applies if you redistribute them. Hotlinking from the site is allowed (CORS open)."
+  },
+  "procedure": [
+    "Open https://assets.bforartists.co/icons/",
+    "Search an icon and copy its link or download its SVG, or click 'Download all icons' for the ZIP (8.4 MB, 2,168 SVG)",
+    "Optionally fetch index.json for names, URLs and sizes"
+  ],
+  "stats": {
+    "count": "2,168 SVG icons",
+    "size": "ZIP 8.4 MB (~20 MB unpacked)",
+    "formats": [
+      "SVG",
+      "JSON"
+    ],
+    "cadence": "auto-updated from release/datafiles/icons_svg (last 2026-12-01 04:43 UTC)"
+  },
+  "source": {
+    "url": "https://x.com/bforartists/status/2127569910704533563",
+    "author": "@bforartists",
+    "published_at": "2026-12-01T01:06:09Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://github.com/Bforartists/Bforartists/tree/master/release/datafiles/icons_svg",
+      "author": "Bforartists",
+      "published_at": null,
+      "kind": "github"
+    }
+  ],
+  "verdict": {
+    "score": 74,
+    "why": "Official, freshly launched icon browser from the publisher; large, consistent set with direct ZIP, no account. Niche (Blender-style UI icons) and GPL copyleft limits reuse outside open projects."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2127569508537704448/img/doReBq560S2JEceh.jpg",
+    "alt": "Bforartists Icons page with usage cards (full colour, one colour, index.json) and a grid of icons",
+    "credit": "Bforartists"
+  },
+  "verification": {
+    "checked_at": "2026-12-01T08:40:49Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 66417 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-01T08:40:49Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-01T08:40:49Z",
+  "history": [
+    {
+      "operation_id": "30a2c292-c88b-45bc-9cf1-c23ef857f1f4",
+      "action": "submit",
+      "at": "2026-12-01T08:40:49Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "f0d16354c0c670477a88bea6ffda4c33e83926dd7177d944ea5951380bec1dcc",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
