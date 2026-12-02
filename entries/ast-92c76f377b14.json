@@ -1,0 +1,118 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-92c76f377b14",
+  "name": "Relief Forge 2.5 (free offline image-to-bas-relief: 16-bit height maps & STL)",
+  "summary": "Free Windows desktop app that turns a photo, coin design, logo or 2D artwork into a 16-bit PNG height map or a watertight binary STL for CNC routers, fibre/CO2 lasers, 3D printers and casting moulds. Runs 100% offline on the local GPU (MoGe-2/DINOv2-based depth via ONNX Runtime), with smart background cutout, presets (coin, portrait, 2D art), backing plates, mould boxes, lithophanes, a 3D preview and CNC/laser tool-reach simulation.",
+  "category": "tools",
+  "tags": [
+    "bas-relief",
+    "heightmap",
+    "stl",
+    "cnc",
+    "laser-engraving",
+    "3d-printing",
+    "image-to-3d",
+    "offline",
+    "windows",
+    "freeware"
+  ],
+  "publisher": {
+    "name": "Garyck Arntzen (GAz)",
+    "url": "https://snazzygaz.itch.io/"
+  },
+  "resource_url": "https://snazzygaz.itch.io/relief-forge",
+  "download_url": "https://github.com/SnazzyGaz/Relief-Forge/releases/tag/v2.5.0",
+  "access": {
+    "model": "free",
+    "license": "Relief Forge freeware licence (all rights reserved)",
+    "license_url": "https://github.com/SnazzyGaz/Relief-Forge/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 (itch name-your-own-price)",
+    "notes": "Free for personal or commercial work; outputs are yours. No copying, modifying, redistributing, selling or hosting the app. Closed-source binary; third-party parts MIT/Apache-2.0/OFL. Windows 10/11 64-bit only."
+  },
+  "procedure": [
+    "Open https://snazzygaz.itch.io/relief-forge and click Download Now (name your own price, $0 accepted), or go to the GitHub release v2.5.0.",
+    "Download Relief-Forge-2.5.0-windows-setup.exe (~552 MB) or the portable ZIP (~601 MB).",
+    "Install or unzip, launch, drop an image, pick a preset and click Generate Relief.",
+    "Export a 16-bit PNG (LightBurn/EZCAD/Vectric/Carveco) or a watertight STL sized in mm."
+  ],
+  "stats": {
+    "count": "1 app (v2.5.0)",
+    "size": "~552 MB installer / ~601 MB portable zip",
+    "formats": [
+      "EXE",
+      "ZIP",
+      "PNG16",
+      "STL"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/Snazzygaz/status/2127803274912813427",
+    "author": "@Snazzygaz",
+    "published_at": "2026-12-01T16:33:28Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/Snazzygaz/status/2127803863545569775",
+      "author": "@Snazzygaz",
+      "published_at": "2026-12-01T16:35:48Z",
+      "kind": "x_post"
+    },
+    {
+      "url": "https://github.com/SnazzyGaz/Relief-Forge",
+      "author": "SnazzyGaz",
+      "published_at": null,
+      "kind": "github"
+    }
+  ],
+  "verdict": {
+    "score": 60,
+    "why": "Real free offline tool with an explicit licence allowing commercial use of outputs, useful niche (CNC/laser/3D-print reliefs). But closed-source ~550 MB unsigned binary from a 4-day-old repo with 0 stars, publisher unknown; not run or scanned here, so held."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/HYd5ZGkXYAAhmEU.jpg",
+    "alt": "Relief Forge 2.5 banner with a carved wooden bas-relief of a woman holding a mask",
+    "credit": "Garyck Arntzen (@Snazzygaz)"
+  },
+  "verification": {
+    "checked_at": "2026-12-02T08:36:31Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 129582 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-02T08:36:31Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-02T08:36:31Z",
+  "history": [
+    {
+      "operation_id": "2baf68c0-e6c9-4545-ad3e-fb65f1df7097",
+      "action": "submit",
+      "at": "2026-12-02T08:36:31Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "1171b0879c0151f7ff8e7412e05268884d65a96f0c4b41950e73ae9fe2a18dab",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
