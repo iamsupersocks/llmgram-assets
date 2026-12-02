@@ -75,7 +75,7 @@
     "credit": "Don Lampito"
   },
   "verification": {
-    "checked_at": "2026-12-02T08:36:21Z",
+    "checked_at": "2026-12-02T08:36:45Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -95,12 +95,12 @@
       "detail": "image/webp, 59120 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-02T08:36:21Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-02T08:36:21Z",
+  "updated_at": "2026-12-02T08:36:45Z",
   "history": [
     {
       "operation_id": "a24aebee-53e5-43a4-a5af-e825d37cb9bc",
@@ -110,6 +110,15 @@
       "payload_sha256": "196488923d2bb399f0e24ef87e53fca28b8daa3950aa22c2dcff96518f74921a",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "024c425b-ace2-4fc1-b321-41ef624fef7e",
+      "action": "update",
+      "at": "2026-12-02T08:36:45Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "8937da1c1196e290ef027c3ce5cd9255972602bcd6682f029178db697bbb100a",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
