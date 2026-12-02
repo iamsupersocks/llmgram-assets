@@ -69,7 +69,7 @@
     "credit": "Soundza"
   },
   "verification": {
-    "checked_at": "2026-12-01T08:41:54Z",
+    "checked_at": "2026-12-02T08:37:33Z",
     "resource_ok": false,
     "resource": {
       "ok": false,
@@ -94,7 +94,7 @@
   "flags": [],
   "added_at": "2026-11-27T08:35:37Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-01T08:41:54Z",
+  "updated_at": "2026-12-02T08:37:33Z",
   "history": [
     {
       "operation_id": "1e8a6d43-86f5-491c-a08d-71ebea5e47cc",
@@ -154,6 +154,15 @@
       "operation_id": "76ad635d-423b-4236-9953-dbb0f9b35203",
       "action": "update",
       "at": "2026-12-01T08:41:54Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "948c948e8492138bcbfdd6dd9c1c06f892f93413fe4c09d7f459c2d85e55f34c",
+      "result": "updated",
+      "status": "candidate"
+    },
+    {
+      "operation_id": "2c1f7e0a-5b3d-4e8f-9a61-0d4c2b7e9f13",
+      "action": "update",
+      "at": "2026-12-02T08:37:33Z",
       "actor": "oauth:Cursor",
       "payload_sha256": "948c948e8492138bcbfdd6dd9c1c06f892f93413fe4c09d7f459c2d85e55f34c",
       "result": "updated",
