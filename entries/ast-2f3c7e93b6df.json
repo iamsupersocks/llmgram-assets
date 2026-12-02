@@ -1,0 +1,123 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-2f3c7e93b6df",
+  "name": "Unlimited-SVG (Baidu ERNIE image-to-editable-SVG model, MIT)",
+  "summary": "Open-weights multimodal model from Baidu ERNIE that redraws any image (logo, illustration, chart, CAD drawing, floor plan, photo) as a structured, layered, editable SVG instead of noisy auto-traced paths. Built on DeepSeek-OCR: a 2048x2048 image is encoded into 1,024 vision tokens and a MoE decoder activates ~0.5B parameters per token, so it can generate 10,000+ token SVGs in real time on a single local GPU. Code on GitHub, weights on Hugging Face and ModelScope.",
+  "category": "models-weights",
+  "tags": [
+    "svg",
+    "vectorization",
+    "image-to-svg",
+    "raster-to-vector",
+    "open-weights",
+    "baidu",
+    "ernie",
+    "deepseek-ocr",
+    "moe",
+    "icons",
+    "cad"
+  ],
+  "publisher": {
+    "name": "Baidu (ERNIE Multimodal Team)",
+    "url": "https://github.com/baidu"
+  },
+  "resource_url": "https://github.com/baidu/Unlimited-SVG",
+  "download_url": "https://huggingface.co/baidu/Unlimited-SVG",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/baidu/Unlimited-SVG/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT for code (GitHub) and weights (Hugging Face LICENSE file). Not gated. Inference documented for x86-64 Linux with an NVIDIA BF16-capable GPU (Transformers or vLLM)."
+  },
+  "procedure": [
+    "Clone https://github.com/baidu/Unlimited-SVG and follow the README Inference section (uv venv, pinned torch/transformers or vLLM).",
+    "Weights download automatically from Hugging Face baidu/Unlimited-SVG on first run (snapshot_download), or fetch them from the HF page / ModelScope.",
+    "Run infer_hf.py (Transformers) or start vllm serve baidu/Unlimited-SVG and run infer_vllm.py on your image; output.svg is written next to the script.",
+    "Use low temperature (0-0.3) for CAD/diagrams, 0.5-0.8 for photos; try it first in the HF Space akhaliq/Unlimited-SVG-ZeroGPU."
+  ],
+  "stats": {
+    "count": "1 model (~0.5B active params, MoE)",
+    "size": "~6.7 GB (single safetensors shard)",
+    "formats": [
+      "safetensors",
+      "SVG output"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/reactthreefiber/status/2127775264805416979",
+    "author": "@reactthreefiber",
+    "published_at": "2026-12-01T14:42:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/Baidu_Inc/status/2127594465800204412",
+      "author": "@Baidu_Inc",
+      "published_at": null,
+      "kind": "x_post"
+    },
+    {
+      "url": "https://x.com/AlmustyLabs/status/2127991152775479339",
+      "author": "@AlmustyLabs",
+      "published_at": "2026-12-02T05:00:00Z",
+      "kind": "x_post"
+    },
+    {
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "author": "baidu",
+      "published_at": null,
+      "kind": "huggingface"
+    }
+  ],
+  "verdict": {
+    "score": 86,
+    "why": "Primary Baidu release with code + weights both under MIT, not gated, runnable locally; fills a real gap (structured raster-to-vector) for icon, UI, diagram and three.js/CAD workflows. Needs an NVIDIA GPU; the 'redraw' approach can hallucinate details on complex photos."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2127580642653458433/img/0wYYC7OKdExGMusz.jpg",
+    "alt": "ERNIE Unlimited-SVG demo: original photo of a woman with a red parrot beside the generated SVG source code",
+    "credit": "Baidu / ERNIE (launch video)"
+  },
+  "verification": {
+    "checked_at": "2026-12-02T08:36:12Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 82896 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-02T08:36:12Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-02T08:36:12Z",
+  "history": [
+    {
+      "operation_id": "7bc2deef-872f-42fd-893a-fc1a7fa0d656",
+      "action": "submit",
+      "at": "2026-12-02T08:36:12Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "2d656dd270480380d46497708aa45960a997ee6fb9007850fd6ab5bb576c3a5d",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
