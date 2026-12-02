@@ -83,7 +83,7 @@
     "credit": "Baidu / ERNIE (launch video)"
   },
   "verification": {
-    "checked_at": "2026-12-02T08:36:12Z",
+    "checked_at": "2026-12-02T08:36:45Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -103,12 +103,12 @@
       "detail": "image/jpg, 82896 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-02T08:36:12Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-02T08:36:12Z",
+  "updated_at": "2026-12-02T08:36:45Z",
   "history": [
     {
       "operation_id": "7bc2deef-872f-42fd-893a-fc1a7fa0d656",
@@ -118,6 +118,15 @@
       "payload_sha256": "2d656dd270480380d46497708aa45960a997ee6fb9007850fd6ab5bb576c3a5d",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "519abe6f-ccfd-4bb8-ad39-d2a4c3e3bffc",
+      "action": "update",
+      "at": "2026-12-02T08:36:45Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "48036c74fc3ecd7a82098bdba2837f77b0fda95e6fcfd2e20a90024a1f4e92ea",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
