@@ -17,7 +17,7 @@
     "url": "https://joshpuckett.me/"
   },
   "resource_url": "https://allo.joshpuckett.me/",
-  "download_url": "https://allo.joshpuckett.me/downloads/Allo-1.2.2.zip",
+  "download_url": "https://allo.joshpuckett.me/downloads/Allo-1.2.3.zip",
   "access": {
     "model": "open-source",
     "license": "OFL-1.1",
@@ -29,7 +29,7 @@
   },
   "procedure": [
     "Open https://allo.joshpuckett.me/",
-    "Download Allo-1.2.2.zip (5.7 MB; 18 static OTF, the variable TTF, WOFF2 web fonts, OFL.txt) or run npm i allo-font, or build a custom subset on the site",
+    "Download Allo-1.2.3.zip (5.7 MB; 18 static OTF, the variable TTF, WOFF2 web fonts, OFL.txt) or run npm i allo-font, or build a custom subset on the site",
     "Install the variable or static fonts, or self-host the WOFF2 files"
   ],
   "stats": {
@@ -41,7 +41,7 @@
       "WOFF2",
       "npm"
     ],
-    "cadence": "v1.2.2 (2026-12-02, bug fixes); v1.2.0 12-02 added basic Cyrillic; v1.1.1 11-27"
+    "cadence": "v1.2.3 (2026-12-02); v1.2.0 12-02 added basic Cyrillic; v1.1.1 11-27"
   },
   "source": {
     "url": "https://x.com/joshpuckett/status/2122329345670988258",
@@ -79,7 +79,7 @@
     "credit": "Josh Puckett"
   },
   "verification": {
-    "checked_at": "2026-12-02T08:37:33Z",
+    "checked_at": "2026-12-03T08:33:04Z",
     "resource_ok": false,
     "resource": {
       "ok": false,
@@ -99,12 +99,12 @@
       "detail": "TimeoutError"
     }
   },
-  "hold": false,
+  "hold": true,
   "status": "candidate",
   "flags": [],
   "added_at": "2026-11-19T08:36:31Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-02T08:37:33Z",
+  "updated_at": "2026-12-03T08:33:04Z",
   "history": [
     {
       "operation_id": "0ef6830e-3b2d-4559-9e8d-ac46e2ca68be",
@@ -157,6 +157,15 @@
       "at": "2026-12-02T08:37:33Z",
       "actor": "oauth:Cursor",
       "payload_sha256": "6ded114be4c7f3789533aeea42b19ec2a1c7a6949001220bc7751a73583f42fe",
+      "result": "updated",
+      "status": "candidate"
+    },
+    {
+      "operation_id": "d30ff3fd-c693-4f43-8881-4d032c7e5208",
+      "action": "update",
+      "at": "2026-12-03T08:33:04Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "1c93d65b7fa7969df5e46d8941c0cd516614a4beeb84e0fd4a3e020033f5357e",
       "result": "updated",
       "status": "candidate"
     }
