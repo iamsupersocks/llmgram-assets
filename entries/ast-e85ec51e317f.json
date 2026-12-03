@@ -65,7 +65,7 @@
   ],
   "verdict": {
     "score": 80,
-    "why": "New OFL coding font with a large style matrix (90 styles incl. widths) and cell-preserving ligatures, from the OpenCode team; ~700 GitHub stars in two weeks, direct zip downloads, no signup."
+    "why": "New OFL coding font with a large style matrix (90 styles incl. widths) and cell-preserving ligatures, from the OpenCode team; ~700 GitHub stars in two weeks, direct zip downloads, no signup. Verified 2026-12-03: site, release zip, OFL.txt and og image fetched."
   },
   "image": {
     "url": "https://openmono.com/og/en.png?v=3ad14120",
@@ -73,7 +73,7 @@
     "credit": "Anomaly / openmono.com"
   },
   "verification": {
-    "checked_at": "2026-12-03T08:31:40Z",
+    "checked_at": "2026-12-03T08:32:51Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -93,12 +93,12 @@
       "detail": "image/png, 11847 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-03T08:31:40Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-03T08:31:40Z",
+  "updated_at": "2026-12-03T08:32:51Z",
   "history": [
     {
       "operation_id": "79bdd770-ccc4-4dd1-b2f2-f6d991dd10fa",
@@ -108,6 +108,15 @@
       "payload_sha256": "31f07dd2cedfe200334dc3807707e6b4112d56d7eafdfbd27d92aec6dc8b394b",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "14e90b2a-86b3-4107-96d2-ec9b5d539bf6",
+      "action": "update",
+      "at": "2026-12-03T08:32:51Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "d6e7dd01e8e99a1760a67f8efeffc7b18f4f3dca181b01d318a47c6382086542",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
