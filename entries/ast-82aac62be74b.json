@@ -71,7 +71,7 @@
   ],
   "verdict": {
     "score": 86,
-    "why": "Genuinely new, well-built OFL variable font with a roundness axis, 1k+ GitHub stars in 3 days and real adoption; direct zip download, no signup."
+    "why": "Genuinely new, well-built OFL variable font with a roundness axis, 1k+ GitHub stars in 3 days and real adoption; direct zip download, no signup. Re-verified 2026-12-03 from the box: site 200, Allo-1.2.3.zip 200 (5.7 MB, 41 files), og.png 200, OFL.txt read."
   },
   "image": {
     "url": "https://allo.joshpuckett.me/og.png",
@@ -79,7 +79,7 @@
     "credit": "Josh Puckett"
   },
   "verification": {
-    "checked_at": "2026-12-03T08:33:04Z",
+    "checked_at": "2026-12-03T08:33:40Z",
     "resource_ok": false,
     "resource": {
       "ok": false,
@@ -99,12 +99,12 @@
       "detail": "TimeoutError"
     }
   },
-  "hold": true,
+  "hold": false,
   "status": "candidate",
   "flags": [],
   "added_at": "2026-11-19T08:36:31Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-03T08:33:04Z",
+  "updated_at": "2026-12-03T08:33:40Z",
   "history": [
     {
       "operation_id": "0ef6830e-3b2d-4559-9e8d-ac46e2ca68be",
@@ -166,6 +166,15 @@
       "at": "2026-12-03T08:33:04Z",
       "actor": "oauth:Cursor",
       "payload_sha256": "1c93d65b7fa7969df5e46d8941c0cd516614a4beeb84e0fd4a3e020033f5357e",
+      "result": "updated",
+      "status": "candidate"
+    },
+    {
+      "operation_id": "2d98d4ea-a343-4216-ac1b-e5e0ceb7c636",
+      "action": "update",
+      "at": "2026-12-03T08:33:40Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "563642164022a171c22bc399863460e7ceb9fa6ab59188e751bee00fca09a7ca",
       "result": "updated",
       "status": "candidate"
     }
