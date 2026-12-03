@@ -1,0 +1,106 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-d5120ad65160",
+  "name": "@icons (700+ SVG custom node icons for Godot)",
+  "summary": "Library of 700+ optimized SVG icons for custom nodes in Godot projects and plugins, drawn on a 16x16 grid to match the editor icons, with color variants for every node type and support for any editor theme/scale. Ships an HTML picker and an in-editor dock to copy @icon (GDScript) or Icon attribute (C#) declarations.",
+  "category": "icons-ui",
+  "tags": [
+    "godot",
+    "icons",
+    "svg",
+    "game-dev",
+    "editor",
+    "mit",
+    "addon"
+  ],
+  "publisher": {
+    "name": "Valentin Fossati (Voxybuns)",
+    "url": "https://github.com/Voxybuns"
+  },
+  "resource_url": "https://github.com/Voxybuns/at-icons",
+  "download_url": "https://github.com/Voxybuns/at-icons/releases/latest",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/Voxybuns/at-icons/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 (optional donation on itch.io / Ko-fi)",
+    "notes": "MIT: keep the licence notice when redistributing icons in a plugin. Godot bug: reimport icons after changing editor theme or scale."
+  },
+  "procedure": [
+    "Download the latest release zip (at-icons_v1.6.0.zip, ~4.9 MB) from GitHub Releases, or from itch.io / Godot Asset Library",
+    "Extract it into the root of your Godot project (addons/at-icons/); do not use the repo source zip",
+    "Add @icon(\"res://addons/at-icons/node/<name>.svg\") before class_name (GDScript) or [Icon(...)] (C#)",
+    "Optionally exclude addons/at-icons/ from exports in the Export > Resources tab"
+  ],
+  "stats": {
+    "count": "700+ icons",
+    "size": "~4.9 MB zip",
+    "formats": [
+      "SVG"
+    ],
+    "cadence": "v1.6.0 2026-11-07; v1.5.0 2026-09-24; v1.4.0 2026-07-19"
+  },
+  "source": {
+    "url": "https://x.com/dextune/status/2128134592620085644",
+    "author": "@dextune",
+    "published_at": "2026-12-02T14:30:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://voxybuns.itch.io/at-icons",
+      "author": "Voxybuns",
+      "published_at": null,
+      "kind": "website"
+    }
+  ],
+  "verdict": {
+    "score": 72,
+    "why": "Practical, niche Godot editor resource with a clear MIT licence, regular releases and 400+ stars; free direct zip. Not new (repo since May 2026), surfaced by a Dec 2 post."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/Voxybuns/at-icons/main/docs/preview.png",
+    "alt": "Two Godot scene tree screenshots (dark and light theme) with custom node icons applied",
+    "credit": "Voxybuns"
+  },
+  "verification": {
+    "checked_at": "2026-12-03T08:31:46Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 75961 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-03T08:31:46Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-03T08:31:46Z",
+  "history": [
+    {
+      "operation_id": "1fdd07a1-df56-4f69-b642-133f1edcdfb7",
+      "action": "submit",
+      "at": "2026-12-03T08:31:46Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "4986e83ff4ae4a3477588fc6b85b9502b391258a6d857652cea4377ac659a66d",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
