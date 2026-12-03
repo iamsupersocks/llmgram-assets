@@ -1,0 +1,110 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-1102c5ce35a6",
+  "name": "Blender Agent Skills (EL4CTEO, 28 tested Blender skills for coding agents)",
+  "summary": "28 Agent Skills covering the Blender 5.2 LTS/5.3 pipeline for Claude Code, Codex, OpenCode, Gemini CLI, Copilot and Cursor: hard-surface and sculpt, retopo/UV, PBR and baking, Rigify rigging, ARKit shape keys, animation/mocap retargeting, clothing, hair, simulation, weather FX, LODs, export to Unity/Unreal/Godot/Roblox/USD, rendering and asset QA. Scripts are tested headless in real Blender (79 tests). Blender MCP optional.",
+  "category": "tools",
+  "tags": [
+    "blender",
+    "agent-skills",
+    "claude-code",
+    "codex",
+    "3d-pipeline",
+    "rigging",
+    "pbr",
+    "game-dev",
+    "mit"
+  ],
+  "publisher": {
+    "name": "EL4CTEO",
+    "url": "https://github.com/EL4CTEO"
+  },
+  "resource_url": "https://github.com/EL4CTEO/blender-skills",
+  "download_url": "https://github.com/EL4CTEO/blender-skills/releases",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/EL4CTEO/blender-skills/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Needs Blender 5.2 LTS or newer and an AI coding agent (the agent itself may be paid). Different project from arjun988/blender-skills already in the catalog."
+  },
+  "procedure": [
+    "Claude Code: /plugin marketplace add EL4CTEO/blender-skills then /plugin install blender-agent-skills@blender-agent-skills",
+    "Codex: codex plugin marketplace add EL4CTEO/blender-skills then codex plugin add blender-agent-skills@blender-agent-skills",
+    "Any agent: npx @el4cteo/blender-skills --agent all, or git clone and run install/install.sh (install.ps1 on Windows)",
+    "Prompt the agent, e.g. 'Make a game-ready crate for Unreal with baked normals and LODs'"
+  ],
+  "stats": {
+    "count": "28 skills",
+    "size": "",
+    "formats": [
+      "SKILL.md",
+      "Python",
+      "npm"
+    ],
+    "cadence": "v1.3.5 2026-12-01 (npm 1.4.0); repo since 2026-10-14"
+  },
+  "source": {
+    "url": "https://x.com/0xKense1/status/2128245453510660442",
+    "author": "@0xKense1",
+    "published_at": "2026-12-02T21:50:31Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/PauloX75/status/2128175914634871242",
+      "author": "@PauloX75",
+      "published_at": "2026-12-02T17:14:12Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 74,
+    "why": "MIT, 4.5k stars, CI with headless Blender tests and a public with/without comparison; covers full game-asset pipeline incl. QA. Differs from the 94-skill arjun988 set by being tested and plugin-installable. Value depends on a paid agent."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/EL4CTEO/blender-skills/main/assets/banner.png",
+    "alt": "Blender Agent Skills banner",
+    "credit": "EL4CTEO"
+  },
+  "verification": {
+    "checked_at": "2026-12-03T08:32:06Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 58959 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-03T08:32:06Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-03T08:32:06Z",
+  "history": [
+    {
+      "operation_id": "f7a6093a-316d-436f-9f63-ed7461ec5936",
+      "action": "submit",
+      "at": "2026-12-03T08:32:06Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "da1fd436a959322dcb569ae492c1131e3061e97dc71545cd4974119ea5edd3b9",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
