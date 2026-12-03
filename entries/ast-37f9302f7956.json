@@ -1,0 +1,111 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-37f9302f7956",
+  "name": "Maya Workflow Kit for Blender (free GPL extension)",
+  "summary": "Blender 5.2 LTS/5.3 extension that brings the Maya workflow to Blender for Maya users: hotbox and marking menus, Channel Box and Attribute Editor, menu sets, shelves, option windows, Maya navigation/selection, Hypershade-style node editing, UV Editor tools, Hypergraph, and concepts like Freeze Transformations and Delete History, built on Blender's own tools. A Maya | Blender switch restores plain Blender at any time.",
+  "category": "tools",
+  "tags": [
+    "blender",
+    "blender-extension",
+    "maya",
+    "workflow",
+    "hotkeys",
+    "3d",
+    "gpl"
+  ],
+  "publisher": {
+    "name": "oh heyon seok (5hyuns)",
+    "url": "https://github.com/5hyuns"
+  },
+  "resource_url": "https://5hyuns.github.io/maya-workflow-kit-for-blender/",
+  "download_url": "https://github.com/5hyuns/maya-workflow-kit-for-blender/releases/latest",
+  "access": {
+    "model": "open-source",
+    "license": "GPL-3.0-or-later",
+    "license_url": "https://github.com/5hyuns/maya-workflow-kit-for-blender/blob/master/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "GPL-3.0-or-later like Blender itself. Author says some Maya tools are still missing or rough."
+  },
+  "procedure": [
+    "Download maya-workflow-kit-<version>.zip (v0.27.2, ~7 MB) from GitHub Releases",
+    "In Blender 5.2 LTS or 5.3: Edit > Preferences > Get Extensions > Install from Disk, pick the zip",
+    "Flip the Maya | Blender switch to Maya to enable the Maya layout; flip back for plain Blender"
+  ],
+  "stats": {
+    "count": "1 extension",
+    "size": "~7 MB zip",
+    "formats": [
+      "ZIP"
+    ],
+    "cadence": "frequent: v0.27.2 2026-12-03, v0.27.1 2026-12-01"
+  },
+  "source": {
+    "url": "https://x.com/555hyuns/status/2128121753989964011",
+    "author": "@555hyuns",
+    "published_at": "2026-12-02T13:38:59Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://github.com/5hyuns/maya-workflow-kit-for-blender",
+      "author": "5hyuns",
+      "published_at": null,
+      "kind": "github"
+    },
+    {
+      "url": "https://x.com/555hyuns/status/2128121845249696040",
+      "author": "@555hyuns",
+      "published_at": "2026-12-02T13:39:21Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 70,
+    "why": "Fills a real gap (Maya users moving to Blender) with a free GPL extension, ~680 stars, very active releases and a reversible switch. Still pre-1.0 and self-described as rough in places."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/5hyuns/maya-workflow-kit-for-blender/master/docs/distribution/marketing/kit/readme_hero.png",
+    "alt": "Maya Workflow Kit hero: for Maya users, in Blender",
+    "credit": "5hyuns"
+  },
+  "verification": {
+    "checked_at": "2026-12-03T08:32:16Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 510343 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-03T08:32:16Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-03T08:32:16Z",
+  "history": [
+    {
+      "operation_id": "d35cb714-b74e-4762-8898-7caa91a3a1fd",
+      "action": "submit",
+      "at": "2026-12-03T08:32:16Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "3179756d982a92ad4bd47a7de841156ac302e6f314436ec7a672166584c7ee34",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
