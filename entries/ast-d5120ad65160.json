@@ -58,7 +58,7 @@
   ],
   "verdict": {
     "score": 72,
-    "why": "Practical, niche Godot editor resource with a clear MIT licence, regular releases and 400+ stars; free direct zip. Not new (repo since May 2026), surfaced by a Dec 2 post."
+    "why": "Practical, niche Godot editor resource with a clear MIT licence, regular releases and 400+ stars; free direct zip. Not new (repo since May 2026), surfaced by a Dec 2 post. Verified 2026-12-03: repo, release zip, LICENSE, itch page and preview image fetched."
   },
   "image": {
     "url": "https://raw.githubusercontent.com/Voxybuns/at-icons/main/docs/preview.png",
@@ -66,7 +66,7 @@
     "credit": "Voxybuns"
   },
   "verification": {
-    "checked_at": "2026-12-03T08:31:46Z",
+    "checked_at": "2026-12-03T08:32:56Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -86,12 +86,12 @@
       "detail": "image/png, 75961 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-03T08:31:46Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-03T08:31:46Z",
+  "updated_at": "2026-12-03T08:32:56Z",
   "history": [
     {
       "operation_id": "1fdd07a1-df56-4f69-b642-133f1edcdfb7",
@@ -101,6 +101,15 @@
       "payload_sha256": "4986e83ff4ae4a3477588fc6b85b9502b391258a6d857652cea4377ac659a66d",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "21575d14-e235-4f1d-be4b-1bb5325fe367",
+      "action": "update",
+      "at": "2026-12-03T08:32:56Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "f10eb3603ae2af3f3c0ef3c44a7f80b3db1ff140ac39144a200ef36b0fcbfee0",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
