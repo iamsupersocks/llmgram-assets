@@ -62,7 +62,7 @@
   ],
   "verdict": {
     "score": 74,
-    "why": "MIT, 4.5k stars, CI with headless Blender tests and a public with/without comparison; covers full game-asset pipeline incl. QA. Differs from the 94-skill arjun988 set by being tested and plugin-installable. Value depends on a paid agent."
+    "why": "MIT, 4.5k stars, CI with headless Blender tests and a public with/without comparison; covers full game-asset pipeline incl. QA. Differs from the 94-skill arjun988 set. Value depends on a (possibly paid) agent. Verified 2026-12-03: repo, LICENSE, releases, npm registry, banner."
   },
   "image": {
     "url": "https://raw.githubusercontent.com/EL4CTEO/blender-skills/main/assets/banner.png",
@@ -70,7 +70,7 @@
     "credit": "EL4CTEO"
   },
   "verification": {
-    "checked_at": "2026-12-03T08:32:06Z",
+    "checked_at": "2026-12-03T08:33:04Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -90,12 +90,12 @@
       "detail": "image/png, 58959 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-03T08:32:06Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-03T08:32:06Z",
+  "updated_at": "2026-12-03T08:33:04Z",
   "history": [
     {
       "operation_id": "f7a6093a-316d-436f-9f63-ed7461ec5936",
@@ -105,6 +105,15 @@
       "payload_sha256": "da1fd436a959322dcb569ae492c1131e3061e97dc71545cd4974119ea5edd3b9",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "8b63fe4b-145d-4fca-94d1-02c6d0d3429d",
+      "action": "update",
+      "at": "2026-12-03T08:33:04Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "8d7c701f3bdfbd7e0c2332df6ef9fd903b26cc44b28bcf32f752ac497c1ff0d4",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
