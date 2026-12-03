@@ -1,0 +1,107 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-bd7169004ae9",
+  "name": "Forma (pure-Rust headless 3D modeling engine for AI agents)",
+  "summary": "~1.7 MB native / ~0.8 MB WASM polyhedral modeling engine with CLI and MCP server, pitched as a replacement for headless Blender bpy scripting by agents: declarative Forma-Pipe language with semantic selectors, manifold CSG booleans, bevel/shell/subsurf/loft/thread, GLB/OBJ/STL import, QEM decimation, export to GLB/STEP (faceted)/3MF/STL/OBJ/SVG, and a zero-GPU 4-view PNG renderer. Not Blender itself; .blend export needs the optional Blender bridge.",
+  "category": "tools",
+  "tags": [
+    "3d-modeling",
+    "rust",
+    "wasm",
+    "mcp",
+    "cad",
+    "csg",
+    "headless",
+    "ai-agents",
+    "gltf",
+    "gpl"
+  ],
+  "publisher": {
+    "name": "wrong-nebula (@WrongNebula)",
+    "url": "https://github.com/wrong-nebula"
+  },
+  "resource_url": "https://github.com/wrong-nebula/forma",
+  "download_url": "https://github.com/wrong-nebula/forma/releases",
+  "access": {
+    "model": "open-source",
+    "license": "GPL-3.0-or-later",
+    "license_url": "https://github.com/wrong-nebula/forma/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "GPL-3.0-or-later: commercial use allowed; distributing modified versions requires releasing source under GPL. Models you generate are yours. Benchmarks are the author's own."
+  },
+  "procedure": [
+    "Run without install: npx -y forma-3d eval --strict --out part.glb --render part.png script.forma (npm package forma-3d)",
+    "Or build native: git clone https://github.com/wrong-nebula/forma && cargo build --release",
+    "For agents: use the forma-mcp MCP server or the SKILL.md / AGENTS.md in the repo"
+  ],
+  "stats": {
+    "count": "1 engine (CLI + WASM + MCP)",
+    "size": "~1.7 MB native binary / ~0.8 MB WASM",
+    "formats": [
+      "GLB",
+      "OBJ",
+      "STL",
+      "STEP",
+      "3MF",
+      "SVG",
+      "PNG"
+    ],
+    "cadence": "v0.4.2 2026-12-03 (repo created 2026-12-02, fast releases)"
+  },
+  "source": {
+    "url": "https://x.com/WrongNebula/status/2128203228391395390",
+    "author": "@WrongNebula",
+    "published_at": "2026-12-02T19:02:44Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 70,
+    "why": "Viral (2k+ stars in a day, 5k likes) and genuinely different: a tiny dependency-free modeling kernel agents can script instead of launching Blender. But 1 day old, single anonymous author, no release binaries yet, performance claims self-reported; 'rewrite of Blender' is marketing."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/wrong-nebula/forma/main/assets/readme_hero.png",
+    "alt": "Forma hero banner: pure-Rust rewrite of headless Blender for AI agents",
+    "credit": "wrong-nebula"
+  },
+  "verification": {
+    "checked_at": "2026-12-03T08:31:57Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 1098792 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-03T08:31:57Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-03T08:31:57Z",
+  "history": [
+    {
+      "operation_id": "a69dda08-a545-4ce2-8729-780a92bb20f0",
+      "action": "submit",
+      "at": "2026-12-03T08:31:57Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "a502568aa6bc8093ee4e668e889dc0eb47bade0d8ac8bcc43ccff8ab19f0c508",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
