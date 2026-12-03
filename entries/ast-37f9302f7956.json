@@ -63,7 +63,7 @@
   ],
   "verdict": {
     "score": 70,
-    "why": "Fills a real gap (Maya users moving to Blender) with a free GPL extension, ~680 stars, very active releases and a reversible switch. Still pre-1.0 and self-described as rough in places."
+    "why": "Fills a real gap (Maya users moving to Blender) with a free GPL extension, ~680 stars, very active releases and a reversible switch. Pre-1.0, self-described as rough in places. Verified 2026-12-03: site, release zip v0.27.2, GPL LICENSE, hero image."
   },
   "image": {
     "url": "https://raw.githubusercontent.com/5hyuns/maya-workflow-kit-for-blender/master/docs/distribution/marketing/kit/readme_hero.png",
@@ -71,7 +71,7 @@
     "credit": "5hyuns"
   },
   "verification": {
-    "checked_at": "2026-12-03T08:32:16Z",
+    "checked_at": "2026-12-03T08:33:04Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -91,12 +91,12 @@
       "detail": "image/png, 510343 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-03T08:32:16Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-03T08:32:16Z",
+  "updated_at": "2026-12-03T08:33:04Z",
   "history": [
     {
       "operation_id": "d35cb714-b74e-4762-8898-7caa91a3a1fd",
@@ -106,6 +106,15 @@
       "payload_sha256": "3179756d982a92ad4bd47a7de841156ac302e6f314436ec7a672166584c7ee34",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "3d80d02c-09fb-43a5-9a98-8415dd826722",
+      "action": "update",
+      "at": "2026-12-03T08:33:04Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "e68effb029e1da055b583dc0461301d231371480283a45ac355404a955e6f0e8",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
