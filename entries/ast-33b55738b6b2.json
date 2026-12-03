@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-33b55738b6b2",
+  "name": "SFXMint (12,100+ CC0 sound effects library)",
+  "summary": "Searchable library of 12,100+ sound effects (UI, whooshes, impacts, ambience, footsteps, 8-bit, horror, animals) and 30 themed game packs, all dedicated CC0 1.0, in WAV and MP3 (most also OGG). Library sounds are AI-generated (Stability AI) plus procedural synthesis. JSON API and MCP server for coding agents.",
+  "category": "audio-sfx",
+  "tags": [
+    "sfx",
+    "sound-effects",
+    "cc0",
+    "game-audio",
+    "wav",
+    "mcp",
+    "ai-generated"
+  ],
+  "publisher": {
+    "name": "SFXMint (flreey)",
+    "url": "https://sfxmint.com/about"
+  },
+  "resource_url": "https://sfxmint.com/",
+  "download_url": "https://sfxmint.com/sounds",
+  "access": {
+    "model": "freemium",
+    "license": "CC0-1.0 (public library)",
+    "license_url": "https://sfxmint.com/license",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 for 3 downloads/day; packs from $5.99 one-time",
+    "notes": "Library is CC0, no attribution. Download service capped at 3 sounds/day without paying; sounds made with credits in AI Studio are NOT CC0. Library audio is AI-generated."
+  },
+  "procedure": [
+    "Search or browse at https://sfxmint.com/ (preview is free)",
+    "Download up to 3 sounds a day as WAV or MP3, no account needed",
+    "For more, buy a one-time credit pack, or use the API/MCP with a free key (same 3/day)"
+  ],
+  "stats": {
+    "count": "12,100+ sounds, 30 packs",
+    "size": "",
+    "formats": [
+      "WAV",
+      "MP3",
+      "OGG"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/Mahesh171819/status/2128358184830255247",
+    "author": "@Mahesh171819",
+    "published_at": "2026-12-03T05:18:28Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 50,
+    "why": "Clear CC0 licence page and a big catalog, but the free tier is throttled to 3 downloads/day, library is AI-generated, solo publisher, and the source post is low-signal/promotional. Held for review."
+  },
+  "image": {
+    "url": "https://sfxmint.com/og.png",
+    "alt": "SFXMint social card: free CC0 sound effects",
+    "credit": "SFXMint"
+  },
+  "verification": {
+    "checked_at": "2026-12-03T08:32:24Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 105960 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-03T08:32:24Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-03T08:32:24Z",
+  "history": [
+    {
+      "operation_id": "6fc717fa-c4cd-4aa2-bba9-4fbdca682f24",
+      "action": "submit",
+      "at": "2026-12-03T08:32:24Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "eae27bb547df48ea0e3d435a2526c2040de77c5cd2513c29bd2a084ac7563813",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
