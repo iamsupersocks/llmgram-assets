@@ -1,0 +1,113 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-e85ec51e317f",
+  "name": "OpenMono (open-source monospace font family by Anomaly)",
+  "summary": "Monospace family for code and terminals built on Iosevka: 90 styles (9 weights x 5 widths, upright and italic), code ligatures on by default that keep their cells so columns line up, plus Nerd (icon-patched) and Kinky variants. TTF for desktop, WOFF2 for the web.",
+  "category": "fonts",
+  "tags": [
+    "font",
+    "monospace",
+    "coding-font",
+    "ofl",
+    "ligatures",
+    "nerd-font",
+    "iosevka",
+    "terminal"
+  ],
+  "publisher": {
+    "name": "Anomaly (anomalyco)",
+    "url": "https://github.com/anomalyco"
+  },
+  "resource_url": "https://openmono.com/",
+  "download_url": "https://github.com/anomalyco/openmono/releases/tag/v1.001",
+  "access": {
+    "model": "open-source",
+    "license": "OFL-1.1",
+    "license_url": "https://github.com/anomalyco/openmono/blob/dev/OFL.txt",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "SIL OFL 1.1: free for personal and commercial use and bundling; font files may not be sold on their own. Derived from Iosevka (Belleve Invis)."
+  },
+  "procedure": [
+    "Open https://openmono.com/ to preview styles, or go to the GitHub release v1.001",
+    "Download OpenMono-1.001.zip (~51 MB), OpenMonoNerd-1.001.zip (~11 MB), OpenMonoKinky-1.001.zip or OpenMonoAll-1.001.zip (~113 MB, all three families)",
+    "Unzip; install the files in ttf/ on desktop (Font Book / Install / ~/.local/share/fonts) or self-host the woff2/ files on the web"
+  ],
+  "stats": {
+    "count": "90 styles (9 weights, 5 widths, upright + italic)",
+    "size": "OpenMono zip ~51 MB; All families ~113 MB",
+    "formats": [
+      "TTF",
+      "WOFF2"
+    ],
+    "cadence": "v1.001 released 2026-11-28; repo created 2026-11-17"
+  },
+  "source": {
+    "url": "https://x.com/adafruit/status/2128240544023474649",
+    "author": "@adafruit",
+    "published_at": "2026-12-02T21:31:01Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://github.com/anomalyco/openmono",
+      "author": "anomalyco",
+      "published_at": null,
+      "kind": "github"
+    },
+    {
+      "url": "https://x.com/blackorbird/status/2128052348794851524",
+      "author": "@blackorbird",
+      "published_at": "2026-12-02T09:03:11Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 80,
+    "why": "New OFL coding font with a large style matrix (90 styles incl. widths) and cell-preserving ligatures, from the OpenCode team; ~700 GitHub stars in two weeks, direct zip downloads, no signup."
+  },
+  "image": {
+    "url": "https://openmono.com/og/en.png?v=3ad14120",
+    "alt": "OpenMono social card showing the font name set in the monospace typeface",
+    "credit": "Anomaly / openmono.com"
+  },
+  "verification": {
+    "checked_at": "2026-12-03T08:31:40Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 11847 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-03T08:31:40Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-03T08:31:40Z",
+  "history": [
+    {
+      "operation_id": "79bdd770-ccc4-4dd1-b2f2-f6d991dd10fa",
+      "action": "submit",
+      "at": "2026-12-03T08:31:40Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "31f07dd2cedfe200334dc3807707e6b4112d56d7eafdfbd27d92aec6dc8b394b",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
