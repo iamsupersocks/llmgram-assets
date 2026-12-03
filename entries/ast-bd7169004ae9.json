@@ -59,7 +59,7 @@
   "related_sources": [],
   "verdict": {
     "score": 70,
-    "why": "Viral (2k+ stars in a day, 5k likes) and genuinely different: a tiny dependency-free modeling kernel agents can script instead of launching Blender. But 1 day old, single anonymous author, no release binaries yet, performance claims self-reported; 'rewrite of Blender' is marketing."
+    "why": "Viral (2k+ stars in a day) and genuinely different: a tiny dependency-free modeling kernel agents can script instead of launching Blender. 1 day old, single author, no release binaries (npm forma-3d 0.4.2 or build from source), benchmarks self-reported. Verified 2026-12-03: repo, GPL LICENSE, npm registry, hero image."
   },
   "image": {
     "url": "https://raw.githubusercontent.com/wrong-nebula/forma/main/assets/readme_hero.png",
@@ -67,7 +67,7 @@
     "credit": "wrong-nebula"
   },
   "verification": {
-    "checked_at": "2026-12-03T08:31:57Z",
+    "checked_at": "2026-12-03T08:32:56Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -87,12 +87,12 @@
       "detail": "image/png, 1098792 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-03T08:31:57Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-03T08:31:57Z",
+  "updated_at": "2026-12-03T08:32:56Z",
   "history": [
     {
       "operation_id": "a69dda08-a545-4ce2-8729-780a92bb20f0",
@@ -102,6 +102,15 @@
       "payload_sha256": "a502568aa6bc8093ee4e668e889dc0eb47bade0d8ac8bcc43ccff8ab19f0c508",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "8d09e9b3-39fe-40bb-acda-69d7e65a2b89",
+      "action": "update",
+      "at": "2026-12-03T08:32:56Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "9163cbc30ffdbe014c8dc91cb6d64a1b10fb5317be160d16eb35e063168848cb",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
