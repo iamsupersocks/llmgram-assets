@@ -1,0 +1,117 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-fcfb3d027fb8",
+  "name": "pixelfx (244 pixel-art effects as code)",
+  "summary": "Library of 244 pixel-art effects and animations in 21 categories (fire, explosions, water, ice, lightning, magic, melee, impacts, weather, UI, pickups, transitions, critters...), each one a small JavaScript file with no image files. Play and recolor them live, drop them into a browser game (canvas, Phaser, PixiJS, three.js) or export sprite sheets plus Aseprite-style JSON for Godot, Unity, GameMaker and other engines. Ships a Claude Code skill to make new effects.",
+  "category": "images-video",
+  "tags": [
+    "pixel-art",
+    "vfx",
+    "sprite-sheets",
+    "gamedev",
+    "godot",
+    "unity",
+    "phaser",
+    "javascript",
+    "mit"
+  ],
+  "publisher": {
+    "name": "Patch",
+    "url": "https://patch.gg/"
+  },
+  "resource_url": "https://github.com/patch-gg/pixelfx",
+  "download_url": "https://github.com/patch-gg/pixelfx/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/patch-gg/pixelfx/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT for code and effects, commercial use included. The Patch Pixel font in gallery/fonts is not covered (see NOTICE.md). Parts adapted from Hugo Duprez's MIT effects."
+  },
+  "procedure": [
+    "Browse and play the effects in the live gallery: https://patch-gg.github.io/pixelfx/",
+    "Download the repo zip or run npm i github:patch-gg/pixelfx",
+    "For a browser game, import the core and the effect file you want (no dependencies)",
+    "For Godot/Unity/other engines, export sprite sheets: node tools/render.mjs ice/frost-nova --sheet, or node tools/sheets.mjs for the whole library"
+  ],
+  "stats": {
+    "count": "244 effects in 21 categories (12 full character moves)",
+    "size": "",
+    "formats": [
+      "js",
+      "png",
+      "json",
+      "gif"
+    ],
+    "cadence": "repo created 2026-10-30; ~11k GitHub stars (checked 2026-12-04)"
+  },
+  "source": {
+    "url": "https://x.com/AIchanyi/status/2128693275494137920",
+    "author": "@AIchanyi",
+    "published_at": "2026-12-04T03:30:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://github.com/patch-gg/pixelfx",
+      "author": "patch-gg",
+      "published_at": null,
+      "kind": "github"
+    },
+    {
+      "url": "https://x.com/Tao_Builds/status/2128606924736544793",
+      "author": "@Tao_Builds",
+      "published_at": "2026-12-03T21:46:00Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 82,
+    "why": "Large, genuinely useful MIT library of procedural pixel-art VFX with sprite-sheet export for any engine; 11k stars and still being relayed. Backfill: repo dates from Oct 30, surfaced again by Dec 3-4 posts."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/patch-gg/pixelfx/main/docs/readme/montage.gif",
+    "alt": "Animated grid of 15 pixel-art effects: campfire, flaming skull, waterfall, plasma ball, portal, black hole, tornado and more",
+    "credit": "Patch (pixelfx README)"
+  },
+  "verification": {
+    "checked_at": "2026-12-04T08:38:00Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": false,
+    "image": {
+      "ok": false,
+      "status": 200,
+      "detail": "too large"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-04T08:38:00Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-04T08:38:00Z",
+  "history": [
+    {
+      "operation_id": "d094877b-2e1d-4d70-8af9-3170df1d5996",
+      "action": "submit",
+      "at": "2026-12-04T08:38:00Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "2f5f757ceb853e0133f718d4901422efaca3d39f23e7cb6238c8d0d394800cd1",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
