@@ -72,12 +72,12 @@
     "why": "Large, genuinely useful MIT library of procedural pixel-art VFX with sprite-sheet export for any engine; 11k stars and still being relayed. Backfill: repo dates from Oct 30, surfaced again by Dec 3-4 posts."
   },
   "image": {
-    "url": "https://raw.githubusercontent.com/patch-gg/pixelfx/main/docs/readme/montage.gif",
-    "alt": "Animated grid of 15 pixel-art effects: campfire, flaming skull, waterfall, plasma ball, portal, black hole, tornado and more",
-    "credit": "Patch (pixelfx README)"
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2128606865345196032/img/T19ZkjmAk7GOvG9h.jpg",
+    "alt": "Four pixelfx move frames: a grey pixel-art fighter winds up, casts and dashes with after-images toward a training dummy",
+    "credit": "Patch pixelfx, via @Tao_Builds video"
   },
   "verification": {
-    "checked_at": "2026-12-04T08:38:00Z",
+    "checked_at": "2026-12-04T08:38:57Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -90,11 +90,11 @@
       "status": 200,
       "detail": "reachable"
     },
-    "image_ok": false,
+    "image_ok": true,
     "image": {
-      "ok": false,
+      "ok": true,
       "status": 200,
-      "detail": "too large"
+      "detail": "image/jpg, 44573 bytes"
     }
   },
   "hold": true,
@@ -102,7 +102,7 @@
   "flags": [],
   "added_at": "2026-12-04T08:38:00Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-04T08:38:00Z",
+  "updated_at": "2026-12-04T08:38:57Z",
   "history": [
     {
       "operation_id": "d094877b-2e1d-4d70-8af9-3170df1d5996",
@@ -111,6 +111,15 @@
       "actor": "oauth:Cursor",
       "payload_sha256": "2f5f757ceb853e0133f718d4901422efaca3d39f23e7cb6238c8d0d394800cd1",
       "result": "created",
+      "status": "candidate"
+    },
+    {
+      "operation_id": "b78b4fb9-d49d-400c-ba8f-a00809f53e0a",
+      "action": "update",
+      "at": "2026-12-04T08:38:57Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "df9c6ddad3a274b6a370b5d5e646cfa6fae782bce372a35f51509e0b3e0bee73",
+      "result": "updated",
       "status": "candidate"
     }
   ]
