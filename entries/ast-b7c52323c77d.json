@@ -1,0 +1,111 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-b7c52323c77d",
+  "name": "Cozy Matcha Café (free low-poly asset pack)",
+  "summary": "14 hand-modeled low-poly props (23 objects) for a Kyoto-style matcha café street corner: cake, iced latte, table, stools, potted plant, hand-drawn signs and noren curtain, door, window, fence, pebble road, wall and ground. 3,862 triangles total, FBX and glTF, 1024 and 2048 texture atlases, for Unity, Godot and Unreal. Marked no generative AI.",
+  "category": "3d-models",
+  "tags": [
+    "low-poly",
+    "stylized",
+    "props",
+    "cafe",
+    "japan",
+    "fbx",
+    "gltf",
+    "unity",
+    "godot",
+    "unreal",
+    "no-ai"
+  ],
+  "publisher": {
+    "name": "YumeForge",
+    "url": "https://yumeforge.itch.io/"
+  },
+  "resource_url": "https://yumeforge.itch.io/cozy-matcha-cafe",
+  "download_url": "https://yumeforge.itch.io/cozy-matcha-cafe/purchase",
+  "access": {
+    "model": "free",
+    "license": "YumeForge custom license (itch.io page)",
+    "license_url": "https://yumeforge.itch.io/cozy-matcha-cafe",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 (name your own price)",
+    "notes": "Personal and commercial use, royalty-free, modifiable. No resale or redistribution of the raw assets, no inclusion in other asset packs."
+  },
+  "procedure": [
+    "Open https://yumeforge.itch.io/cozy-matcha-cafe",
+    "Click Download Now, then 'No thanks, just take me to the downloads' (or pay what you want)",
+    "Download MatchaCafe_Free_Pack.zip (876 kB)",
+    "Import the FBX or glTF files into Unity, Godot or Unreal; use alpha clip/cutout for the hand-drawn texture"
+  ],
+  "stats": {
+    "count": "14 assets / 23 objects",
+    "size": "876 kB zip",
+    "formats": [
+      "FBX",
+      "glTF"
+    ],
+    "cadence": "daily Matcha Café challenge; expansion announced"
+  },
+  "source": {
+    "url": "https://x.com/YumeForge/status/2128490402969792806",
+    "author": "@YumeForge",
+    "published_at": "2026-12-03T14:03:52Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/YumeForge/status/2128490404299358607",
+      "author": "@YumeForge",
+      "published_at": "2026-12-03T14:03:52Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 70,
+    "why": "Small but clean, game-ready, hand-made stylized pack with clear commercial terms and a no-signup $0 download. Limited scope (14 props), custom license rather than CC0."
+  },
+  "image": {
+    "url": "https://img.itch.zone/aW1nLzMzMTA2NjE2LnBuZw==/original/KNZqnS.png",
+    "alt": "Low-poly matcha café storefront with noren curtain, sign, table, stools, plant and matcha cake; 'FREE' badge",
+    "credit": "YumeForge"
+  },
+  "verification": {
+    "checked_at": "2026-12-04T08:38:07Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 952871 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-04T08:38:07Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-04T08:38:07Z",
+  "history": [
+    {
+      "operation_id": "6fecfb5c-f04d-4e3a-828f-8c91b7b37acd",
+      "action": "submit",
+      "at": "2026-12-04T08:38:07Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "efdff43c98b4320116a5d5a1eb4848fb9af755614815312884dc40fedc52537a",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
