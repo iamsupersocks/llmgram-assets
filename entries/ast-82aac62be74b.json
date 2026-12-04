@@ -79,7 +79,7 @@
     "credit": "Josh Puckett"
   },
   "verification": {
-    "checked_at": "2026-12-03T08:33:40Z",
+    "checked_at": "2026-12-04T08:39:55Z",
     "resource_ok": false,
     "resource": {
       "ok": false,
@@ -104,7 +104,7 @@
   "flags": [],
   "added_at": "2026-11-19T08:36:31Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-03T08:33:40Z",
+  "updated_at": "2026-12-04T08:39:55Z",
   "history": [
     {
       "operation_id": "0ef6830e-3b2d-4559-9e8d-ac46e2ca68be",
@@ -175,6 +175,15 @@
       "at": "2026-12-03T08:33:40Z",
       "actor": "oauth:Cursor",
       "payload_sha256": "563642164022a171c22bc399863460e7ceb9fa6ab59188e751bee00fca09a7ca",
+      "result": "updated",
+      "status": "candidate"
+    },
+    {
+      "operation_id": "077e9468-17e3-4d6c-8edd-d5ec8f871343",
+      "action": "update",
+      "at": "2026-12-04T08:39:55Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "670c2b4323e85a5bb55d1d0b9c203204f1e11b7d3cbf7915c8412ca6de554b67",
       "result": "updated",
       "status": "candidate"
     }
