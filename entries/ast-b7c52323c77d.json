@@ -63,7 +63,7 @@
   ],
   "verdict": {
     "score": 70,
-    "why": "Small but clean, game-ready, hand-made stylized pack with clear commercial terms and a no-signup $0 download. Limited scope (14 props), custom license rather than CC0."
+    "why": "Small but clean, game-ready, hand-made stylized pack with clear commercial terms and a no-signup $0 download. Limited scope (14 props), custom license rather than CC0. Verified 2026-12-04 from the box: page 200, purchase page 200 with 'No thanks' free path, download page lists MatchaCafe_Free_Pack.zip (876 kB), license read on itch page, og image checked."
   },
   "image": {
     "url": "https://img.itch.zone/aW1nLzMzMTA2NjE2LnBuZw==/original/KNZqnS.png",
@@ -71,7 +71,7 @@
     "credit": "YumeForge"
   },
   "verification": {
-    "checked_at": "2026-12-04T08:38:07Z",
+    "checked_at": "2026-12-04T08:39:31Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -91,12 +91,12 @@
       "detail": "image/png, 952871 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-04T08:38:07Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-04T08:38:07Z",
+  "updated_at": "2026-12-04T08:39:31Z",
   "history": [
     {
       "operation_id": "6fecfb5c-f04d-4e3a-828f-8c91b7b37acd",
@@ -106,6 +106,15 @@
       "payload_sha256": "efdff43c98b4320116a5d5a1eb4848fb9af755614815312884dc40fedc52537a",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "cf4f85b8-f754-4b3d-9313-11c2f8799284",
+      "action": "update",
+      "at": "2026-12-04T08:39:31Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "64fb19777d8b1457175bca202461c8a5fc9b91e308a1add93a989b845f427e35",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
