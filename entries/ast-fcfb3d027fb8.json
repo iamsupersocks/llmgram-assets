@@ -69,7 +69,7 @@
   ],
   "verdict": {
     "score": 82,
-    "why": "Large, genuinely useful MIT library of procedural pixel-art VFX with sprite-sheet export for any engine; 11k stars and still being relayed. Backfill: repo dates from Oct 30, surfaced again by Dec 3-4 posts."
+    "why": "Large, useful MIT library of procedural pixel-art VFX with sprite-sheet export for any engine; ~11k stars. Backfill: repo dates from Oct 30, surfaced again by Dec 3-4 posts. Verified 2026-12-04 from the box: repo 200, main.zip 200, LICENSE (MIT) read, gallery 200, image checked."
   },
   "image": {
     "url": "https://pbs.twimg.com/amplify_video_thumb/2128606865345196032/img/T19ZkjmAk7GOvG9h.jpg",
@@ -77,7 +77,7 @@
     "credit": "Patch pixelfx, via @Tao_Builds video"
   },
   "verification": {
-    "checked_at": "2026-12-04T08:38:57Z",
+    "checked_at": "2026-12-04T08:39:31Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -97,12 +97,12 @@
       "detail": "image/jpg, 44573 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-04T08:38:00Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-04T08:38:57Z",
+  "updated_at": "2026-12-04T08:39:31Z",
   "history": [
     {
       "operation_id": "d094877b-2e1d-4d70-8af9-3170df1d5996",
@@ -121,6 +121,15 @@
       "payload_sha256": "df9c6ddad3a274b6a370b5d5e646cfa6fae782bce372a35f51509e0b3e0bee73",
       "result": "updated",
       "status": "candidate"
+    },
+    {
+      "operation_id": "befb29c2-c9ae-4ad1-b368-0b839dd9fb1f",
+      "action": "update",
+      "at": "2026-12-04T08:39:31Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "2931a372b727b18ea92d5940bfbffc363218c95bd7f19a9fd7b9741751748764",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
