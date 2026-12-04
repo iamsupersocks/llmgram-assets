@@ -1,0 +1,119 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-97b53a1c9cfe",
+  "name": "Molmo 3 (Ai2 open 3D-aware vision-language model, 4B/8B)",
+  "summary": "Open-weight vision-language models from Ai2 that add 3D perception to image/video understanding: metric depth at a point, surface normals, camera field of view, matching the same point across views (incl. occlusion), 2D/3D pointing, segmentation masks and 3D bounding boxes from text, plus spatial and embodied reasoning (grasp points, motion directions). Useful for robotics, AR and 3D scene tooling on one GPU.",
+  "category": "models-weights",
+  "tags": [
+    "vision-language",
+    "3d-perception",
+    "depth",
+    "surface-normals",
+    "segmentation",
+    "robotics",
+    "open-weights",
+    "apache-2.0"
+  ],
+  "publisher": {
+    "name": "Ai2 (Allen Institute for AI)",
+    "url": "https://allenai.org/"
+  },
+  "resource_url": "https://huggingface.co/allenai/Molmo3-8B",
+  "download_url": "https://huggingface.co/allenai/Molmo3-4B",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://huggingface.co/allenai/Molmo3-8B",
+    "commercial_use": "restricted",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Apache 2.0 weights, but Ai2 states intended for research/education under its Responsible Use Guidelines and trained on third-party datasets limited to academic non-commercial research. Check before commercial use. Training code/data announced as coming soon."
+  },
+  "procedure": [
+    "Open https://huggingface.co/allenai/Molmo3-4B (or Molmo3-8B); no gating",
+    "Download the safetensors with huggingface-cli download allenai/Molmo3-4B",
+    "Load with Transformers using trust_remote_code=True (vLLM implementation also provided)",
+    "Optional: try the hosted demo at playground.allenai.org"
+  ],
+  "stats": {
+    "count": "2 models (4B, 8B/9B params)",
+    "size": "~20 GB (4B) and ~35 GB (8B) fp32 safetensors",
+    "formats": [
+      "safetensors"
+    ],
+    "cadence": "released 2026-12-03"
+  },
+  "source": {
+    "url": "https://x.com/allen_ai/status/2128523607835807865",
+    "author": "@allen_ai",
+    "published_at": "2026-12-03T16:15:49Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "author": "Ai2",
+      "published_at": "2026-12-03T00:00:00Z",
+      "kind": "article"
+    },
+    {
+      "url": "https://github.com/allenai/molmo3",
+      "author": "allenai",
+      "published_at": null,
+      "kind": "github"
+    },
+    {
+      "url": "https://x.com/cdjkim_ai/status/2128646785296175599",
+      "author": "@cdjkim_ai",
+      "published_at": "2026-12-04T00:25:16Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 78,
+    "why": "Primary Ai2 release with ungated open weights on HF; brings depth, normals, multi-view matching and 3D boxes into one open model, directly relevant to 3D/vision/robotics tooling. Commercial use muddied by research-use intent and non-commercial training data; code/data not yet posted."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/ext_tw_video_thumb/2128523531071680512/pu/img/KtOHLyNSmbjE-cok.jpg",
+    "alt": "",
+    "credit": "@allen_ai"
+  },
+  "verification": {
+    "checked_at": "2026-12-04T08:38:28Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 26648 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-04T08:38:28Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-04T08:38:28Z",
+  "history": [
+    {
+      "operation_id": "3c589359-536a-4d5b-803d-ad70d99f5292",
+      "action": "submit",
+      "at": "2026-12-04T08:38:28Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "d27a8d544d74734a6bd429d73c26099beb57d99e24b748ddb7df8dd26f03595e",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
