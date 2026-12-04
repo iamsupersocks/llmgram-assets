@@ -74,12 +74,12 @@
     "why": "Primary Ai2 release with ungated open weights on HF; brings depth, normals, multi-view matching and 3D boxes into one open model, directly relevant to 3D/vision/robotics tooling. Commercial use muddied by research-use intent and non-commercial training data; code/data not yet posted."
   },
   "image": {
-    "url": "https://pbs.twimg.com/ext_tw_video_thumb/2128523531071680512/pu/img/KtOHLyNSmbjE-cok.jpg",
-    "alt": "",
-    "credit": "@allen_ai"
+    "url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+    "alt": "Molmo 3 banner: three wireframe cubes with the same point matched across views, including an occluded one",
+    "credit": "Ai2 (Hugging Face blog)"
   },
   "verification": {
-    "checked_at": "2026-12-04T08:38:28Z",
+    "checked_at": "2026-12-04T08:39:27Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -96,15 +96,15 @@
     "image": {
       "ok": true,
       "status": 200,
-      "detail": "image/jpg, 26648 bytes"
+      "detail": "image/png, 91614 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-04T08:38:28Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-04T08:38:28Z",
+  "updated_at": "2026-12-04T08:39:27Z",
   "history": [
     {
       "operation_id": "3c589359-536a-4d5b-803d-ad70d99f5292",
@@ -114,6 +114,15 @@
       "payload_sha256": "d27a8d544d74734a6bd429d73c26099beb57d99e24b748ddb7df8dd26f03595e",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "b2488a25-e573-467d-8075-3b3929f090a4",
+      "action": "update",
+      "at": "2026-12-04T08:39:27Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "d050d0a2fafb622e9792085bdad5877960b1e4c8e3d6902b07d8ebdf79e475a7",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
