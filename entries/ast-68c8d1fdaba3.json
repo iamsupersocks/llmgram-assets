@@ -69,7 +69,7 @@
     "credit": "ycz15262746 / Surface Fleck Rendering (test model not distributed)"
   },
   "verification": {
-    "checked_at": "2026-12-05T08:34:55Z",
+    "checked_at": "2026-12-05T08:35:07Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -89,12 +89,12 @@
       "detail": "image/jpg, 92334 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-05T08:34:55Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-05T08:34:55Z",
+  "updated_at": "2026-12-05T08:35:07Z",
   "history": [
     {
       "operation_id": "d1d95ad4-dde2-4f7d-b99c-0a9073192490",
@@ -104,6 +104,15 @@
       "payload_sha256": "124476e6fe105bf8fa6f01759106973060096d3387e00ed99b2dabbf6d7fb767",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "630aad5f-d42c-4043-9372-5a2e87a97ee4",
+      "action": "update",
+      "at": "2026-12-05T08:35:07Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "2a1dcbac4f7518e1a8ab4f446affada8d10f3aa2708765ef14c222e889269859",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
