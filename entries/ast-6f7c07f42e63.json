@@ -61,7 +61,7 @@
     "credit": "sprite32.com / Dane Marguglio"
   },
   "verification": {
-    "checked_at": "2026-12-05T08:34:37Z",
+    "checked_at": "2026-12-05T08:35:03Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -81,12 +81,12 @@
       "detail": "image/png, 78829 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-05T08:34:37Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-05T08:34:37Z",
+  "updated_at": "2026-12-05T08:35:03Z",
   "history": [
     {
       "operation_id": "51208a7c-9292-4d2e-9c95-97ad76c8f8f9",
@@ -96,6 +96,15 @@
       "payload_sha256": "1780a5ea0b180c8f31d707b48aefe886463b93b04fdf45bd38451b99903e4a2f",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "6eb9c70a-67c6-4326-a3e6-90e739413404",
+      "action": "update",
+      "at": "2026-12-05T08:35:03Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "17fb0a018d77a569b58741df1c0567da4ee8b3e71085149f89051a5001cf3f28",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
