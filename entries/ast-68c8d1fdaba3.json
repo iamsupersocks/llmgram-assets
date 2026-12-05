@@ -1,0 +1,109 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-68c8d1fdaba3",
+  "name": "Surface Fleck Rendering v0.1 (3D-to-pixel-art technique, three.js)",
+  "summary": "Experimental 3D pixel-art renderer: instead of downscaling the whole screen, it Poisson-samples a model's surface into tens of thousands of camera-facing square 'flecks' that keep skinning weights, morph targets and smoothed normals, so pixels stay attached to the 3D surface with less shimmer under free camera and animation. Ships a browser comparison tool (drop your own .glb) and an offline Node converter that bakes a rigged .glb into a fleck .glb for Godot 4 or three.js.",
+  "category": "tools",
+  "tags": [
+    "pixel-art",
+    "shader",
+    "three.js",
+    "glb",
+    "rendering",
+    "godot",
+    "stylized",
+    "npr"
+  ],
+  "publisher": {
+    "name": "ycz15262746",
+    "url": "https://github.com/ycz15262746"
+  },
+  "resource_url": "https://github.com/ycz15262746/Surface-Fleck-Rendering",
+  "download_url": "https://github.com/ycz15262746/Surface-Fleck-Rendering",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/ycz15262746/Surface-Fleck-Rendering/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "v0.1.0 experimental prototype, author says long-term maintenance is not guaranteed. No character models included; bring your own .glb/.gltf you have rights to."
+  },
+  "procedure": [
+    "Install Node.js 18+",
+    "git clone https://github.com/ycz15262746/Surface-Fleck-Rendering && npm install && npm start",
+    "Open http://127.0.0.1:5173 and drop your own .glb/.gltf to compare original / screen-grid / Surface Fleck side by side",
+    "Offline: node converter/bake_flecks_glb.mjs in.glb out.glb --spacing=0.006 to export a fleck .glb that keeps bones, morphs and animations"
+  ],
+  "stats": {
+    "count": "web tool + CLI converter",
+    "size": "small repo (only dependency: three)",
+    "formats": [
+      "GLB",
+      "glTF",
+      "GLSL"
+    ],
+    "cadence": "v0.1.0, created 2026-12-03"
+  },
+  "source": {
+    "url": "https://x.com/yang2759476793/status/2128776215029023163",
+    "author": "@yang2759476793",
+    "published_at": "2026-12-04T08:59:35Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://www.youtube.com/watch?v=-kddbUOCXjQ",
+      "author": "ycz15262746",
+      "published_at": null,
+      "kind": "website"
+    }
+  ],
+  "verdict": {
+    "score": 55,
+    "why": "Original, well-documented technique for 3D pixel art with a working converter and bilingual principles docs; MIT licence read. Brand-new v0.1 prototype with 1 star and no maintenance promise, so value is mainly as a reference/starting point for TAs and shader devs."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/ycz15262746/Surface-Fleck-Rendering/main/docs/preview.jpg",
+    "alt": "Three-column comparison: original 3D character, screen-grid pixelation, and Surface Fleck rendering",
+    "credit": "ycz15262746 / Surface Fleck Rendering (test model not distributed)"
+  },
+  "verification": {
+    "checked_at": "2026-12-05T08:34:55Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 92334 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-05T08:34:55Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-05T08:34:55Z",
+  "history": [
+    {
+      "operation_id": "d1d95ad4-dde2-4f7d-b99c-0a9073192490",
+      "action": "submit",
+      "at": "2026-12-05T08:34:55Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "124476e6fe105bf8fa6f01759106973060096d3387e00ed99b2dabbf6d7fb767",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
