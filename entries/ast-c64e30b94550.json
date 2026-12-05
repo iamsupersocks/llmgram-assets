@@ -1,0 +1,101 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-c64e30b94550",
+  "name": "Fantasy Item Shop Kit (low-poly, free 15-model version)",
+  "summary": "Low-poly fantasy shop asset pack in GLB and FBX: a modular shop building on a 2 m grid, furniture, street props and 19 shop goods (potions, scrolls, gems, weapons). The free version gives 15 models (shop goods, barrel, crate) plus a model viewer; the full pack adds 50 models and a playable Godot 4.6 shop demo. One 128 px palette texture, real-world scale, animated doors, drawers and chest lid.",
+  "category": "3d-models",
+  "tags": [
+    "low-poly",
+    "fantasy",
+    "godot",
+    "props",
+    "modular",
+    "glb",
+    "fbx",
+    "medieval",
+    "shop"
+  ],
+  "publisher": {
+    "name": "snuow Games",
+    "url": "https://snuowgames.itch.io/"
+  },
+  "resource_url": "https://snuowgames.itch.io/fantasy-item-shop-kit",
+  "download_url": "https://snuowgames.itch.io/fantasy-item-shop-kit",
+  "access": {
+    "model": "freemium",
+    "license": "snuow Games pack licence (LICENSE.txt)",
+    "license_url": "https://snuowgames.itch.io/fantasy-item-shop-kit",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 free version (15 models); full $4.99; source + .blend $7.99",
+    "notes": "Commercial and non-commercial projects OK, modifications OK, credit optional. No reselling or redistributing the files, no use as AI/ML training data. Models made via Python-for-Blender code written with an AI assistant (disclosed)."
+  },
+  "procedure": [
+    "Open https://snuowgames.itch.io/fantasy-item-shop-kit",
+    "Under the demo/free uploads, click Download on \"Free version – 15 models + viewer\" (1 MB), no payment needed",
+    "Import the GLB/FBX files into Godot, Blender, Unity or Unreal; buy the $4.99 full version for the other 35 models and the Godot shop demo"
+  ],
+  "stats": {
+    "count": "15 free models (50 in full pack)",
+    "size": "1 MB (free); 5 MB full; 6 MB source",
+    "formats": [
+      "GLB",
+      "FBX"
+    ],
+    "cadence": "v1.0.0 released 2026-12-05"
+  },
+  "source": {
+    "url": "https://x.com/snuowGames/status/2129108997274009972",
+    "author": "@snuowGames",
+    "published_at": "2026-12-05T07:01:56Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 58,
+    "why": "Clean, game-ready low-poly set with real specs (tri counts, scale, pivots, palette texture) and a free tier that downloads without payment. Licence read on the itch page: commercial OK, no resale or AI training. Free tier is small (15 goods props); the shop building itself is paid."
+  },
+  "image": {
+    "url": "https://img.itch.zone/aW1nLzMzMzE4OTgyLnBuZw==/original/%2BWRvun.png",
+    "alt": "Low-poly half-timbered fantasy shop with red roof, well, barrel and cart",
+    "credit": "snuow Games"
+  },
+  "verification": {
+    "checked_at": "2026-12-05T08:34:44Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 289559 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-05T08:34:44Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-05T08:34:44Z",
+  "history": [
+    {
+      "operation_id": "084f92a3-1d7c-41ff-8e61-27c8dc79fe11",
+      "action": "submit",
+      "at": "2026-12-05T08:34:44Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "c8bb54bc3285d701afa112e3dcdb6b457b4f9e9b63dd77e6fb4ee6a366c507f1",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
