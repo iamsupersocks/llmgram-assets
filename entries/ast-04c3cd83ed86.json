@@ -64,6 +64,12 @@
       "author": "@VibeCodeReview",
       "published_at": "2026-11-20T02:31:02Z",
       "kind": "x_post"
+    },
+    {
+      "url": "https://cgpress.org/archives/rgb-mocap-open-source-ai-motion-capture-software.html",
+      "author": "CGPress (@cgpress)",
+      "published_at": "2026-12-04T19:22:29Z",
+      "kind": "article"
     }
   ],
   "verdict": {
@@ -76,7 +82,7 @@
     "credit": "toyxyz / RGB MoCap"
   },
   "verification": {
-    "checked_at": "2026-11-20T08:40:18Z",
+    "checked_at": "2026-12-05T08:35:14Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -101,7 +107,7 @@
   "flags": [],
   "added_at": "2026-11-08T08:50:58Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-11-20T08:40:18Z",
+  "updated_at": "2026-12-05T08:35:14Z",
   "history": [
     {
       "operation_id": "3c57ee7a-9d16-4ba3-a8bb-e01436d4d38a",
@@ -118,6 +124,15 @@
       "at": "2026-11-20T08:40:18Z",
       "actor": "oauth:Cursor",
       "payload_sha256": "bc8f4dc3ddcac4e71d238d863f46dbb02c780973e910c0be7fe75cd535302d1d",
+      "result": "updated",
+      "status": "candidate"
+    },
+    {
+      "operation_id": "82e74237-2ff4-444e-8ed7-c12526583bbe",
+      "action": "update",
+      "at": "2026-12-05T08:35:14Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "413d8e28041e573e44cfa9f6e3e4f35c82bb53c19c2abb340e24436095a5701a",
       "result": "updated",
       "status": "candidate"
     }
