@@ -61,7 +61,7 @@
     "credit": "snuow Games"
   },
   "verification": {
-    "checked_at": "2026-12-05T08:34:44Z",
+    "checked_at": "2026-12-05T08:35:07Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -81,12 +81,12 @@
       "detail": "image/png, 289559 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-05T08:34:44Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-05T08:34:44Z",
+  "updated_at": "2026-12-05T08:35:07Z",
   "history": [
     {
       "operation_id": "084f92a3-1d7c-41ff-8e61-27c8dc79fe11",
@@ -96,6 +96,15 @@
       "payload_sha256": "c8bb54bc3285d701afa112e3dcdb6b457b4f9e9b63dd77e6fb4ee6a366c507f1",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "2f78d690-2b4b-4e04-9880-b946a33161a8",
+      "action": "update",
+      "at": "2026-12-05T08:35:07Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "2e77e3bd8cc111e739a1975fa3459a1151f7d7ae4f119c1c66a0b9b5e678c9b1",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
