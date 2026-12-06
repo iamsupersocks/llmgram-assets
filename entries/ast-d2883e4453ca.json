@@ -1,0 +1,102 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-d2883e4453ca",
+  "name": "ComfyUI PBR Material Generator",
+  "summary": "ComfyUI custom node that turns a single image into a full PBR set (de-lit Albedo, Depth/Height, Normal, Roughness, Metalness, multi-scale AO) using GPU shader math, no AI weights to download. Includes an interactive Three.js preview with HDR/EXR lighting and one-click export of the displaced mesh to GLB or OBJ.",
+  "category": "tools",
+  "tags": [
+    "comfyui",
+    "pbr",
+    "textures",
+    "normal-map",
+    "materials",
+    "threejs",
+    "glb",
+    "obj"
+  ],
+  "publisher": {
+    "name": "aimpowerment",
+    "url": "https://github.com/aimpowerment"
+  },
+  "resource_url": "https://github.com/aimpowerment/ComfyUI-PBR-Material-Generator",
+  "download_url": "https://github.com/aimpowerment/ComfyUI-PBR-Material-Generator/releases",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/aimpowerment/ComfyUI-PBR-Material-Generator/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Bundles Three.js and fflate (MIT). Requires a local ComfyUI install."
+  },
+  "procedure": [
+    "In ComfyUI Manager > Custom Nodes Manager, search 'PBR Material Generator' and install",
+    "Or: cd ComfyUI/custom_nodes && git clone the repo, then restart ComfyUI",
+    "Add node: Right-click > Add Node > 3D/Preview > PBR Material Generator, connect an IMAGE",
+    "Export maps, or the displaced mesh as GLB/OBJ"
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "PNG",
+      "GLB",
+      "OBJ"
+    ],
+    "cadence": "v1.0.0 (2026-11-22)"
+  },
+  "source": {
+    "url": "https://x.com/dextune/status/2129410247769162134",
+    "author": "@dextune",
+    "published_at": "2026-12-06T02:59:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 62,
+    "why": "Useful, lightweight image-to-PBR workflow inside ComfyUI with permissive license and no model downloads; small repo (~64 stars), heuristic maps rather than learned ones."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/HYyGaOjbwAAkxT_.jpg?name=orig",
+    "alt": "",
+    "credit": "@dextune"
+  },
+  "verification": {
+    "checked_at": "2026-12-06T08:32:02Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 312288 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-06T08:32:02Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-06T08:32:02Z",
+  "history": [
+    {
+      "operation_id": "a5306fa4-888e-4e1b-9891-14f185b633d9",
+      "action": "submit",
+      "at": "2026-12-06T08:32:02Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "88427a56268ba9d28b43d49dd7496a2991a6a500c3d393454a3ff7a178bc4ce2",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
