@@ -63,11 +63,11 @@
   },
   "image": {
     "url": "https://img.itch.zone/aW1nLzMzMzUzNjQwLnBuZw==/original/kHcQ0K.png",
-    "alt": "",
+    "alt": "Fishing shack on a modular wooden dock with lobster traps, crates and a barrel over blue water",
     "credit": "Cor-sys"
   },
   "verification": {
-    "checked_at": "2026-12-06T08:31:37Z",
+    "checked_at": "2026-12-06T08:32:52Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -87,12 +87,12 @@
       "detail": "image/png, 1228930 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-06T08:31:37Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-06T08:31:37Z",
+  "updated_at": "2026-12-06T08:32:52Z",
   "history": [
     {
       "operation_id": "f3fafd3f-dd93-421f-add3-f3859a17e4f7",
@@ -102,6 +102,15 @@
       "payload_sha256": "a71c1b4939104fd3d64264c679b9c8a172aa345dd85fbd78f779b5a5fd3477a1",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "29661adc-c291-4fef-8b52-c3e70b133b6c",
+      "action": "update",
+      "at": "2026-12-06T08:32:52Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "ba9d30a9f95ae53c2cefe641371800ee1296b5cd01b99ec6d9758af5c939031a",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
