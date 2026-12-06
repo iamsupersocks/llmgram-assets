@@ -1,0 +1,127 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-f5bdcd9edcc4",
+  "name": "USDCraft v2 (NVIDIA)",
+  "summary": "Open-source agentic pipeline from NVIDIA/NTU/PKU that turns a text prompt, reference image or mesh+photo into a simulation-ready 3D asset written as a Python program, exported to URDF, USD and USDZ. v2 adds soft/flexible bodies (cloth, soft solids, cables, liquids), PhysX action tests (drop, squeeze, fold, hang, pour) and simulation in the viewer. Companion Apache-2.0 datasets USDCraft-10K and USDCraft-Daily-10K on Hugging Face.",
+  "category": "simulation",
+  "tags": [
+    "usd",
+    "urdf",
+    "physx",
+    "isaac-sim",
+    "procedural",
+    "agentic",
+    "articulated",
+    "soft-body",
+    "robotics",
+    "nvidia"
+  ],
+  "publisher": {
+    "name": "NVIDIA Research (NVlabs)",
+    "url": "https://github.com/NVlabs"
+  },
+  "resource_url": "https://github.com/NVlabs/USDCraft",
+  "download_url": "https://github.com/NVlabs/USDCraft",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/NVlabs/USDCraft/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 code; needs an LLM API (default GPT-6.2 Astra, ~$0.30/asset) or Codex",
+    "notes": "Code and example assets Apache-2.0; datasets Apache-2.0 on HF. Generation calls a paid OpenAI-compatible API (or Codex). Optional PhysX evals need Isaac Sim (its own license)."
+  },
+  "procedure": [
+    "Clone https://github.com/NVlabs/USDCraft",
+    "Install with uv per README, then run `usdcraft setup` (installs Chromium for renders)",
+    "Copy .env.example to .env and set OPENAI_API_KEY (or OPENAI_BASE_URL for a compatible endpoint), or use the Codex quickstart",
+    "Generate from text/image or reconstruct from mesh+photo; export URDF/USD/USDZ",
+    "Optional: `usdcraft eval` runs PhysX action tests (Isaac Sim env)",
+    "Datasets: huggingface.co/datasets/nvidia/USDCraft-10K and nvidia/USDCraft-Daily-10K"
+  ],
+  "stats": {
+    "count": "Datasets: USDCraft-10K + USDCraft-Daily-10K",
+    "size": "",
+    "formats": [
+      "USD",
+      "USDZ",
+      "URDF",
+      "GLB",
+      "Python"
+    ],
+    "cadence": "v1 Oct 2026, v2 Dec 2026"
+  },
+  "source": {
+    "url": "https://x.com/Anhangln/status/2129438585254211784",
+    "author": "@Anhangln",
+    "published_at": "2026-12-06T04:51:36Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/deweytn/status/2129242428494225561",
+      "author": "@deweytn",
+      "published_at": "2026-12-05T15:52:09Z",
+      "kind": "x_post"
+    },
+    {
+      "url": "https://nvlabs.github.io/USDCraft/v2/",
+      "author": "NVlabs",
+      "published_at": null,
+      "kind": "website"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.03411",
+      "author": "",
+      "published_at": null,
+      "kind": "article"
+    }
+  ],
+  "verdict": {
+    "score": 80,
+    "why": "Permissive (Apache-2.0) NVIDIA release producing physics-typed, sim-ready assets beyond rigid bodies, plus large open datasets. Caveat: generation depends on a paid LLM API; Isaac Sim needed for evals."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2129242159056351232/img/-9xFVsx-RU2jrIl3.jpg",
+    "alt": "",
+    "credit": "@deweytn"
+  },
+  "verification": {
+    "checked_at": "2026-12-06T08:31:46Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 75230 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-06T08:31:46Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-06T08:31:46Z",
+  "history": [
+    {
+      "operation_id": "d4f63893-4ed8-482e-9ecf-df6ed8cef398",
+      "action": "submit",
+      "at": "2026-12-06T08:31:46Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "f55267b5a6ab7486c66b52cc129dc58d2056760499ae8c371b2fde42d0d8e5c4",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
