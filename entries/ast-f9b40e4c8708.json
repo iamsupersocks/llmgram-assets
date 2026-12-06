@@ -64,11 +64,11 @@
   },
   "image": {
     "url": "https://pbs.twimg.com/amplify_video_thumb/2129089261206933504/img/HZhIMnVU2gfyDkhS.jpg",
-    "alt": "",
-    "credit": "@cutetoxicguy"
+    "alt": "Input video of a dog jumping through a hoop next to its 4D reconstruction",
+    "credit": "4DAnything authors via @cutetoxicguy"
   },
   "verification": {
-    "checked_at": "2026-12-06T08:31:54Z",
+    "checked_at": "2026-12-06T08:32:57Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -88,12 +88,12 @@
       "detail": "image/jpg, 37779 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-06T08:31:54Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-06T08:31:54Z",
+  "updated_at": "2026-12-06T08:32:57Z",
   "history": [
     {
       "operation_id": "cbfe2e09-9ecc-4cca-9daf-d3d029d51d05",
@@ -103,6 +103,15 @@
       "payload_sha256": "be624ca7ea142a430775cd1335e9500a2cd4a33de6f317c2a1c2be8ecd9d4d41",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "efff9b26-bc7f-416d-b745-030c6b1bdc72",
+      "action": "update",
+      "at": "2026-12-06T08:32:57Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "67baaa2115d4acd09a85622114c286f427d151f25e2db89955bb008eb3b2a41c",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
