@@ -57,11 +57,11 @@
   },
   "image": {
     "url": "https://pbs.twimg.com/media/HYq_z77acAAtxUg.png?name=orig",
-    "alt": "",
-    "credit": "@lazyneonstudio"
+    "alt": "Pixel-art neon night office with desks, gaming chairs, monitors, server rack and neon signs",
+    "credit": "lazyneonstudio"
   },
   "verification": {
-    "checked_at": "2026-12-06T08:32:08Z",
+    "checked_at": "2026-12-06T08:33:06Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -81,12 +81,12 @@
       "detail": "image/png, 71367 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-06T08:32:08Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-06T08:32:08Z",
+  "updated_at": "2026-12-06T08:33:06Z",
   "history": [
     {
       "operation_id": "4a7b328c-7539-4a68-902a-abd66e969cb9",
@@ -96,6 +96,15 @@
       "payload_sha256": "32c036457c1d725499e7d509039077d61753aeaad70b2bb10d88f7daf2e3e3ea",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "411b92ee-55ae-44df-8761-c62a18321c00",
+      "action": "update",
+      "at": "2026-12-06T08:33:06Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "0a880cc8c7539e61ff6a76b1ad72891cffc165e3a75087acc6e7e2d0a64a355f",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
