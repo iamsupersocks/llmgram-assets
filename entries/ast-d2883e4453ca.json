@@ -58,11 +58,11 @@
   },
   "image": {
     "url": "https://pbs.twimg.com/media/HYyGaOjbwAAkxT_.jpg?name=orig",
-    "alt": "",
+    "alt": "Ornate PBR sphere with its six generated maps: albedo, height, normal, roughness, metalness, AO",
     "credit": "@dextune"
   },
   "verification": {
-    "checked_at": "2026-12-06T08:32:02Z",
+    "checked_at": "2026-12-06T08:33:06Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -82,12 +82,12 @@
       "detail": "image/jpg, 312288 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-06T08:32:02Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-06T08:32:02Z",
+  "updated_at": "2026-12-06T08:33:06Z",
   "history": [
     {
       "operation_id": "a5306fa4-888e-4e1b-9891-14f185b633d9",
@@ -97,6 +97,15 @@
       "payload_sha256": "88427a56268ba9d28b43d49dd7496a2991a6a500c3d393454a3ff7a178bc4ce2",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "87651d36-0724-4717-b29e-cbb663941798",
+      "action": "update",
+      "at": "2026-12-06T08:33:06Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "c201b6edfd7b55187ab9877b3646d771920b7b26af27d4458dc1cf38b6f75b12",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
