@@ -83,11 +83,11 @@
   },
   "image": {
     "url": "https://pbs.twimg.com/amplify_video_thumb/2129242159056351232/img/-9xFVsx-RU2jrIl3.jpg",
-    "alt": "",
-    "credit": "@deweytn"
+    "alt": "Simulated desk scene with lamp, mug, headphones and books generated as USDCraft v2 sim-ready assets",
+    "credit": "NVIDIA Research via @deweytn"
   },
   "verification": {
-    "checked_at": "2026-12-06T08:31:46Z",
+    "checked_at": "2026-12-06T08:32:57Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -107,12 +107,12 @@
       "detail": "image/jpg, 75230 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-06T08:31:46Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-06T08:31:46Z",
+  "updated_at": "2026-12-06T08:32:57Z",
   "history": [
     {
       "operation_id": "d4f63893-4ed8-482e-9ecf-df6ed8cef398",
@@ -122,6 +122,15 @@
       "payload_sha256": "f55267b5a6ab7486c66b52cc129dc58d2056760499ae8c371b2fde42d0d8e5c4",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "132b020d-7273-4a6c-a836-407dc6ec7c99",
+      "action": "update",
+      "at": "2026-12-06T08:32:57Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "f66106938ca673edd4e99b627977498bafe9e87fe433cf96f375de612d66e87a",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
