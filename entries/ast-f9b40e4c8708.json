@@ -1,0 +1,108 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-f9b40e4c8708",
+  "name": "4DAnything (video-to-4D reconstruction)",
+  "summary": "CMU feed-forward model that reconstructs a complete, moving 3D object from a casual monocular video in one pass: output is canonical Gaussian splats with per-frame deformation that you can orbit over time. Inference code and weights released 2026-12-01; built on SAM 3D Objects, TRELLIS latents and VGGT-Omega.",
+  "category": "models-weights",
+  "tags": [
+    "4d",
+    "gaussian-splatting",
+    "video-to-3d",
+    "reconstruction",
+    "dynamic",
+    "sam-3d-objects",
+    "research"
+  ],
+  "publisher": {
+    "name": "Carnegie Mellon University (Chang, Litman et al.)",
+    "url": "https://4danything.github.io/"
+  },
+  "resource_url": "https://github.com/nathalie000/4DAnything",
+  "download_url": "https://huggingface.co/ncc2/4DAnything",
+  "access": {
+    "model": "free-with-signup",
+    "license": "MIT (code); SAM License (weights)",
+    "license_url": "https://github.com/nathalie000/4DAnything/blob/main/LICENSE",
+    "commercial_use": "restricted",
+    "signup_required": true,
+    "price": "$0",
+    "notes": "Weights under Meta SAM License. Requires gated HF access to facebook/sam-3d-objects and VGGT-Omega (FAIR Noncommercial Research License), so the full pipeline is non-commercial. Linux + NVIDIA GPU >=24 GB."
+  },
+  "procedure": [
+    "git clone https://github.com/nathalie000/4DAnything and init submodules",
+    "Create a Python 3.11 env, pip install -r requirements.txt && pip install -e .",
+    "Request access on HF to facebook/sam-3d-objects and facebook/VGGT-Omega, then `hf auth login`",
+    "Run scripts/download_checkpoints.sh (pulls ncc2/4DAnything weights)",
+    "Run inference/precompute.py, infer.py and visualize.py on your clip"
+  ],
+  "stats": {
+    "count": "",
+    "size": "3 checkpoints (ss.pt, slat.pt, decoder.pt)",
+    "formats": [
+      "PyTorch",
+      "Gaussian splats"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/cutetoxicguy/status/2129319910115348830",
+    "author": "@cutetoxicguy",
+    "published_at": "2026-12-05T21:00:02Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://4danything.github.io/",
+      "author": "",
+      "published_at": null,
+      "kind": "website"
+    }
+  ],
+  "verdict": {
+    "score": 68,
+    "why": "Real code + weights for in-the-wild dynamic object capture from video (rare). Held back by non-commercial VGGT-Omega dependency, gated weights and 24 GB+ GPU requirement."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2129089261206933504/img/HZhIMnVU2gfyDkhS.jpg",
+    "alt": "",
+    "credit": "@cutetoxicguy"
+  },
+  "verification": {
+    "checked_at": "2026-12-06T08:31:54Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 37779 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-06T08:31:54Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-06T08:31:54Z",
+  "history": [
+    {
+      "operation_id": "cbfe2e09-9ecc-4cca-9daf-d3d029d51d05",
+      "action": "submit",
+      "at": "2026-12-06T08:31:54Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "be624ca7ea142a430775cd1335e9500a2cd4a33de6f317c2a1c2be8ecd9d4d41",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
