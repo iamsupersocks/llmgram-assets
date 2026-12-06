@@ -1,0 +1,107 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-27e3ca6df73f",
+  "name": "North Atlantic Dock Pack",
+  "summary": "Free 3D fishing-dock kit: modular dock sections, wharf, walk-in fishing shack and 20 props (lobster traps, buoys, nets, crates, lantern...) — 22 pieces / 27 models, each in matching Stylized and Realistic styles with Mid and Low LODs. Real-world scale, PBR textures, ready for Unity (URP/Built-in prefabs), Godot 4 (GLB), Unreal 5 (FBX) and Blender (asset library).",
+  "category": "3d-models",
+  "tags": [
+    "low-poly",
+    "stylized",
+    "realistic",
+    "props",
+    "unity",
+    "godot",
+    "unreal",
+    "blender",
+    "glb",
+    "fbx",
+    "pbr",
+    "fishing"
+  ],
+  "publisher": {
+    "name": "Cor-sys",
+    "url": "https://cor-sys.itch.io/"
+  },
+  "resource_url": "https://cor-sys.itch.io/north-atlantic-dock",
+  "download_url": "https://cor-sys.itch.io/north-atlantic-dock",
+  "access": {
+    "model": "free",
+    "license": "Cor-sys Licensing Agreement (LICENSE.txt)",
+    "license_url": "https://cor-sys.itch.io/north-atlantic-dock",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 (name your own price)",
+    "notes": "Use in unlimited personal/commercial projects, modify freely; no resale, re-share or re-upload of the assets themselves. Credit appreciated, not required."
+  },
+  "procedure": [
+    "Open the itch.io page and click Download Now",
+    "Choose $0 (or tip) and continue to the downloads",
+    "Pick a style zip (Stylized or Realistic: FBX, GLB, .blend) or a Unity URP / Built-in package",
+    "Godot: use the GLB folder; Unreal: FBX folder + README; Blender: open the .blend asset library"
+  ],
+  "stats": {
+    "count": "22 pieces (27 models) x 2 styles x 2 LODs",
+    "size": "42-70 MB per download",
+    "formats": [
+      "FBX",
+      "GLB",
+      "BLEND",
+      "unitypackage"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/corsys1a/status/2129320387016278387",
+    "author": "@corsys1a",
+    "published_at": "2026-12-05T21:01:55Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 82,
+    "why": "Well-documented, engine-ready free kit with two interchangeable art styles and LODs, glTF-validated, commercial use allowed; no generative AI used. Only restriction is no asset resale."
+  },
+  "image": {
+    "url": "https://img.itch.zone/aW1nLzMzMzUzNjQwLnBuZw==/original/kHcQ0K.png",
+    "alt": "",
+    "credit": "Cor-sys"
+  },
+  "verification": {
+    "checked_at": "2026-12-06T08:31:37Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 1228930 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-06T08:31:37Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-06T08:31:37Z",
+  "history": [
+    {
+      "operation_id": "f3fafd3f-dd93-421f-add3-f3859a17e4f7",
+      "action": "submit",
+      "at": "2026-12-06T08:31:37Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "a71c1b4939104fd3d64264c679b9c8a172aa345dd85fbd78f779b5a5fd3477a1",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
