@@ -1,0 +1,97 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-7e9214fe36a7",
+  "name": "claykit",
+  "summary": "Headless 3D modeling engine driven by a short text script: exact solid booleans, fillets, checked closed solids, preview image and STL/OBJ/GLB/3MF/STEP export. One ~1 MB pure-Rust binary, also WebAssembly (npx claykit) and an MCP server for AI agents. Bench: 6-hole bracket to STL in 68 ms vs 2.6 s in headless Blender 5.2 (author's measurement).",
+  "category": "tools",
+  "tags": [
+    "cad",
+    "3d-modeling",
+    "rust",
+    "wasm",
+    "mcp",
+    "stl",
+    "step",
+    "procedural"
+  ],
+  "publisher": {
+    "name": "Synvor (OuterSpacee)",
+    "url": "https://synvor.com/open-source/claykit"
+  },
+  "resource_url": "https://github.com/OuterSpacee/claykit",
+  "download_url": "https://synvor.com/open-source/claykit",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/OuterSpacee/claykit",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Install via npm (claykit) or cargo (claykit-cli)."
+  },
+  "procedure": [
+    "npx claykit spec (no install) or npm install -g claykit / cargo install claykit-cli",
+    "Write a .clay script",
+    "Export STL/3MF/STEP/GLB"
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/Ismaillikhon/status/2129654786631066015",
+    "author": "@Ismaillikhon",
+    "published_at": "2026-12-06T19:10:42Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 6,
+    "why": "Well documented with reproducible benches, Apache-2.0 per GitHub and docs page; but repo is 3 days old (created 2026-12-04) with 3 stars. HOLD: wait for adoption / recheck LICENSE file and npm package before release."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2129654619412541440/img/vLCw1z5Fzwl7jpja.jpg",
+    "alt": "",
+    "credit": "@Ismaillikhon"
+  },
+  "verification": {
+    "checked_at": "2026-12-07T08:32:28Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 20094 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-07T08:32:28Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-07T08:32:28Z",
+  "history": [
+    {
+      "operation_id": "d47c679f-5fda-408e-80aa-0d477f6e8c2e",
+      "action": "submit",
+      "at": "2026-12-07T08:32:28Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "4f56c3ab6193a376879a07be7973bda4695835e24f0c558100989208b58843c1",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
