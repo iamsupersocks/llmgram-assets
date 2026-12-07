@@ -1,0 +1,103 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-6d3660ff38cd",
+  "name": "FoehnCraft",
+  "summary": "General-purpose CFD solver written in Rust for modern GPUs: fluid dynamics, heat and mass transfer, species transport, sprays, phase change and reacting flows, verified case by case against published data (e.g. ECN Spray G: 24.2 mm liquid penetration at 0.4 ms vs 23.8 mm measured). Includes foehn mcp so an AI assistant can write the mesh/case, check it and run it with user approval.",
+  "category": "simulation",
+  "tags": [
+    "cfd",
+    "rust",
+    "gpu",
+    "multiphysics",
+    "heat-transfer",
+    "mcp",
+    "simulation"
+  ],
+  "publisher": {
+    "name": "Andreas Ennemoser (chiefenne)",
+    "url": "https://github.com/chiefenne"
+  },
+  "resource_url": "https://foehncraft.github.io/",
+  "download_url": "https://github.com/chiefenne/Foehncraft/releases/tag/v1.7.0",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/chiefenne/Foehncraft/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT; keep copyright notice. Meshes via Gmsh, rendering via ParaView (separate tools)."
+  },
+  "procedure": [
+    "Read Get started on https://foehncraft.github.io/",
+    "Download the latest release (v1.7.0) or build from source on GitHub",
+    "Optionally connect foehn mcp to an AI assistant to set up and run cases"
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [],
+    "cadence": "active; repo since 2026-11-14, last push 2026-12-06"
+  },
+  "source": {
+    "url": "https://foehncraft.github.io/",
+    "author": "@iamsupersocks (DM share)",
+    "published_at": "2026-12-06T19:01:00Z",
+    "kind": "website"
+  },
+  "related_sources": [
+    {
+      "url": "https://github.com/chiefenne/Foehncraft",
+      "author": "",
+      "published_at": null,
+      "kind": "github"
+    }
+  ],
+  "verdict": {
+    "score": 7,
+    "why": "MIT verified in LICENSE, site and release v1.7.0 answer, documented verification against published cases; niche but genuine free simulation tool. Young repo (28 stars)."
+  },
+  "image": {
+    "url": "https://opengraph.githubassets.com/7b902690855764a22256f0969683576f4737ee440b6082701f7dcd9d757ac1f4/chiefenne/Foehncraft",
+    "alt": "FoehnCraft GitHub repository card",
+    "credit": "GitHub / chiefenne"
+  },
+  "verification": {
+    "checked_at": "2026-12-07T08:33:07Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 120577 bytes"
+    }
+  },
+  "hold": false,
+  "status": "published",
+  "flags": [],
+  "added_at": "2026-12-07T08:33:07Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-07T08:33:07Z",
+  "history": [
+    {
+      "operation_id": "35f0c8a6-2301-4f0c-b9c4-f2a57011c1a8",
+      "action": "submit",
+      "at": "2026-12-07T08:33:07Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "752b2a12ecc668bb4438622a4b68e63c76d6e1f5b07f1529eeadebf82293bfd3",
+      "result": "created",
+      "status": "published"
+    }
+  ]
+}
