@@ -1,0 +1,106 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-3d898daabd39",
+  "name": "earshot",
+  "summary": "Open-source sound-effect generator for coding agents: describe a sound in plain words and earshot renders a new take from a catalogue of 922 designs (mostly real recordings rebuilt in code), on CPU with no audio model. Ships as a CLI, Python package, MCP server and Claude Code plugin; can also build missing sounds from recorded parts and describe any audio file.",
+  "category": "audio-sfx",
+  "tags": [
+    "sfx",
+    "sound-effects",
+    "procedural-audio",
+    "mcp",
+    "claude-code",
+    "cli",
+    "python"
+  ],
+  "publisher": {
+    "name": "Leon Lin (Leonxlnx)",
+    "url": "https://github.com/Leonxlnx"
+  },
+  "resource_url": "https://github.com/Leonxlnx/earshot",
+  "download_url": "https://github.com/Leonxlnx/earshot",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/Leonxlnx/earshot/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT code; README states every sound it makes is yours to use. Keep the MIT notice when redistributing the software."
+  },
+  "procedure": [
+    "Open https://leonxlnx.github.io/earshot-site/ to preview the 922 sounds",
+    "Install from the GitHub repo (CLI / Python package, or add as MCP server / Claude Code plugin)",
+    "Run e.g. earshot make \"a fast whoosh\" -o whoosh.wav"
+  ],
+  "stats": {
+    "count": "922 sound designs",
+    "size": "",
+    "formats": [
+      "wav",
+      "ogg"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/saherkp/status/2129553948373639660",
+    "author": "@saherkp",
+    "published_at": "2026-12-06T12:30:01Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://leonxlnx.github.io/earshot-site/",
+      "author": "",
+      "published_at": null,
+      "kind": "website"
+    }
+  ],
+  "verdict": {
+    "score": 8,
+    "why": "Established repo (~6.6k stars, ~500 forks, created Oct 2026, last push Nov 22), MIT verified in LICENSE, CPU-only and free; useful royalty-free SFX source for games/video and agents."
+  },
+  "image": {
+    "url": "https://leonxlnx.github.io/earshot-site/assets/earshot-v1-poster.jpg",
+    "alt": "earshot project poster",
+    "credit": "Leon Lin / earshot"
+  },
+  "verification": {
+    "checked_at": "2026-12-07T08:32:23Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 37244 bytes"
+    }
+  },
+  "hold": false,
+  "status": "published",
+  "flags": [],
+  "added_at": "2026-12-07T08:32:23Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-07T08:32:23Z",
+  "history": [
+    {
+      "operation_id": "03bf4908-1e1f-4a36-b119-40c4f9a010b0",
+      "action": "submit",
+      "at": "2026-12-07T08:32:23Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "8c28c3d7fc5ecbb5cc44a74ef56daabe84a921076a163822b8d9b5493c8b92d5",
+      "result": "created",
+      "status": "published"
+    }
+  ]
+}
