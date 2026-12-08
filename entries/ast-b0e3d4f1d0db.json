@@ -66,11 +66,11 @@
   },
   "image": {
     "url": "https://kenney.nl/media/pages/assets/road-block-kit/e5c405674e-1796645455/sample.png",
-    "alt": "Kenney Road Block Kit sample render of low-poly road, rail and river tiles",
+    "alt": "Isometric low-poly map built from Kenney Road Block Kit tiles: roads, bridges, rivers, race track and trees, CC0 badge",
     "credit": "Kenney (CC0)"
   },
   "verification": {
-    "checked_at": "2026-12-08T08:32:52Z",
+    "checked_at": "2026-12-08T08:33:38Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -90,12 +90,12 @@
       "detail": "image/png, 197614 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-08T08:32:52Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-08T08:32:52Z",
+  "updated_at": "2026-12-08T08:33:38Z",
   "history": [
     {
       "operation_id": "2f83ec1a-13ce-497d-b242-ed52921bc923",
@@ -105,6 +105,15 @@
       "payload_sha256": "fc5682e576fe4e8daeb693b8f8f68e055fa47e99e167df313282c81aeec0084d",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "2bdba272-c47e-4a05-9784-09cffcc95241",
+      "action": "update",
+      "at": "2026-12-08T08:33:38Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "17e892ae3c57ea420740a1b2c7559bc24465ade3e90fb017453f47acb685b9bd",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
