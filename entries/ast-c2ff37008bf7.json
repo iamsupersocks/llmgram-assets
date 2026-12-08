@@ -72,11 +72,11 @@
   },
   "image": {
     "url": "https://pbs.twimg.com/amplify_video_thumb/2128775682817953793/img/stj3_Y3cbY4MFXdJ.jpg",
-    "alt": "",
+    "alt": "White pattern-cut garment pieces being assembled on the AC9 Cloth Sim avatar in Blender",
     "credit": "@naoki_ushiyama"
   },
   "verification": {
-    "checked_at": "2026-12-08T08:32:44Z",
+    "checked_at": "2026-12-08T08:33:38Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -96,12 +96,12 @@
       "detail": "image/jpg, 48467 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-08T08:32:44Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-08T08:32:44Z",
+  "updated_at": "2026-12-08T08:33:38Z",
   "history": [
     {
       "operation_id": "49b38060-e591-4035-b507-9a77571ca472",
@@ -111,6 +111,15 @@
       "payload_sha256": "28a3d79e4dd38671560fc981d9a8e42ef81e94d05a2d5b3e1ec5ffa9e05ba3e4",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "4fb475a7-4f6e-43b5-b634-7e5c3930d095",
+      "action": "update",
+      "at": "2026-12-08T08:33:38Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "abfc2a4351f25e0736e2834dbc64ecd21e458f2226f3062c6b6d220894de1520",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
