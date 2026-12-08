@@ -1,0 +1,116 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-c2ff37008bf7",
+  "name": "AC9 Cloth Sim (free Blender add-on: sew garment patterns and drape them on avatars)",
+  "summary": "Blender add-on from OpenFashion for making clothes: draw 2D sewing patterns, stitch them and drape them on an avatar with GPU cloth simulation based on NVIDIA's open Newton physics engine (VBD), with seams, layered fabric and collar folds. Can start from your own patterns (BOM.xml, DXF) or UV-seamed meshes, and the result stays in Blender for shading and rendering. Ships with a CC0 avatar. Alpha.",
+  "category": "tools",
+  "tags": [
+    "blender",
+    "addon",
+    "cloth-simulation",
+    "fashion",
+    "garments",
+    "nvidia-newton",
+    "gpu",
+    "avatar",
+    "cc0"
+  ],
+  "publisher": {
+    "name": "OpenFashion (openfashion-labs)",
+    "url": "https://openfashion-labs.github.io/ac9_cloth_sim/"
+  },
+  "resource_url": "https://openfashion-labs.github.io/ac9_cloth_sim/",
+  "download_url": "https://github.com/openfashion-labs/ac9_cloth_sim/releases/download/v0.6.1/ac9_cloth_sim-0.6.1.zip",
+  "access": {
+    "model": "open-source",
+    "license": "GPL-3.0-or-later (add-on); CC0-1.0 (bundled avatar)",
+    "license_url": "https://github.com/openfashion-labs/ac9_cloth_sim/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Alpha: Windows 64-bit, Blender 5.2, NVIDIA RTX 20-50 required; saved .blend files may not open in later versions. Modified Newton parts Apache-2.0."
+  },
+  "procedure": [
+    "Open the installation page of the user guide (openfashion-labs.github.io/ac9_cloth_sim)",
+    "Drag the install link button into Blender 5.2, or download ac9_cloth_sim-0.6.1.zip (full zip with physics engine is ~161 MB) from GitHub Releases",
+    "Install the physics engine as described in the guide",
+    "Add the bundled avatar, draw or import a pattern, sew and simulate"
+  ],
+  "stats": {
+    "count": "v0.6.1 (2026-12-08)",
+    "size": "3.7 MB add-on zip; 161 MB full zip",
+    "formats": [
+      "Blender add-on",
+      "DXF",
+      "BOM.xml"
+    ],
+    "cadence": "frequent alpha releases (v0.5.0 11-30, v0.6.0 12-04, v0.6.1 12-08)"
+  },
+  "source": {
+    "url": "https://x.com/naoki_ushiyama/status/2128794574860824829",
+    "author": "@naoki_ushiyama",
+    "published_at": "2026-12-04T10:12:32Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/potemame_news/status/2130157627221111095",
+      "author": "@potemame_news",
+      "published_at": "2026-12-08T04:28:49Z",
+      "kind": "x_post"
+    },
+    {
+      "url": "https://github.com/openfashion-labs/ac9_cloth_sim",
+      "author": "",
+      "published_at": null,
+      "kind": "github"
+    }
+  ],
+  "verdict": {
+    "score": 79,
+    "why": "Rare free pattern-based garment tool inside Blender (a Marvelous Designer-like workflow), GPL with CC0 avatar, detailed guide; launch post went viral (5.9k likes, 5.9k bookmarks). Hardware limits (Windows + NVIDIA, alpha) are the catch."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2128775682817953793/img/stj3_Y3cbY4MFXdJ.jpg",
+    "alt": "",
+    "credit": "@naoki_ushiyama"
+  },
+  "verification": {
+    "checked_at": "2026-12-08T08:32:44Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 48467 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-08T08:32:44Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-08T08:32:44Z",
+  "history": [
+    {
+      "operation_id": "49b38060-e591-4035-b507-9a77571ca472",
+      "action": "submit",
+      "at": "2026-12-08T08:32:44Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "28a3d79e4dd38671560fc981d9a8e42ef81e94d05a2d5b3e1ec5ffa9e05ba3e4",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
