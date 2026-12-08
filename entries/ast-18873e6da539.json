@@ -1,0 +1,117 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-18873e6da539",
+  "name": "Gaussian Splat Lite (WebGPU Gaussian splat renderer for Three.js)",
+  "summary": "Open-source 3D Gaussian Splatting renderer for Three.js with WebGPU and automatic WebGL2 fallback. Loads PLY, SPZ, SOG and RAD files, streams large scenes with LOD (RAD, SOG, LCC2), converts PLY/SPZ to streamable formats in the browser or CLI, and supports SDF recolor/hide edits and offscreen capture. An upcoming v2.0 adds shader modifiers (procedural splats, per-splat physics, portals), shown in a live preview.",
+  "category": "tools",
+  "tags": [
+    "gaussian-splatting",
+    "3dgs",
+    "threejs",
+    "webgpu",
+    "webgl2",
+    "renderer",
+    "npm",
+    "web"
+  ],
+  "publisher": {
+    "name": "William Liu (WilliamLiu-1997)",
+    "url": "https://github.com/WilliamLiu-1997"
+  },
+  "resource_url": "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite",
+  "download_url": "https://gaussian-splat-lite.vercel.app/",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/WilliamLiu-1997/Gaussian-Splat-Lite/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Requires three >= 0.187. v2.0 shader features are a preview; current npm release is 1.11.1."
+  },
+  "procedure": [
+    "Try the live examples at gaussian-splat-lite.vercel.app",
+    "In your project run: npm install gaussian-splat-lite three",
+    "Create a WebGPURenderer, add a GaussianSplatRenderer and a SplatMesh pointing to your .ply/.spz/.sog file",
+    "For big scenes, convert to RAD or SOG with the browser converter or CLI and use the stream schedulers"
+  ],
+  "stats": {
+    "count": "538 GitHub stars, 62 forks",
+    "size": "",
+    "formats": [
+      "PLY",
+      "SPZ",
+      "SOG",
+      "RAD",
+      "LCC2"
+    ],
+    "cadence": "active, npm 1.11.1 (2026-11-28), v2.0 in preview"
+  },
+  "source": {
+    "url": "https://x.com/lyzzz97/status/2129759578246238487",
+    "author": "@lyzzz97",
+    "published_at": "2026-12-07T02:07:07Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/s21walker/status/2130213450320380279",
+      "author": "@s21walker",
+      "published_at": "2026-12-08T08:10:38Z",
+      "kind": "x_post"
+    },
+    {
+      "url": "https://x.com/thelaurenneal/status/2129991995632292106",
+      "author": "@thelaurenneal",
+      "published_at": "2026-12-07T17:30:39Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 76,
+    "why": "Mature, permissively licensed splat renderer (4 months old, 538 stars, regular npm releases) that fills a real gap for web games and viewers; author demo drew 330 likes and 186 bookmarks."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2129750368368365568/img/O5zmdDtOZ0nlmKZA.jpg",
+    "alt": "",
+    "credit": "@lyzzz97"
+  },
+  "verification": {
+    "checked_at": "2026-12-08T08:32:34Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 134167 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-08T08:32:34Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-08T08:32:34Z",
+  "history": [
+    {
+      "operation_id": "42697acd-5810-4f23-acd0-219efc8187a0",
+      "action": "submit",
+      "at": "2026-12-08T08:32:34Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "32ba9c84dfdebc6fc40b0fbb358ab34bf2e13c0d149f02835c56d99f1b060a5e",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
