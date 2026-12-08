@@ -1,0 +1,117 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-c023abc90a21",
+  "name": "BLIP-3D (open text/image/multi-view-to-3D model with PBR, weights + 1.92M-asset data)",
+  "summary": "Unified native 3D generator from Salesforce AI Research, UW, Caltech and UNC: one set of weights turns text, a single image or several unposed views into a 3D mesh with full PBR materials (built on TRELLIS.2). Released with weights on Hugging Face, the 3-stage training code, a 1.92M-asset training-ready latent dataset, a leak-free benchmark and a live demo. Authors report it beats TRELLIS.2 and Hunyuan3D 2.1 on geometry and PBR metrics.",
+  "category": "models-weights",
+  "tags": [
+    "image-to-3d",
+    "text-to-3d",
+    "multi-view",
+    "pbr",
+    "trellis",
+    "weights",
+    "dataset",
+    "research",
+    "salesforce"
+  ],
+  "publisher": {
+    "name": "Salesforce AI Research (Weikai Huang et al.)",
+    "url": "https://weikaih04.github.io/blip3d/"
+  },
+  "resource_url": "https://github.com/SalesforceAIResearch/BLIP-3D",
+  "download_url": "https://huggingface.co/weikaih/BLIP-3D",
+  "access": {
+    "model": "research-only",
+    "license": "CC-BY-NC-4.0",
+    "license_url": "https://github.com/SalesforceAIResearch/BLIP-3D/blob/main/LICENSE.txt",
+    "commercial_use": "no",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Code and weights CC BY-NC 4.0 (non-commercial). Dataset derived from third-party assets, non-commercial research use only. Needs Linux + NVIDIA GPU, CUDA 12.4, TRELLIS.2-4B checkpoint."
+  },
+  "procedure": [
+    "Try it in the browser on the Hugging Face Space weikaih/BLIP-3D",
+    "Or clone github.com/SalesforceAIResearch/BLIP-3D and run tools/setup_third_party.sh",
+    "Create a Python 3.12 conda env, install torch 2.6 (cu124) and pip install -e .",
+    "Download the weights from huggingface.co/weikaih/BLIP-3D (ss_ema, shape_ema, tex_ema) and set paths in configs/paths.yaml",
+    "Optional: training data at the weikaih/BLIP-3D-data dataset repo"
+  ],
+  "stats": {
+    "count": "1 three-flow model + 1.92M training assets",
+    "size": "~20 GB weights repo",
+    "formats": [
+      "GLB",
+      "safetensors",
+      "npz"
+    ],
+    "cadence": "BLIP-3D-Unified announced as coming soon"
+  },
+  "source": {
+    "url": "https://x.com/weikaih04/status/2130019932410933746",
+    "author": "@weikaih04",
+    "published_at": "2026-12-07T19:21:40Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/weikaih04/status/2130021850898120944",
+      "author": "@weikaih04",
+      "published_at": "2026-12-07T19:29:17Z",
+      "kind": "x_post"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.04855",
+      "author": "",
+      "published_at": null,
+      "kind": "article"
+    }
+  ],
+  "verdict": {
+    "score": 80,
+    "why": "Fully open release (weights, training code, data, benchmark) of a SOTA-claimed unified 3D generator with PBR; strong author thread (340 likes, 166 bookmarks). Non-commercial license limits it to research and prototyping."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2130019077813108736/img/REsRaoo9M_qr84dw.jpg",
+    "alt": "",
+    "credit": "@weikaih04"
+  },
+  "verification": {
+    "checked_at": "2026-12-08T08:32:24Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 21946 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-08T08:32:24Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-08T08:32:24Z",
+  "history": [
+    {
+      "operation_id": "48d394e1-572d-4d07-abdf-4b43378942ec",
+      "action": "submit",
+      "at": "2026-12-08T08:32:24Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "9fef2716a45faf506d8a64f9bb463ce2f8a051243c2727809f0b140202e66c4f",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
