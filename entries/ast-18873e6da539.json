@@ -73,11 +73,11 @@
   },
   "image": {
     "url": "https://pbs.twimg.com/amplify_video_thumb/2129750368368365568/img/O5zmdDtOZ0nlmKZA.jpg",
-    "alt": "",
+    "alt": "Gaussian Splat Lite examples page: a splat-scanned village street with a bubble portal showing another scene",
     "credit": "@lyzzz97"
   },
   "verification": {
-    "checked_at": "2026-12-08T08:32:34Z",
+    "checked_at": "2026-12-08T08:33:29Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -97,12 +97,12 @@
       "detail": "image/jpg, 134167 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-08T08:32:34Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-08T08:32:34Z",
+  "updated_at": "2026-12-08T08:33:29Z",
   "history": [
     {
       "operation_id": "42697acd-5810-4f23-acd0-219efc8187a0",
@@ -112,6 +112,15 @@
       "payload_sha256": "32ba9c84dfdebc6fc40b0fbb358ab34bf2e13c0d149f02835c56d99f1b060a5e",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "d2babf7b-3279-4a0a-beee-493f4a3b86c0",
+      "action": "update",
+      "at": "2026-12-08T08:33:29Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "1ca5ba14982a5ea7b5e7530d2c8dad54944f6b404e3fd5bc926be2d336ff63b6",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
