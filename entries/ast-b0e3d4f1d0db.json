@@ -1,0 +1,110 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-b0e3d4f1d0db",
+  "name": "Road Block Kit 2.0 (Kenney, 310 CC0 3D road tiles)",
+  "summary": "Kenney's modular 3D kit of road, rail and river blocks for building tracks and city layouts, updated to version 2.0 on 2026-12-07 with more models and alternative color textures. 310 assets, CC0, free to use in commercial games with no credit required.",
+  "category": "3d-models",
+  "tags": [
+    "kenney",
+    "cc0",
+    "low-poly",
+    "roads",
+    "tiles",
+    "modular",
+    "gamedev",
+    "city"
+  ],
+  "publisher": {
+    "name": "Kenney",
+    "url": "https://kenney.nl/"
+  },
+  "resource_url": "https://kenney.nl/assets/road-block-kit",
+  "download_url": "https://kenney.nl/assets/road-block-kit",
+  "access": {
+    "model": "free",
+    "license": "CC0-1.0",
+    "license_url": "https://kenney.nl/support",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 (optional donation)",
+    "notes": "Public domain; attribution not required. Donation prompt before download can be skipped."
+  },
+  "procedure": [
+    "Open kenney.nl/assets/road-block-kit",
+    "Click Download, then 'Continue without donating...' (or donate)",
+    "Unzip and import the models into your engine or Blender"
+  ],
+  "stats": {
+    "count": "310 assets",
+    "size": "",
+    "formats": [],
+    "cadence": "v2.0 update 2026-12-07 (first released 2015)"
+  },
+  "source": {
+    "url": "https://x.com/GameMakersJP/status/2130089986540425351",
+    "author": "@GameMakersJP",
+    "published_at": "2026-12-08T00:00:02Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://gamemakers.jp/article/2026_12_08_153191/",
+      "author": "GameMakers",
+      "published_at": "2026-12-08T00:00:00Z",
+      "kind": "article"
+    },
+    {
+      "url": "https://x.com/kuu_chako_lab/status/2130069961322483782",
+      "author": "@kuu_chako_lab",
+      "published_at": "2026-12-07T22:40:28Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 72,
+    "why": "Trusted CC0 publisher, big refresh of a classic modular kit (310 assets), no signup; directly usable for prototypes and shipped games."
+  },
+  "image": {
+    "url": "https://kenney.nl/media/pages/assets/road-block-kit/e5c405674e-1796645455/sample.png",
+    "alt": "Kenney Road Block Kit sample render of low-poly road, rail and river tiles",
+    "credit": "Kenney (CC0)"
+  },
+  "verification": {
+    "checked_at": "2026-12-08T08:32:52Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 197614 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-08T08:32:52Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-08T08:32:52Z",
+  "history": [
+    {
+      "operation_id": "2f83ec1a-13ce-497d-b242-ed52921bc923",
+      "action": "submit",
+      "at": "2026-12-08T08:32:52Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "fc5682e576fe4e8daeb693b8f8f68e055fa47e99e167df313282c81aeec0084d",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
