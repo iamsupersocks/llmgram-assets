@@ -1,0 +1,108 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-f0befc78a235",
+  "name": "Rust Blender MCP (Blender MCP server in Rust, 21 typed tools)",
+  "summary": "Open-source MCP server that lets Claude Code, Codex or any MCP client drive Blender 4.2+ through 21 typed tools (modelling, materials, UVs, baking, animation, rendering, export, Poly Haven assets). Each change is one undo step with a scene diff and rollback on failure; batch runs up to 200 calls in one round trip; Python runs under a guarded policy. Publisher benchmark vs mcp-for-blender 2.4.1: 19 ms vs 1.0 s startup, 0.25 ms vs 53 ms scene read.",
+  "category": "tools",
+  "tags": [
+    "blender",
+    "mcp",
+    "rust",
+    "ai-agents",
+    "claude-code",
+    "3d",
+    "automation"
+  ],
+  "publisher": {
+    "name": "EL4CTEO",
+    "url": "https://github.com/EL4CTEO"
+  },
+  "resource_url": "https://github.com/EL4CTEO/rust-blender-mcp",
+  "download_url": "https://github.com/EL4CTEO/rust-blender-mcp/releases/latest",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/EL4CTEO/rust-blender-mcp/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Requires Blender 4.2+ (Windows, macOS, Linux). Not affiliated with the Blender Foundation. Speed figures are the publisher's own benchmark (docs/bench.mjs)."
+  },
+  "procedure": [
+    "Install: npm install -g @el4cteo/rust-blender-mcp (or cargo install rust-blender-mcp, or a prebuilt binary from GitHub Releases)",
+    "Run rust-blender-mcp install to add the bridge extension to Blender",
+    "Register it in your client, e.g. claude mcp add --scope user blender -- rust-blender-mcp",
+    "Open Blender, check the MCP panel in the N sidebar, and run rust-blender-mcp doctor if needed"
+  ],
+  "stats": {
+    "count": "21 typed tools, 4 prompts, 3 resources",
+    "size": "",
+    "formats": [
+      "npm",
+      "crate",
+      "binary"
+    ],
+    "cadence": "v0.5.5 on 2026-12-08; repo created 2026-12-03, 6 releases in 5 days"
+  },
+  "source": {
+    "url": "https://x.com/itsawful911/status/2130276538289648010",
+    "author": "@itsawful911",
+    "published_at": "2026-12-08T12:21:20Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/chatwithbaner/status/2130087098694955040",
+      "author": "@chatwithbaner",
+      "published_at": "2026-12-07T23:48:34Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 78,
+    "why": "Concrete upgrade over the Python Blender MCP: typed tools, transactional undo/rollback, guarded exec, reproducible benchmark script. Apache-2.0, published on npm and crates.io with prebuilt binaries. Young repo (Dec 3) but ~1.06k stars with 80 forks and several contributors; same author as the published blender-skills."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/EL4CTEO/rust-blender-mcp/main/docs/speed.gif",
+    "alt": "Animated benchmark chart: rust-blender-mcp vs mcp-for-blender 2.4.1 on startup, Python, scene read, screenshot and build times",
+    "credit": "EL4CTEO / rust-blender-mcp"
+  },
+  "verification": {
+    "checked_at": "2026-12-09T08:32:32Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/gif, 268322 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-09T08:32:32Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-09T08:32:32Z",
+  "history": [
+    {
+      "operation_id": "373a58fd-0a68-4220-a118-4b6dd2a2c935",
+      "action": "submit",
+      "at": "2026-12-09T08:32:32Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "eb7ccc741bd5eacd799c2cce072bb33ab33fedf3e796616a2c514bcf8f81a604",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
