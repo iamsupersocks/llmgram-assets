@@ -1,0 +1,117 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-f1043bf62252",
+  "name": "Inverse-VFX (3AGameFactory-VFX dataset: 1,426 game VFX effect trees + VFX-Bench)",
+  "summary": "Open dataset behind 3AGameFactory-VFX (PKU-DCAI): real-time game effects written as editable 'effect trees' with descriptions and rendered videos - 384 seed trees, 727 parameter variants, 315 held-out trees - plus VFX-Bench (486 prompts with visual checklists), the effect-tree schema 4.3 and 148 CC0 particle/noise textures. Useful to train or evaluate text/video-to-VFX systems for Unreal, Unity and Godot.",
+  "category": "datasets",
+  "tags": [
+    "vfx",
+    "game-dev",
+    "dataset",
+    "benchmark",
+    "unreal-engine",
+    "unity",
+    "godot",
+    "particles",
+    "cc0-textures"
+  ],
+  "publisher": {
+    "name": "PKU-DCAI Lab (OpenDCAI)",
+    "url": "https://github.com/OpenDCAI/GameFactory-3A"
+  },
+  "resource_url": "https://huggingface.co/datasets/dongyu2005/Inverse-VFX",
+  "download_url": "https://huggingface.co/datasets/dongyu2005/Inverse-VFX/tree/main",
+  "access": {
+    "model": "open-source",
+    "license": "CC-BY-4.0 (data); textures CC0-1.0",
+    "license_url": "https://huggingface.co/datasets/dongyu2005/Inverse-VFX",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Attribution required for prompts, checklists, schema, trees and descriptions (CC BY 4.0). The 148 textures (Kenney Particle Pack, Screaming Brain Studios noise, procedural) are CC0. Engine executors are not released yet; third-party render assets not included."
+  },
+  "procedure": [
+    "Open https://huggingface.co/datasets/dongyu2005/Inverse-VFX (no login, not gated)",
+    "Download: hf download dongyu2005/Inverse-VFX --type dataset --local-dir Inverse-VFX",
+    "Or load a config in Python: load_dataset('dongyu2005/Inverse-VFX', 'vfx_bench')",
+    "Related framework code (Apache-2.0): https://github.com/OpenDCAI/GameFactory-3A"
+  ],
+  "stats": {
+    "count": "1,426 effect trees with videos; 486 benchmark prompts; 148 textures",
+    "size": "",
+    "formats": [
+      "JSON",
+      "JSONL",
+      "MP4",
+      "PNG"
+    ],
+    "cadence": "dataset updated 2026-12-08; paper arXiv 2612.03822"
+  },
+  "source": {
+    "url": "https://x.com/PKU_DCAI/status/2130175641178005745",
+    "author": "@PKU_DCAI",
+    "published_at": "2026-12-08T05:40:24Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://huggingface.co/papers/2612.03822",
+      "author": "PKU-DCAI",
+      "published_at": null,
+      "kind": "huggingface"
+    },
+    {
+      "url": "https://github.com/OpenDCAI/GameFactory-3A",
+      "author": "OpenDCAI",
+      "published_at": null,
+      "kind": "github"
+    }
+  ],
+  "verdict": {
+    "score": 72,
+    "why": "Rare structured dataset for game VFX (editable trees, not pixels) with a benchmark and permissive CC BY 4.0 + CC0 textures. Caveat: the announced Unreal/Unity/Godot executors are not part of this release, so it is data/benchmark only for now."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2130175594893914112/img/PvbXWYECacykRwrA.jpg",
+    "alt": "Grid of real-time game effects (magic circle, fire ring, shield dome, ice shards, lightning) rendered in Unreal Engine from effect trees",
+    "credit": "PKU-DCAI Lab"
+  },
+  "verification": {
+    "checked_at": "2026-12-09T08:32:52Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 64118 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-09T08:32:52Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-09T08:32:52Z",
+  "history": [
+    {
+      "operation_id": "ac428ba3-c54f-4d21-b031-6a618fd417aa",
+      "action": "submit",
+      "at": "2026-12-09T08:32:52Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "91f2362dfc65c91923e5d61115f77a0119f62281d1db300d230d362876ba4889",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
