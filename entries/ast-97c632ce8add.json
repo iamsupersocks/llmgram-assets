@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-97c632ce8add",
+  "name": "Vidu S3 (open weights: S3-Avatar & S3-Editing real-time video models)",
+  "summary": "Shengshu released weights and code for two real-time 1080p video models: S3-Avatar (animates a portrait with lip sync and body motion, follows spoken directions) and S3-Editing (edits a live camera feed or video with text prompts and reference images). Pro and Mini backbones plus refiners on Hugging Face/ModelScope; CLI needs 4 NVIDIA GPUs, the interactive studio 8 GPUs (>=32 GB each), 70-150 GB disk.",
+  "category": "models-weights",
+  "tags": [
+    "video-model",
+    "avatar",
+    "video-editing",
+    "real-time",
+    "open-weights",
+    "lip-sync"
+  ],
+  "publisher": {
+    "name": "Shengshu Technology (Vidu)",
+    "url": "https://www.vidu.com/"
+  },
+  "resource_url": "https://huggingface.co/GensPI/Vidu-S3",
+  "download_url": "https://github.com/shengshu-ai/Vidu-S3",
+  "access": {
+    "model": "free",
+    "license": "Vidu S3 Community Model License Agreement",
+    "license_url": "https://github.com/shengshu-ai/Vidu-S3/blob/main/LICENSE",
+    "commercial_use": "restricted",
+    "signup_required": false,
+    "price": "$0 (written authorization above USD 1M annual revenue)",
+    "notes": "Not licensed in the EU, UK, US or South Korea without separate written authorization. Commercial use allowed elsewhere; >USD 1M revenue needs authorization. AUP bans training other models on outputs and impersonation. Studio needs a DashScope API key."
+  },
+  "procedure": [
+    "Read the license (territory exclusions: EU, UK, US, KR)",
+    "git clone https://github.com/shengshu-ai/Vidu-S3 and pip install -r requirements.txt (Python 3.14, CUDA 13)",
+    "Weights download from https://huggingface.co/GensPI/Vidu-S3 on first use (70-150 GB)",
+    "Run the CLI (4 GPUs) or the web studio (8 GPUs)"
+  ],
+  "stats": {
+    "count": "2 models (Avatar, Editing) x Pro/Mini backbones + refiners",
+    "size": "70-150 GB per selected model",
+    "formats": [
+      "safetensors"
+    ],
+    "cadence": "released 2026-12-06/07; arXiv 2612.05429"
+  },
+  "source": {
+    "url": "https://x.com/Jintao_Zhang_/status/2130522079942607295",
+    "author": "@Jintao_Zhang_",
+    "published_at": "2026-12-09T04:37:01Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 60,
+    "why": "Significant open-weights release (real-time avatar and live video editing) from a major lab, but the license excludes the EU, UK, US and Korea, and hardware needs are datacenter-class (4-8 GPUs). Informative listing, limited practical access for most of our audience."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/shengshu-ai/Vidu-S3/main/assets/vidu-s3-overview.png",
+    "alt": "Vidu S3-Avatar following spoken directions and S3-Editing swapping a blazer, microphone and adding cracked ice on video frames",
+    "credit": "Shengshu / Vidu S3"
+  },
+  "verification": {
+    "checked_at": "2026-12-09T08:33:03Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 1122517 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-09T08:33:03Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-09T08:33:03Z",
+  "history": [
+    {
+      "operation_id": "f529b0b2-73d3-4d38-9b7d-bf466e0da3d3",
+      "action": "submit",
+      "at": "2026-12-09T08:33:03Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "2f063af0649f6c4c1357cac83ad282f4f0ffe3b71b4cd3058e2dd460764e010c",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
