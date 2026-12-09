@@ -68,7 +68,7 @@
     "credit": "EL4CTEO / rust-blender-mcp"
   },
   "verification": {
-    "checked_at": "2026-12-09T08:32:32Z",
+    "checked_at": "2026-12-09T08:33:22Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -88,12 +88,12 @@
       "detail": "image/gif, 268322 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-09T08:32:32Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-09T08:32:32Z",
+  "updated_at": "2026-12-09T08:33:22Z",
   "history": [
     {
       "operation_id": "373a58fd-0a68-4220-a118-4b6dd2a2c935",
@@ -103,6 +103,15 @@
       "payload_sha256": "eb7ccc741bd5eacd799c2cce072bb33ab33fedf3e796616a2c514bcf8f81a604",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "8ffc7ba2-f0ef-46e8-9ed3-6e5a7f1d7706",
+      "action": "update",
+      "at": "2026-12-09T08:33:22Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "bb6fd3938e080acfa29eaec194d9f860b9e18d82c7ecf1cc528ff973972eef4f",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
