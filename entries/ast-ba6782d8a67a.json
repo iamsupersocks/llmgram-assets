@@ -1,0 +1,106 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-ba6782d8a67a",
+  "name": "Game Asset Studio (local 2D game asset pipeline, Godot 4/Unity export)",
+  "summary": "Open-source local suite that generates 2D/2.5D game assets on one 12-16 GB+ NVIDIA GPU: text-to-sprite characters, 4/8-direction turnarounds, Wan 2.2 sprite animations, 47-tile autotiles, 2D normal-map lighting, modular bone rigs, UI kits and game audio. Exports to Godot 4 (live-sync addon), Unity, LDtk, Tiled and Aseprite; a 126-tool MCP server lets coding agents drive the pipeline. No API keys or subscriptions.",
+  "category": "tools",
+  "tags": [
+    "game-assets",
+    "sprites",
+    "godot",
+    "unity",
+    "pixel-art",
+    "local-ai",
+    "mcp",
+    "wan-2.2",
+    "2d"
+  ],
+  "publisher": {
+    "name": "JaySpiffy",
+    "url": "https://github.com/JaySpiffy"
+  },
+  "resource_url": "https://github.com/JaySpiffy/GameAssetStudio",
+  "download_url": "https://github.com/JaySpiffy/GameAssetStudio/releases",
+  "access": {
+    "model": "open-source",
+    "license": "MIT (code); bundled models under their own licenses",
+    "license_url": "https://github.com/JaySpiffy/GameAssetStudio/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Code MIT. Core weights (Qwen-Image, FLUX.2 klein, Wan 2.2, BiRefNet, Qwen3-TTS, Chatterbox, ACE-Step) Apache-2.0/MIT; optional stable-audio-open-small (Stability Community) and TangoFlux (non-commercial) differ. Needs NVIDIA GPU 12-16 GB+."
+  },
+  "procedure": [
+    "Clone https://github.com/JaySpiffy/GameAssetStudio (or download a release)",
+    "Follow the README install steps and run scripts/download_models.py to fetch the weights",
+    "Launch the studio UI, generate characters/tiles/animations",
+    "Export to Godot 4 (live-sync addon), Unity, LDtk, Tiled or Aseprite, or drive it from Claude Code/Codex via the MCP server"
+  ],
+  "stats": {
+    "count": "126 MCP tools; 47-tile autotile atlases; 4-48 frame animations",
+    "size": "",
+    "formats": [
+      "PNG",
+      "sprite sheet",
+      "Godot 4",
+      "Unity",
+      "LDtk",
+      "Tiled"
+    ],
+    "cadence": "v1.2.0 on 2026-12-06; repo created 2026-11-22, last push 2026-12-08"
+  },
+  "source": {
+    "url": "https://x.com/dextune/status/2130105086773014663",
+    "author": "@dextune",
+    "published_at": "2026-12-08T01:00:02Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 74,
+    "why": "End-to-end local pipeline from prompt to engine-ready sprite sheets, tilesets and audio, with a Godot live-sync addon; MIT code and a per-model license table. ~250 stars / 33 forks in 2.5 weeks. Heavy GPU requirement and young project; optional models carry non-commercial terms."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/HY8l6UMbkAA4Nnx.jpg",
+    "alt": "Game Asset Studio overview: create hub UI, walk-cycle and creature sprite sheets, 2D lighting workbench, Godot 4 and Unity export",
+    "credit": "Game Asset Studio via @dextune"
+  },
+  "verification": {
+    "checked_at": "2026-12-09T08:32:41Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 172748 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-09T08:32:41Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-09T08:32:41Z",
+  "history": [
+    {
+      "operation_id": "4d6c69cf-04ff-4ca6-b9e3-5dddc4ed4b65",
+      "action": "submit",
+      "at": "2026-12-09T08:32:41Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "df16f3e5135dbfb980c085d825c72afb43222b2499c94ccd77676aa85b0774a8",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
