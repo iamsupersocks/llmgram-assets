@@ -66,7 +66,7 @@
     "credit": "Game Asset Studio via @dextune"
   },
   "verification": {
-    "checked_at": "2026-12-09T08:32:41Z",
+    "checked_at": "2026-12-09T08:33:23Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -86,12 +86,12 @@
       "detail": "image/jpg, 172748 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-09T08:32:41Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-09T08:32:41Z",
+  "updated_at": "2026-12-09T08:33:23Z",
   "history": [
     {
       "operation_id": "4d6c69cf-04ff-4ca6-b9e3-5dddc4ed4b65",
@@ -101,6 +101,15 @@
       "payload_sha256": "df16f3e5135dbfb980c085d825c72afb43222b2499c94ccd77676aa85b0774a8",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "332e0d36-a1c5-4321-9a09-3647a4b73911",
+      "action": "update",
+      "at": "2026-12-09T08:33:23Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "a085324672c64f4169021decb7ada5c150174e52ebd8b00c5440d42ba22b34d2",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
