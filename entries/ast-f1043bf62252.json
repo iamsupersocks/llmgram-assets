@@ -77,7 +77,7 @@
     "credit": "PKU-DCAI Lab"
   },
   "verification": {
-    "checked_at": "2026-12-09T08:32:52Z",
+    "checked_at": "2026-12-09T08:33:27Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -97,12 +97,12 @@
       "detail": "image/jpg, 64118 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-09T08:32:52Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-09T08:32:52Z",
+  "updated_at": "2026-12-09T08:33:27Z",
   "history": [
     {
       "operation_id": "ac428ba3-c54f-4d21-b031-6a618fd417aa",
@@ -112,6 +112,15 @@
       "payload_sha256": "91f2362dfc65c91923e5d61115f77a0119f62281d1db300d230d362876ba4889",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "b5edc751-7077-4ed1-ab1b-9c3bb6a72816",
+      "action": "update",
+      "at": "2026-12-09T08:33:27Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "39765a338908e03416bed003ad368d7f4c54ba4695d985e163595968080f4c3f",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
