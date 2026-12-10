@@ -1,0 +1,88 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-b3fc1cb14a36",
+  "name": "PBR Workflow Converter (Substance Painter filter)",
+  "summary": "Free Substance Painter filter that converts textures between Specular/Glossiness and Metallic/Roughness in both directions, live in the layer stack with no baking. Handy when mixing legacy spec/gloss libraries with metal/rough pipelines.",
+  "category": "tools",
+  "tags": [
+    "substance-painter",
+    "pbr",
+    "textures",
+    "filter",
+    "free"
+  ],
+  "publisher": {
+    "name": "Ciro Cardoso",
+    "url": "https://cirocardoso.gumroad.com/"
+  },
+  "resource_url": "https://cirocardoso.gumroad.com/l/kkpkua",
+  "download_url": null,
+  "access": {
+    "model": "free",
+    "license": "Publisher terms: free for personal and commercial work",
+    "license_url": "https://cirocardoso.gumroad.com/l/kkpkua",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "£0+ (pay what you want, suggested £2)",
+    "notes": "Do not re-upload or sell the filter. Gumroad asks for an email at checkout (no account). Requires Adobe Substance 3D Painter."
+  },
+  "procedure": [
+    "Open https://cirocardoso.gumroad.com/l/kkpkua",
+    "Enter 0 (or a tip) and an email, then get the download",
+    "Import the filter into Substance 3D Painter's shelf and apply it as a filter layer"
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/Cyrus3v/status/2130599840560406690",
+    "author": "@Cyrus3v",
+    "published_at": "2026-12-09T09:46:01Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 70,
+    "why": "Small but real free utility from the author's own store; price £0 and commercial-use terms read on the product page. Depends on paid Substance Painter."
+  },
+  "image": {
+    "url": "https://public-files.gumroad.com/mhhl6fx0vj4jp8b8ox7pvos01uf9",
+    "alt": "PBR Workflow Converter product cover",
+    "credit": "Ciro Cardoso"
+  },
+  "verification": {
+    "checked_at": "2026-12-10T08:37:39Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 79517 bytes"
+    }
+  },
+  "hold": false,
+  "status": "published",
+  "flags": [],
+  "added_at": "2026-12-10T08:37:39Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-10T08:37:39Z",
+  "history": [
+    {
+      "operation_id": "3208d8aa-4fef-4250-801b-61d03a600ff7",
+      "action": "submit",
+      "at": "2026-12-10T08:37:39Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "28c5a207e7b010b2894943be61cd59113106925c385c0296b0c6f0aff943e30f",
+      "result": "created",
+      "status": "published"
+    }
+  ]
+}
