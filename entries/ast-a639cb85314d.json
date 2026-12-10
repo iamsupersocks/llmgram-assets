@@ -1,0 +1,104 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-a639cb85314d",
+  "name": "3D New Era AI (open-source home and floor-plan editor with MCP)",
+  "summary": "Open-source home design and floor-plan editor in Rust (a Sweet Home 3D alternative) with a built-in MCP/HTTP server, so an AI agent can draw walls, furnish rooms, check lighting and ergonomics, then render. Exports PDF, SVG, PNG, DXF, GLB and OBJ for other 3D tools.",
+  "category": "tools",
+  "tags": [
+    "rust",
+    "floor-plan",
+    "archviz",
+    "mcp",
+    "glb",
+    "obj",
+    "dxf",
+    "open-source"
+  ],
+  "publisher": {
+    "name": "3dneweraai",
+    "url": "https://github.com/3dneweraai"
+  },
+  "resource_url": "https://github.com/3dneweraai/3d-new-era-ai",
+  "download_url": "https://github.com/3dneweraai/3d-new-era-ai/releases",
+  "access": {
+    "model": "open-source",
+    "license": "MIT OR Apache-2.0",
+    "license_url": "https://github.com/3dneweraai/3d-new-era-ai",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Desktop app runs locally; MCP at http://127.0.0.1:7878/mcp or stdio (newera mcp)."
+  },
+  "procedure": [
+    "Open https://github.com/3dneweraai/3d-new-era-ai/releases",
+    "Download the desktop build for your OS (or build from source with cargo)",
+    "Run newera (or newera --demo); connect your agent to the MCP server if wanted"
+  ],
+  "stats": {
+    "count": "368 stars, 722 commits (Dec 10, 2026)",
+    "size": "",
+    "formats": [
+      "pdf",
+      "svg",
+      "png",
+      "dxf",
+      "glb",
+      "obj"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/hsianghui/status/2130633066339287216",
+    "author": "@hsianghui",
+    "published_at": "2026-12-09T11:58:02Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 72,
+    "why": "Real repo with steady history (722 commits), dual MIT/Apache license read in README, free desktop app; exports GLB/OBJ into 3D pipelines."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/3dneweraai/3d-new-era-ai/main/docs/images/readme-banner.jpg",
+    "alt": "3D New Era AI README banner showing the editor",
+    "credit": "3dneweraai"
+  },
+  "verification": {
+    "checked_at": "2026-12-10T08:37:46Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 130703 bytes"
+    }
+  },
+  "hold": false,
+  "status": "published",
+  "flags": [],
+  "added_at": "2026-12-10T08:37:46Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-10T08:37:46Z",
+  "history": [
+    {
+      "operation_id": "ee77d4f1-3c46-4d5b-a81b-6e62cb2c1ac0",
+      "action": "submit",
+      "at": "2026-12-10T08:37:46Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "3ed10901b7eb507c58ed652f945532e2c05899921a59648bd83b41dc759f0baa",
+      "result": "created",
+      "status": "published"
+    }
+  ]
+}
