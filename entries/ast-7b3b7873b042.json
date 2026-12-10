@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-7b3b7873b042",
+  "name": "Church Museum Table HDRI (Poly Haven, 24K, CC0)",
+  "summary": "Unclipped 24K (24576×12288) HDRI of a dim church museum interior: cool stained-glass daylight, warm wooden tables, deep shadows. Useful for high-contrast interior lighting and lookdev in Blender, Unreal, Unity and other renderers.",
+  "category": "hdri-environments",
+  "tags": [
+    "hdri",
+    "cc0",
+    "interior",
+    "church",
+    "stained-glass",
+    "polyhaven"
+  ],
+  "publisher": {
+    "name": "Poly Haven (photography Greg Zaal, processing Jarod Guest)",
+    "url": "https://polyhaven.com/"
+  },
+  "resource_url": "https://polyhaven.com/a/church_museum_table",
+  "download_url": "https://polyhaven.com/a/church_museum_table",
+  "access": {
+    "model": "free",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "CC0 public domain, no attribution required."
+  },
+  "procedure": [
+    "Open https://polyhaven.com/a/church_museum_table",
+    "Pick resolution (1K to 24K) and format (HDR or EXR)",
+    "Click Download (no account)"
+  ],
+  "stats": {
+    "count": "",
+    "size": "up to 24K (24576×12288)",
+    "formats": [
+      "hdr",
+      "exr"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/polyhaven/status/2130603439742681306",
+    "author": "@polyhaven",
+    "published_at": "2026-12-09T10:00:19Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 85,
+    "why": "Primary publisher, CC0 verified on polyhaven.com/license, direct downloads answer (1K .hdr checked), 24K unclipped capture."
+  },
+  "image": {
+    "url": "https://cdn.polyhaven.com/asset_img/primary/church_museum_table.png?height=780",
+    "alt": "Church Museum Table HDRI preview: church interior with stained glass and wooden tables",
+    "credit": "Poly Haven"
+  },
+  "verification": {
+    "checked_at": "2026-12-10T08:37:33Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 1509975 bytes"
+    }
+  },
+  "hold": false,
+  "status": "published",
+  "flags": [],
+  "added_at": "2026-12-10T08:37:33Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-10T08:37:33Z",
+  "history": [
+    {
+      "operation_id": "62e3708a-0504-49fb-b703-b10ff49ffa20",
+      "action": "submit",
+      "at": "2026-12-10T08:37:33Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "b837b881e42421631c2e5a0ee42bc2f6967d81260a453731fd54781ddcd23073",
+      "result": "created",
+      "status": "published"
+    }
+  ]
+}
