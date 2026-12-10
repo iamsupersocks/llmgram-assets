@@ -1,8 +1,8 @@
 {
   "schema_version": "llmgram-asset/v1",
   "id": "ast-8c3e4c2e4d12",
-  "name": "Angelo 2.1 (open-source Blender fork with a built-in AI agent)",
-  "summary": "Free, open-source fork of Blender (based on Blender 5.3.0) with an AI agent that works in your real scene using your own Claude/ChatGPT subscription or API key. 2.1 adds a built-in Retopology tool (42/42 runs on the publisher's frozen test set vs 22 for QuadriFlow), rig tools (retarget, game rigs for Unreal/Unity/Godot, IK), Shape Cut, Scatter, UV Layout, collision hulls and Splats to Mesh. macOS (Apple silicon) and Windows.",
+  "name": "Angelo 2.3 (open-source Blender 5.3 fork with a built-in AI agent)",
+  "summary": "Free, open-source Blender 5.3.0 fork, usable fully by hand, with an optional agent on your own model subscription, API key or local model. 2.3 patches Blender's core, EEVEE, Cycles and file I/O; publisher benchmarks vs stock 5.3.0: one-object edit in a 5,000-object scene 5.66 ms → 0.003 ms, undo 11.8×, glTF export 5.1×, 31× less RAM on 4K EXR. 55 built-in tools (retopo, rigging, scatter, UV, splats to mesh). macOS, Windows, Linux beta.",
   "category": "tools",
   "tags": [
     "blender",
@@ -31,25 +31,26 @@
   },
   "procedure": [
     "Open https://angelo.studio/download",
-    "Download Angelo-2.1.0-macos-arm64.dmg (macOS 26+, Apple silicon) or Angelo-2.1.0-windows-x64.msi (Windows x64)",
-    "Optionally check the file against the published .sha256",
-    "Install, launch, and connect your Claude or ChatGPT subscription or your own API key for the agent",
-    "Source code: https://github.com/call-me-sensei-app/angelo (each release tagged)"
+    "Download Angelo-2.3.0-macos-arm64.dmg (macOS 26+, Apple silicon), Angelo-2.3.0-windows-x64.msi, or Angelo-2.3.0-linux-x64.tar.xz (beta, minisign-signed)",
+    "Check the file against the published SHA-256",
+    "Install and launch; optionally connect your model subscription, API key or a local model",
+    "Source code: https://github.com/call-me-sensei-app/angelo"
   ],
   "stats": {
-    "count": "v2.1.0",
+    "count": "v2.3.0",
     "size": "macOS DMG ~501 MB; Windows MSI ~576 MB",
     "formats": [
       "dmg",
       "msi",
+      "tar.xz",
       "blend"
     ],
-    "cadence": "1.0 → 2.0 (Nov 18) → 2.1 (Nov 25), auto-updates"
+    "cadence": "2.0 (Nov 18) → 2.1 (Nov 25) → 2.3 (Dec 9), auto-updates"
   },
   "source": {
-    "url": "https://x.com/juminoz/status/2125475649632829552",
+    "url": "https://x.com/juminoz/status/2130657242244661588",
     "author": "@juminoz",
-    "published_at": "2026-11-25T06:24:18Z",
+    "published_at": "2026-12-09T13:34:06Z",
     "kind": "x_post"
   },
   "related_sources": [
@@ -70,6 +71,12 @@
       "author": "call-me-sensei-app",
       "published_at": null,
       "kind": "github"
+    },
+    {
+      "url": "https://x.com/juminoz/status/2125475649632829552",
+      "author": "@juminoz",
+      "published_at": "2026-11-25T06:24:18Z",
+      "kind": "x_post"
     }
   ],
   "verdict": {
@@ -82,7 +89,7 @@
     "credit": "Angelo / Hyperbond Studio"
   },
   "verification": {
-    "checked_at": "2026-11-27T08:37:22Z",
+    "checked_at": "2026-12-10T08:38:10Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -107,7 +114,7 @@
   "flags": [],
   "added_at": "2026-11-27T08:35:09Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-11-27T08:37:22Z",
+  "updated_at": "2026-12-10T08:38:10Z",
   "history": [
     {
       "operation_id": "49f3286a-59c1-45ae-943b-23d21bf9b95e",
@@ -124,6 +131,15 @@
       "at": "2026-11-27T08:37:22Z",
       "actor": "oauth:Cursor",
       "payload_sha256": "c0bc711aab33577b05a16fc93c317bf24cb33ea3a548f1409873cca594f22d93",
+      "result": "updated",
+      "status": "published"
+    },
+    {
+      "operation_id": "a1c92b77-9cad-4756-ad7f-b7b8731fed42",
+      "action": "update",
+      "at": "2026-12-10T08:38:10Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "3ca3c3172a30453a3d72c6ce2441792b0181de9df65575c6a6a86ae543034f3a",
       "result": "updated",
       "status": "published"
     }
