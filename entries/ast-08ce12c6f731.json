@@ -1,0 +1,96 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-08ce12c6f731",
+  "name": "Roblox Studio agent plugin (official, Claude Code / Codex to Roblox Studio MCP)",
+  "summary": "Roblox's official open-source plugin that connects Claude (Claude Code, Cowork) and ChatGPT/Codex to Roblox Studio's built-in MCP server, so an assistant can build, script, playtest and debug a place: edit scripts, add objects, run Luau, generate scenes and animations.",
+  "category": "tools",
+  "tags": [
+    "roblox",
+    "mcp",
+    "claude-code",
+    "codex",
+    "game-dev",
+    "agents"
+  ],
+  "publisher": {
+    "name": "Roblox",
+    "url": "https://github.com/Roblox"
+  },
+  "resource_url": "https://github.com/Roblox/roblox-studio-agent-plugin",
+  "download_url": "https://github.com/Roblox/roblox-studio-agent-plugin",
+  "access": {
+    "model": "free-with-signup",
+    "license": "MIT",
+    "license_url": "https://github.com/Roblox/roblox-studio-agent-plugin/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": true,
+    "price": "$0 (plugin); needs a Claude or ChatGPT/Codex plan and a free Roblox account",
+    "notes": "Plugin is MIT; Roblox Studio itself requires a Roblox sign-in. The assistant edits the place directly, save a version first."
+  },
+  "procedure": [
+    "Claude Code: run /plugin, search 'Roblox Studio', install (Codex: codex plugin marketplace add Roblox/roblox-studio-agent-plugin)",
+    "Install Roblox Studio, sign in and open a place",
+    "In Studio Assistant → Settings → MCP Servers, enable 'Studio as MCP server'",
+    "Ask the assistant 'list my open Roblox Studio windows' to verify"
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/Nexoxh/status/2130949840230142114",
+    "author": "@Nexoxh",
+    "published_at": "2026-12-10T08:56:47Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Official, MIT-licensed bridge from mainstream coding agents to Roblox Studio; free plugin but depends on paid assistant plans and a Roblox account."
+  },
+  "image": {
+    "url": "https://opengraph.githubassets.com/7838ecb4e1c06688d047dcd11b20dc361d3a19d8f7a928474c3fd55c4fce6cb3/Roblox/roblox-studio-agent-plugin",
+    "alt": "GitHub card for Roblox/roblox-studio-agent-plugin",
+    "credit": "GitHub / Roblox"
+  },
+  "verification": {
+    "checked_at": "2026-12-11T08:36:21Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 59329 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-11T08:36:21Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-11T08:36:21Z",
+  "history": [
+    {
+      "operation_id": "771fa289-569b-4cc7-8d4a-a182a17c916a",
+      "action": "submit",
+      "at": "2026-12-11T08:36:21Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "ae9ef758d2b6d1f8da2c7307442fadd0b79bd8c375430753adaf205f467636e0",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
