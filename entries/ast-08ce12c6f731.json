@@ -56,7 +56,7 @@
     "credit": "GitHub / Roblox"
   },
   "verification": {
-    "checked_at": "2026-12-11T08:36:21Z",
+    "checked_at": "2026-12-11T08:36:33Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -76,12 +76,12 @@
       "detail": "image/png, 59329 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-11T08:36:21Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-11T08:36:21Z",
+  "updated_at": "2026-12-11T08:36:33Z",
   "history": [
     {
       "operation_id": "771fa289-569b-4cc7-8d4a-a182a17c916a",
@@ -91,6 +91,15 @@
       "payload_sha256": "ae9ef758d2b6d1f8da2c7307442fadd0b79bd8c375430753adaf205f467636e0",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "ad29bbd6-5539-462d-8289-fbb653d78c73",
+      "action": "update",
+      "at": "2026-12-11T08:36:33Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "fedf6d144f37b4596acdbfa1160c160955ed722a1b385942c467d6abc309e9eb",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
