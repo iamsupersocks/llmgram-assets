@@ -64,7 +64,7 @@
     "credit": "HoloDisc / Cosmo Scharf"
   },
   "verification": {
-    "checked_at": "2026-12-11T08:36:00Z",
+    "checked_at": "2026-12-11T08:36:43Z",
     "resource_ok": false,
     "resource": {
       "ok": false,
@@ -84,12 +84,12 @@
       "detail": "TimeoutError"
     }
   },
-  "hold": true,
+  "hold": false,
   "status": "candidate",
   "flags": [],
   "added_at": "2026-12-11T08:36:00Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-11T08:36:00Z",
+  "updated_at": "2026-12-11T08:36:43Z",
   "history": [
     {
       "operation_id": "f16e31db-ccbc-4815-8058-0302d17d2b38",
@@ -98,6 +98,15 @@
       "actor": "oauth:Cursor",
       "payload_sha256": "6fbabc3b20299a8dd9a1ba978a7f721ce8ad21738456d8741af1f8c91fd6e4eb",
       "result": "created",
+      "status": "candidate"
+    },
+    {
+      "operation_id": "c253aa6d-e1cf-4ee9-8742-1a793a8adda7",
+      "action": "update",
+      "at": "2026-12-11T08:36:43Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "823f81f33361ee125b793c2dc7d29e7340229aa7cd05b0edf704df36599bdcfb",
+      "result": "updated",
       "status": "candidate"
     }
   ]
