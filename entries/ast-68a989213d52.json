@@ -1,0 +1,104 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-68a989213d52",
+  "name": "HoloDisc 2.1 (burn real 3D holograms on Blu-ray discs, macOS)",
+  "summary": "Free open-source macOS app (v2.1.0) that designs, animates and burns diffraction holograms onto standard 25 GB BD-R HTL discs: true stereo 3D depth, motion as you tilt, live lighting preview, and an agent-friendly workflow. Needs a Blu-ray writer and a point-source white LED to view.",
+  "category": "tools",
+  "tags": [
+    "holography",
+    "blu-ray",
+    "3d",
+    "macos",
+    "open-source"
+  ],
+  "publisher": {
+    "name": "Cosmo Scharf (blosmo)",
+    "url": "https://cosmoscharf.com/"
+  },
+  "resource_url": "https://www.holodisc.app/",
+  "download_url": "https://github.com/blosmo/holodisc/releases/latest/download/HoloDisc-macOS.dmg",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/blosmo/holodisc/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 (hardware: BD writer + BD-R HTL discs, site lists ~$175 writer and ~$47/50 discs)",
+    "notes": "macOS 14+ only. Use single-layer BD-R HTL discs (not LTH, DL or BD-RE). Hardware links on the site are Amazon affiliate links."
+  },
+  "procedure": [
+    "Download HoloDisc-macOS.dmg from holodisc.app or GitHub releases (≈26 MB)",
+    "Design or import a 3D scene and check the live lighting preview",
+    "Burn to a 25 GB BD-R HTL disc with a Blu-ray writer",
+    "View under a single point-source white LED at ~40° off-axis"
+  ],
+  "stats": {
+    "count": "",
+    "size": "≈26 MB DMG",
+    "formats": [
+      "DMG"
+    ],
+    "cadence": "v2.1.0"
+  },
+  "source": {
+    "url": "https://x.com/cosmoscharf/status/2131059229306060876",
+    "author": "@cosmoscharf",
+    "published_at": "2026-12-10T16:11:28Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://github.com/blosmo/holodisc",
+      "author": "blosmo",
+      "published_at": null,
+      "kind": "github"
+    }
+  ],
+  "verdict": {
+    "score": 8,
+    "why": "Unusual, genuinely free (Apache-2.0) tool with a working signed release download and a detailed practical guide; niche because it needs a Blu-ray writer."
+  },
+  "image": {
+    "url": "https://www.holodisc.app/og-image.png",
+    "alt": "HoloDisc site preview: 3D hologram on a Blu-ray disc",
+    "credit": "HoloDisc / Cosmo Scharf"
+  },
+  "verification": {
+    "checked_at": "2026-12-11T08:36:00Z",
+    "resource_ok": false,
+    "resource": {
+      "ok": false,
+      "status": null,
+      "detail": "TimeoutError"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": false,
+    "image": {
+      "ok": false,
+      "status": null,
+      "detail": "TimeoutError"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-11T08:36:00Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-11T08:36:00Z",
+  "history": [
+    {
+      "operation_id": "f16e31db-ccbc-4815-8058-0302d17d2b38",
+      "action": "submit",
+      "at": "2026-12-11T08:36:00Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "6fbabc3b20299a8dd9a1ba978a7f721ce8ad21738456d8741af1f8c91fd6e4eb",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
