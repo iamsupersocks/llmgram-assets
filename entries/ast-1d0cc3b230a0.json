@@ -57,12 +57,12 @@
     "why": "Real local weights, primary HF + GitHub, license read; custom license with revenue cap and no-music-SaaS clause, so commercial restricted."
   },
   "image": {
-    "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ACE-Music/ACE-Music-V1-Flash.png",
-    "alt": "",
-    "credit": "ACE Music (TimeDomain, Inc.)"
+    "url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/resolve/main/assets/flash-logo.jpg",
+    "alt": "ACE Music v1 Flash logo",
+    "credit": "ACE Music (TimeDomain)"
   },
   "verification": {
-    "checked_at": "2026-12-12T08:33:15Z",
+    "checked_at": "2026-12-12T08:34:08Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -79,15 +79,15 @@
     "image": {
       "ok": true,
       "status": 200,
-      "detail": "image/png, 361809 bytes"
+      "detail": "image/jpg, 152428 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-12T08:33:15Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-12T08:33:15Z",
+  "updated_at": "2026-12-12T08:34:08Z",
   "history": [
     {
       "operation_id": "cc7652a6-4b45-40d1-b09a-074e67cbe247",
@@ -97,6 +97,15 @@
       "payload_sha256": "5b8a1ced8303bfcd3fd7edc4713f7885b43cace26dd050f008019fa8c119c4d1",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "dd021f1a-fb82-4958-aab4-92a283606ca9",
+      "action": "update",
+      "at": "2026-12-12T08:34:08Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "03334443cb82f2a318766af2f74c5572f1840e30f21a3e370994861a3b2d0780",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
