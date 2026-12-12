@@ -57,12 +57,12 @@
     "why": "Primary Google release, permissive CC-BY weights + Apache code, unusual real-time duplex use case for musicians."
   },
   "image": {
-    "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/google/magenta-realtime-3.png",
-    "alt": "",
-    "credit": "Google DeepMind (Magenta)"
+    "url": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero-thumbnail.jpg",
+    "alt": "Magenta RealTime 3 live accompaniment interface with input and generated drum waveforms",
+    "credit": "Google DeepMind / Magenta"
   },
   "verification": {
-    "checked_at": "2026-12-12T08:33:25Z",
+    "checked_at": "2026-12-12T08:34:02Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -79,15 +79,15 @@
     "image": {
       "ok": true,
       "status": 200,
-      "detail": "image/png, 359714 bytes"
+      "detail": "image/jpg, 189978 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-12T08:33:25Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-12T08:33:25Z",
+  "updated_at": "2026-12-12T08:34:02Z",
   "history": [
     {
       "operation_id": "4cd7bfa8-2e11-4e0f-9cc1-71c3df1594e2",
@@ -97,6 +97,15 @@
       "payload_sha256": "c4cf4df5f245529858c6445ca5602e539e62d1fbd5875b9e427cbfba0a9a53bb",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "d58b9b6b-4447-4ed1-9993-68a2a9c1f705",
+      "action": "update",
+      "at": "2026-12-12T08:34:02Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "f96d1e802fbf5bee0d33b806e6c91eb78ae0e72b88e07d0051f68365f9b12978",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
