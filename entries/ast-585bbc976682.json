@@ -1,0 +1,102 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-585bbc976682",
+  "name": "Magenta RealTime 3 (Google DeepMind, live music accompaniment)",
+  "summary": "Open-weights full-duplex live accompaniment model: listens to your playing and generates music in real time, text-to-audio and audio-to-audio, built for on-device use. Weights on Hugging Face, code in the magenta-realtime repo.",
+  "category": "models-weights",
+  "tags": [
+    "music",
+    "real-time",
+    "accompaniment",
+    "audio-to-audio",
+    "open-weights",
+    "google"
+  ],
+  "publisher": {
+    "name": "Google DeepMind (Magenta)",
+    "url": "https://magenta.withgoogle.com/"
+  },
+  "resource_url": "https://huggingface.co/google/magenta-realtime-3",
+  "download_url": "https://huggingface.co/google/magenta-realtime-3/tree/main",
+  "access": {
+    "model": "open-source",
+    "license": "CC-BY-4.0 (weights); Apache-2.0 (code)",
+    "license_url": "https://huggingface.co/google/magenta-realtime-3",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Attribution required (CC-BY 4.0). Google claims no rights in outputs; user responsible for not infringing others' rights."
+  },
+  "procedure": [
+    "Read the get-started guide at magenta.withgoogle.com/mrt3",
+    "Download checkpoints from huggingface.co/google/magenta-realtime-3",
+    "Run with github.com/magenta/magenta-realtime"
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/EricBezzam/status/2131430121609277846",
+    "author": "@EricBezzam",
+    "published_at": "2026-12-11T16:45:15Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://magenta.withgoogle.com/magenta-realtime-3",
+      "author": "",
+      "published_at": null,
+      "kind": "website"
+    }
+  ],
+  "verdict": {
+    "score": 8,
+    "why": "Primary Google release, permissive CC-BY weights + Apache code, unusual real-time duplex use case for musicians."
+  },
+  "image": {
+    "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/google/magenta-realtime-3.png",
+    "alt": "",
+    "credit": "Google DeepMind (Magenta)"
+  },
+  "verification": {
+    "checked_at": "2026-12-12T08:33:25Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 359714 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-12T08:33:25Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-12T08:33:25Z",
+  "history": [
+    {
+      "operation_id": "4cd7bfa8-2e11-4e0f-9cc1-71c3df1594e2",
+      "action": "submit",
+      "at": "2026-12-12T08:33:25Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "c4cf4df5f245529858c6445ca5602e539e62d1fbd5875b9e427cbfba0a9a53bb",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
