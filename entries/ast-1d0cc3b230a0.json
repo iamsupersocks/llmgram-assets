@@ -1,0 +1,102 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-1d0cc3b230a0",
+  "name": "ACE Music V1 Flash (open-weights local song generator)",
+  "summary": "Open-weights music model from ACE Music (TimeDomain) that writes full songs with vocals in 30+ languages locally, from 8 GB VRAM; 2B looped transformer derived from Qwen3.5-2B-Base. Code on GitHub, ComfyUI build by Comfy-Org.",
+  "category": "models-weights",
+  "tags": [
+    "music",
+    "song-generation",
+    "text-to-music",
+    "open-weights",
+    "local",
+    "comfyui"
+  ],
+  "publisher": {
+    "name": "ACE Music (TimeDomain, Inc.)",
+    "url": "https://acemusic.ai/"
+  },
+  "resource_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+  "download_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/tree/main",
+  "access": {
+    "model": "open-source",
+    "license": "ACE Music v1 Flash Community License Agreement",
+    "license_url": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash/blob/main/LICENSE",
+    "commercial_use": "restricted",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Commercial OK under USD 500k annual revenue (license needed above). Music-generation service/API needs a separate license; music inside a game/editor is OK. Attribution link in UI/docs. No training other models on outputs."
+  },
+  "procedure": [
+    "Open the Hugging Face model page",
+    "Download weights (or use the Comfy-Org/ACE-Music-V1-Flash ComfyUI build)",
+    "Run with the code from github.com/ACE-Music/ACE-Music-V1-Flash"
+  ],
+  "stats": {
+    "count": "",
+    "size": "~2B params; runs from 8 GB VRAM",
+    "formats": [],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/saiitoshii/status/2131532332708618516",
+    "author": "@saiitoshii",
+    "published_at": "2026-12-11T23:31:24Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/pillitterip/status/2131654685224214618",
+      "author": "@pillitterip",
+      "published_at": "2026-12-12T07:37:35Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 7,
+    "why": "Real local weights, primary HF + GitHub, license read; custom license with revenue cap and no-music-SaaS clause, so commercial restricted."
+  },
+  "image": {
+    "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/ACE-Music/ACE-Music-V1-Flash.png",
+    "alt": "",
+    "credit": "ACE Music (TimeDomain, Inc.)"
+  },
+  "verification": {
+    "checked_at": "2026-12-12T08:33:15Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 361809 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-12T08:33:15Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-12T08:33:15Z",
+  "history": [
+    {
+      "operation_id": "cc7652a6-4b45-40d1-b09a-074e67cbe247",
+      "action": "submit",
+      "at": "2026-12-12T08:33:15Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "5b8a1ced8303bfcd3fd7edc4713f7885b43cace26dd050f008019fa8c119c4d1",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
