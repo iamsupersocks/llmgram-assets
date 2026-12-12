@@ -1,0 +1,85 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-df0473169d65",
+  "name": "SenseNova-Realita V1.0 (real-time talking avatar, speech + motion)",
+  "summary": "Open-weights real-time avatar model: from one character image, generates speech and motion together, steered by text or recorded audio, streaming 24 fps video+audio in chunks. Based on MiniMax-H3; ComfyUI INT8 and LightX2V FP8/GGUF builds.",
+  "category": "models-weights",
+  "tags": [
+    "avatar",
+    "real-time",
+    "video",
+    "speech",
+    "open-weights",
+    "comfyui"
+  ],
+  "publisher": {
+    "name": "SenseTime (OpenSenseNova)",
+    "url": "https://www.sensenova.ai/realita"
+  },
+  "resource_url": "https://huggingface.co/sensenova/SenseNova-Realita-V1.0",
+  "download_url": null,
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0 (code); MiniMax H3 Community License (weights)",
+    "license_url": "https://huggingface.co/MiniMaxAI/MiniMax-H3/blob/main/LICENSE",
+    "commercial_use": "restricted",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Weights: MiniMax H3 license, use only within its Applicable Territory (EU not checked); authorization above USD 20M revenue; show 'MiniMax H3' in commercial UI. HOLD: PM decision on territory (like Vidu S3)."
+  },
+  "procedure": [],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/AiquestAcademy/status/2131391128540709225",
+    "author": "@AiquestAcademy",
+    "published_at": "2026-12-11T14:10:19Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 5,
+    "why": "Interesting real-time avatar weights, but restrictive territorial license; held."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/ext_tw_video_thumb/2131391056860086273/pu/img/tord_EoLtbTgWTb_.jpg",
+    "alt": "",
+    "credit": "@AiquestAcademy"
+  },
+  "verification": {
+    "checked_at": "2026-12-12T08:33:32Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 117336 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-12T08:33:32Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-12T08:33:32Z",
+  "history": [
+    {
+      "operation_id": "d7cf9f0d-7472-4906-a2b6-97cb76f61e5f",
+      "action": "submit",
+      "at": "2026-12-12T08:33:32Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "30218aeb5e65214f093be22d24484c461201f98b3937977a4f4ce6e0f86fabd6",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
