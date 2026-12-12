@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-391bba703ad2",
+  "name": "Kourion Stadium HDRI (Poly Haven, 20K, CC0)",
+  "summary": "20K unclipped HDRI of a clear sunset over the ancient Kourion stadium ruins (Cyprus): warm low-angle sun, calm blue sky, open sky view. Ready for outdoor lighting and lookdev in Blender, Unreal, Unity.",
+  "category": "hdri-environments",
+  "tags": [
+    "hdri",
+    "cc0",
+    "sunset",
+    "outdoor",
+    "ruins",
+    "poly-haven"
+  ],
+  "publisher": {
+    "name": "Poly Haven (photography Dimitrios Savva, processing Jarod Guest)",
+    "url": "https://polyhaven.com/"
+  },
+  "resource_url": "https://polyhaven.com/a/kourion_stadium",
+  "download_url": "https://polyhaven.com/a/kourion_stadium",
+  "access": {
+    "model": "free",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "No attribution required."
+  },
+  "procedure": [
+    "Open polyhaven.com/a/kourion_stadium",
+    "Pick resolution (1K to 20K) and format (HDR or EXR)",
+    "Download, no account"
+  ],
+  "stats": {
+    "count": "",
+    "size": "1K HDR 1.6 MB; up to 20480x10240",
+    "formats": [
+      "HDR",
+      "EXR"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/polyhaven/status/2131328218112094341",
+    "author": "@polyhaven",
+    "published_at": "2026-12-11T10:00:20Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "CC0, no signup, 20K unclipped, primary publisher; standard Poly Haven quality."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/HZP_twJXcAED7qx.jpg?name=orig",
+    "alt": "",
+    "credit": "@polyhaven"
+  },
+  "verification": {
+    "checked_at": "2026-12-12T08:33:04Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 107447 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-12T08:33:04Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-12T08:33:04Z",
+  "history": [
+    {
+      "operation_id": "1ce6ffe7-a317-401c-94cf-2b87299ae12d",
+      "action": "submit",
+      "at": "2026-12-12T08:33:04Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "7219f85680049d7de80158942ca06cea99b79591ee4d504180af86e833eaa78c",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
