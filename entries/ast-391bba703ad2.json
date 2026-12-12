@@ -54,11 +54,11 @@
   },
   "image": {
     "url": "https://pbs.twimg.com/media/HZP_twJXcAED7qx.jpg?name=orig",
-    "alt": "",
-    "credit": "@polyhaven"
+    "alt": "Kourion Stadium HDRI panorama at sunset with four test spheres",
+    "credit": "Poly Haven"
   },
   "verification": {
-    "checked_at": "2026-12-12T08:33:04Z",
+    "checked_at": "2026-12-12T08:33:57Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -78,12 +78,12 @@
       "detail": "image/jpg, 107447 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-12T08:33:04Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-12T08:33:04Z",
+  "updated_at": "2026-12-12T08:33:57Z",
   "history": [
     {
       "operation_id": "1ce6ffe7-a317-401c-94cf-2b87299ae12d",
@@ -93,6 +93,15 @@
       "payload_sha256": "7219f85680049d7de80158942ca06cea99b79591ee4d504180af86e833eaa78c",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "fba30fd0-e65e-4aa6-afb2-4f27dc88418b",
+      "action": "update",
+      "at": "2026-12-12T08:33:57Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "3908c29f02b9c2f7cc325122d5757977903ba8d679ec66a3a0e17763bef8af5b",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
