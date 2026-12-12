@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-b646342d141f",
+  "name": "Mechanical Engineering Skills (BaratiLab, 33 agent skills)",
+  "summary": "MIT-licensed library of 33 agent skills for mechanical engineering: shaft sizing, FEA with a required hand-calc check, tolerance stack-ups, CFD setup, FDM design-for-manufacture and print monitoring; 19 packaged from peer-reviewed CMU Barati Farimani Lab work. Installs into coding agents.",
+  "category": "tools",
+  "tags": [
+    "agent-skills",
+    "mechanical-engineering",
+    "fea",
+    "cfd",
+    "cad",
+    "3d-printing",
+    "cmu"
+  ],
+  "publisher": {
+    "name": "Barati Farimani Lab (CMU)",
+    "url": "https://github.com/BaratiLab"
+  },
+  "resource_url": "https://github.com/BaratiLab/mechanical-engineering-skills",
+  "download_url": "https://github.com/BaratiLab/mechanical-engineering-skills",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/BaratiLab/mechanical-engineering-skills/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": ""
+  },
+  "procedure": [
+    "Run: npx skills add BaratiLab/mechanical-engineering-skills",
+    "Or clone the GitHub repo",
+    "Tutorials: baratilab.github.io/mechanical-engineering-skills"
+  ],
+  "stats": {
+    "count": "33 skills",
+    "size": "",
+    "formats": [
+      "Agent skills (SKILL.md)"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/hsianghui/status/2131220902860009650",
+    "author": "@hsianghui",
+    "published_at": "2026-12-11T02:53:54Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "MIT, primary lab repo (435 stars, since Oct 31), concrete engineering skills with hand-calc checks; shared via @SupersocksIntel DMs."
+  },
+  "image": {
+    "url": "https://opengraph.githubassets.com/640c659775c34d79ac98a2fa8c5b0150233d15c4307917c3b7039a998d0b2a5e/BaratiLab/mechanical-engineering-skills",
+    "alt": "32 agent skills for mechanical engineering design, analysis and manufacturing (19 from Barati Farimani Lab papers). Install: npx skills add BaratiLab/mechanical-engineering-skills - BaratiLab/mecha...",
+    "credit": "Barati Farimani Lab (CMU)"
+  },
+  "verification": {
+    "checked_at": "2026-12-12T08:34:38Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 79752 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-12T08:34:38Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-12T08:34:38Z",
+  "history": [
+    {
+      "operation_id": "c1d560ae-19b8-4481-a614-b8fe4e2ff9c4",
+      "action": "submit",
+      "at": "2026-12-12T08:34:38Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "57449c0842042d2fd35cf404d3ce9c1a1553132addd115f522e01441471c996a",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
