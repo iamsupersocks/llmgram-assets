@@ -16,7 +16,7 @@
   ],
   "publisher": {
     "name": "Milad Kambari (3DRedbox Studio)",
-    "url": "https://superhivemarket.com/creators/milad_kambari"
+    "url": "https://superhivemarket.com/creators/miladkambari"
   },
   "resource_url": "https://superhivemarket.com/products/fabric-simulation",
   "download_url": "https://superhivemarket.com/products/fabric-simulation",
@@ -79,7 +79,7 @@
     "credit": "Milad Kambari / Superhive"
   },
   "verification": {
-    "checked_at": "2026-12-13T08:38:06Z",
+    "checked_at": "2026-12-13T08:38:32Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -104,7 +104,7 @@
   "flags": [],
   "added_at": "2026-12-13T08:38:06Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-13T08:38:06Z",
+  "updated_at": "2026-12-13T08:38:32Z",
   "history": [
     {
       "operation_id": "b03a9042-3eef-470b-9dd8-37a386411c6e",
@@ -113,6 +113,15 @@
       "actor": "oauth:Cursor",
       "payload_sha256": "2daef1fcd6991558f145ac9a51fea4a73650925c6ad51c658fe40b07bb43772a",
       "result": "created",
+      "status": "candidate"
+    },
+    {
+      "operation_id": "9cdbd3f2-9c4c-4376-a82c-ac1e2f84fd94",
+      "action": "update",
+      "at": "2026-12-13T08:38:32Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "1a92b5e26eb35c6fe0ea7ccab509aa730a623a87e9cbd628edd1b2b3e38d0db0",
+      "result": "updated",
       "status": "candidate"
     }
   ]
