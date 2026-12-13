@@ -1,0 +1,96 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-cec67ede537b",
+  "name": "N27 by atipo foundry (free Regular & Italic weights)",
+  "summary": "Avant-grotesk sans-serif family from Spanish foundry atipo; Regular and Italic are free to download via 'pay with a tweet/share', the complete family (Thin to Black with italics) is pay-what-you-want. Desktop license allows personal and commercial work, including logos.",
+  "category": "fonts",
+  "tags": [
+    "font",
+    "sans-serif",
+    "grotesk",
+    "freemium",
+    "atipo"
+  ],
+  "publisher": {
+    "name": "atipo foundry",
+    "url": "https://www.atipofoundry.com/"
+  },
+  "resource_url": "https://www.atipofoundry.com/fonts/n27",
+  "download_url": "https://www.atipofoundry.com/fonts/n27",
+  "access": {
+    "model": "freemium",
+    "license": "atipo desktop license",
+    "license_url": "https://www.atipofoundry.com/license",
+    "commercial_use": "restricted",
+    "signup_required": null,
+    "price": "$0 for Regular & Italic (pay with tweet/share); full family pay what you want",
+    "notes": "Commercial use OK incl. logos, max 5 workstations at one location; no resale, redistribution, modification or webfont conversion; web/app/game use needs a separate license. Free download is gated by a social share."
+  },
+  "procedure": [
+    "Open https://www.atipofoundry.com/fonts/n27",
+    "Choose 'free download regular & italic' and complete the pay-with-tweet/share step",
+    "Install the OpenType files; buy pay-what-you-want for the full family or a webfont license"
+  ],
+  "stats": {
+    "count": "2 free styles (Regular, Italic) of a larger family",
+    "size": "",
+    "formats": [
+      "OTF"
+    ],
+    "cadence": "Existing family (page assets from 2022); resurfaced 2026-12-13"
+  },
+  "source": {
+    "url": "https://x.com/bornfromdavid/status/2132004837537808474",
+    "author": "@bornfromdavid",
+    "published_at": "2026-12-13T06:48:58Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 50,
+    "why": "Real foundry font with a readable license and commercial desktop use, but only 2 free styles, share-gated download, no webfont rights, and an old release surfaced by an auto-share post. Held for PM: low novelty."
+  },
+  "image": {
+    "url": "https://www.atipofoundry.com/media/pages/fonts/n27/98d6f2eeab-1648485009/n27-font-01-1000x.jpg",
+    "alt": "N27 typeface specimen",
+    "credit": "atipo foundry"
+  },
+  "verification": {
+    "checked_at": "2026-12-13T08:37:49Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 25081 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-13T08:37:49Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-13T08:37:49Z",
+  "history": [
+    {
+      "operation_id": "7272ff3a-2868-4df7-80c2-3a52f822cced",
+      "action": "submit",
+      "at": "2026-12-13T08:37:49Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "20858950c72e8fc25edda8608111632a55ad2da8f1328216db19ea275838247d",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
