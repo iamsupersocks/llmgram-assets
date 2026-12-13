@@ -1,0 +1,116 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-6ad9df4700a1",
+  "name": "TreeGen Studio (browser procedural tree, forest and rock generator, MIT)",
+  "summary": "Open-source WebGL2 studio that generates tree meshes, LODs, textures and wind data locally in the browser or offline: 914 plant presets, 54 scenery assets, 25 rocks. Exports GLB/glTF, OBJ+materials, FBX, USDZ, impostor atlases, PBR texture zips and a .treegen format, with import plugins for Unity, Unreal (incl. Nanite), Godot, Blender and a Three.js package.",
+  "category": "3d-models",
+  "tags": [
+    "procedural",
+    "trees",
+    "vegetation",
+    "lod",
+    "unity",
+    "unreal",
+    "godot",
+    "blender",
+    "threejs",
+    "mit"
+  ],
+  "publisher": {
+    "name": "SamG-Coder",
+    "url": "https://github.com/SamG-Coder"
+  },
+  "resource_url": "https://github.com/SamG-Coder/ProcThreeTree",
+  "download_url": "https://github.com/SamG-Coder/ProcThreeTree/releases/tag/v2.7.0",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/SamG-Coder/ProcThreeTree/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Web app at https://samg-coder.github.io/ProcThreeTree/ ; offline TreeGen.zip. Very young project (repo created 2026-12-11, 25 releases in 2 days, built largely with an AI agent)."
+  },
+  "procedure": [
+    "Open https://samg-coder.github.io/ProcThreeTree/ (or download TreeGen.zip from the v2.7.0 release and open TreeGen.html offline)",
+    "Pick a species preset and seed, adjust shape, LODs and wind",
+    "Export (GLB, OBJ+materials, FBX, USDZ, .treegen, impostor atlas...)",
+    "For engines, install the matching plugin from TreeGen-Engines.zip (Unity, Unreal, Godot, Blender) and import the .treegen file"
+  ],
+  "stats": {
+    "count": "914 plant presets, 54 scenery assets, 25 rocks",
+    "size": "TreeGen.zip 9.6 MB; engine kit 16.8 MB",
+    "formats": [
+      "GLB",
+      "glTF",
+      "OBJ",
+      "FBX",
+      "USDZ",
+      "PLY",
+      "STL",
+      "treegen"
+    ],
+    "cadence": "v2.7.0 on 2026-12-13; 25 releases since 2026-12-11"
+  },
+  "source": {
+    "url": "https://x.com/SamGCoder/status/2131990474839949807",
+    "author": "@SamGCoder",
+    "published_at": "2026-12-13T05:51:54Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/hakimieiqbal/status/2131722525256134906",
+      "author": "@hakimieiqbal",
+      "published_at": "2026-12-12T12:07:10Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 65,
+    "why": "Impressive free MIT vegetation generator with real multi-engine export, verified downloads and live web app. Held: repo is 2 days old with 254 stars/40 forks and 25 releases in 48h (hype spike around GPT-6.3 demos); revisit after ~1 week for stability."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/SamG-Coder/ProcThreeTree/main/docs/screens/export.png",
+    "alt": "TreeGen Studio UI with an English Oak and the Export menu listing GLB, FBX, USD, Unreal Nanite and more",
+    "credit": "SamG-Coder"
+  },
+  "verification": {
+    "checked_at": "2026-12-13T08:37:41Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 926308 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-13T08:37:41Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-13T08:37:41Z",
+  "history": [
+    {
+      "operation_id": "c62d49b2-da04-443b-8937-3b2600010182",
+      "action": "submit",
+      "at": "2026-12-13T08:37:41Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "b0ac0f9279bd2d30414d28eb4be5b1bda42941a6b54d1a6a52353d4fc3ad3b3a",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
