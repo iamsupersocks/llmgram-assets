@@ -76,7 +76,7 @@
     "credit": "GitHub / Intel"
   },
   "verification": {
-    "checked_at": "2026-12-13T08:37:19Z",
+    "checked_at": "2026-12-13T08:38:36Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -96,12 +96,12 @@
       "detail": "image/png, 35253 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-13T08:37:19Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-13T08:37:19Z",
+  "updated_at": "2026-12-13T08:38:36Z",
   "history": [
     {
       "operation_id": "f9d7d75e-39ee-44d4-b354-f6022fdf84cf",
@@ -111,6 +111,15 @@
       "payload_sha256": "c97b545fb7f81509da80ac64990e3a8077cff1f1f915cdd5fb24cdb30d01bed3",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "3e1b7c2a-8f4d-4b6e-9a51-2c7d0e9f4b18",
+      "action": "update",
+      "at": "2026-12-13T08:38:36Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "1253948e95bbfba4dc301af0dc4c48a627dab760dd5c6b372a576de1cd9ec6f4",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
