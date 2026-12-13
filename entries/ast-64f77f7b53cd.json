@@ -1,0 +1,119 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-64f77f7b53cd",
+  "name": "Fabric Simulation (free Blender add-on, NeDO neural cloth on GPU)",
+  "summary": "Free Blender add-on by Milad Kambari that simulates garments on animated characters (rigged/Mixamo or Alembic) in a couple of minutes using the NeDO neural solver on your own NVIDIA GPU, plus a live 'drop fabric' mode you shape with the mouse. Silk, cotton and denim presets, quality slider; it repairs character holes and bad garment triangles before simulating and writes a cache onto your own garment.",
+  "category": "simulation",
+  "tags": [
+    "blender",
+    "addon",
+    "cloth-simulation",
+    "fabric",
+    "nedo",
+    "gpu",
+    "nvidia",
+    "character-animation"
+  ],
+  "publisher": {
+    "name": "Milad Kambari (3DRedbox Studio)",
+    "url": "https://superhivemarket.com/creators/milad_kambari"
+  },
+  "resource_url": "https://superhivemarket.com/products/fabric-simulation",
+  "download_url": "https://superhivemarket.com/products/fabric-simulation",
+  "access": {
+    "model": "free-with-signup",
+    "license": "GPL (add-on, per Superhive listing); NeDO engine Apache-2.0",
+    "license_url": "https://github.com/zhojyu/nedo",
+    "commercial_use": "yes",
+    "signup_required": true,
+    "price": "$0 (optional $2 tip)",
+    "notes": "Windows 10/11, Blender 4.2-5.3, NVIDIA RTX GPU only; ~4 GB one-time engine download (NeDO, PyTorch, NVIDIA Warp in a private Python). Superhive account likely needed to check out the $0 product (not verified without a browser)."
+  },
+  "procedure": [
+    "Open the Superhive page, choose the $0 Free Full Version and check out (log in to Superhive)",
+    "Install the add-on zip in Blender 4.2+ (Edit > Preferences > Add-ons > Install from disk)",
+    "In the N sidebar > Fabric Simulation tab, press Download once to install the ~4 GB engine",
+    "Set Garment + Set Character, pick Silk/Cotton/Denim and press Simulate; or Set Fabric + Drop Fabric for live draping"
+  ],
+  "stats": {
+    "count": "1 add-on, 3 fabric presets",
+    "size": "~4 GB engine download, ~5 GB disk",
+    "formats": [
+      "Blender add-on"
+    ],
+    "cadence": "Listed 2026-12-12 (prototypes since 12-09); 200+ downloads"
+  },
+  "source": {
+    "url": "https://x.com/MiladKambari/status/2131789189662589220",
+    "author": "@MiladKambari",
+    "published_at": "2026-12-12T16:32:04Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/MiladKambari/status/2131825872302715136",
+      "author": "@MiladKambari",
+      "published_at": "2026-12-12T18:57:50Z",
+      "kind": "x_post"
+    },
+    {
+      "url": "https://modelingtechnote.com/2026/12/13/fabric-simulation/",
+      "author": "ModelingTechNote",
+      "published_at": "2026-12-13T06:00:00Z",
+      "kind": "article"
+    },
+    {
+      "url": "https://github.com/zhojyu/nedo",
+      "author": "zhojyu",
+      "published_at": null,
+      "kind": "github"
+    }
+  ],
+  "verdict": {
+    "score": 72,
+    "why": "Genuinely free, practical GPU cloth for Blender character work from an established add-on creator (87 Superhive items), built on an Apache-2.0 research solver. Held: listing is <1 day old, Windows+NVIDIA only, and Superhive checkout/signup not verified."
+  },
+  "image": {
+    "url": "https://assets.superhivemarket.com/store/product/277263/image/xlarge-9b6c638a96a973315e8ff27042222068.png",
+    "alt": "Fabric Simulation banner: figure in a flowing red simulated dress and cape",
+    "credit": "Milad Kambari / Superhive"
+  },
+  "verification": {
+    "checked_at": "2026-12-13T08:38:06Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 867158 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-13T08:38:06Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-13T08:38:06Z",
+  "history": [
+    {
+      "operation_id": "b03a9042-3eef-470b-9dd8-37a386411c6e",
+      "action": "submit",
+      "at": "2026-12-13T08:38:06Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "2daef1fcd6991558f145ac9a51fea4a73650925c6ad51c658fe40b07bb43772a",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
