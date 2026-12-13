@@ -1,0 +1,116 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-9794bd2a055c",
+  "name": "Intel TSNC SDK (Texture Set Neural Compression, MIT)",
+  "summary": "Intel's open-source SDK that compresses a whole PBR texture set (base color, normals, roughness, metalness, AO) together: it trains a small neural network per set and stores latents as BC1 textures plus a tiny MLP decoded in the shader. Intel's best case: three 4K maps from 192 MB raw to 10.6 MB (Low) or 20 MB (High), about 2x-4x smaller than a usual BC7/BC5/BC1 mix. Lossy. Runs on Intel, NVIDIA and AMD GPUs.",
+  "category": "tools",
+  "tags": [
+    "texture-compression",
+    "neural-compression",
+    "pbr",
+    "directx12",
+    "hlsl",
+    "game-dev",
+    "intel",
+    "mit"
+  ],
+  "publisher": {
+    "name": "Intel",
+    "url": "https://github.com/intel"
+  },
+  "resource_url": "https://github.com/intel/tsnc",
+  "download_url": "https://github.com/intel/tsnc/releases/tag/v1.0.0",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/intel/tsnc/blob/main/LICENSE.txt",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Source-only SDK (no prebuilt binaries in v1.0.0). Windows + Visual Studio 2022, CMake 4.0+; fast decode path needs DirectX 12 Shader Model 6.10. Known issue: lower quality when training on AMD GPUs."
+  },
+  "procedure": [
+    "git clone https://github.com/intel/tsnc and run git submodule update --init --recursive (the plain source zip lacks submodules)",
+    "On Windows, install Visual Studio 2022 (Desktop C++ + Windows 11 SDK 10.0.22621) and CMake 4.0+",
+    "cmake -B _build, then cmake --build _build --config Release --parallel",
+    "Follow docs/programming_guide to compress a texture set offline and decode it in a DX12/HLSL shader"
+  ],
+  "stats": {
+    "count": "1 SDK (offline compressor + runtime decode, tools, examples)",
+    "size": "",
+    "formats": [
+      "C++",
+      "HLSL",
+      "DX12",
+      "CMake"
+    ],
+    "cadence": "v1.0.0 released 2026-12-03; repo created 2026-11-17, last push 2026-12-09"
+  },
+  "source": {
+    "url": "https://x.com/HardwareBusters/status/2131715047709712871",
+    "author": "@HardwareBusters",
+    "published_at": "2026-12-12T11:37:27Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://hwbusters.com/news/intel-open-sources-tsnc-neural-texture-compression-and-it-runs-on-geforce-and-radeon-too/",
+      "author": "Hardware Busters",
+      "published_at": "2026-12-12T00:00:00Z",
+      "kind": "article"
+    },
+    {
+      "url": "https://github.com/intel/tsnc",
+      "author": "intel",
+      "published_at": null,
+      "kind": "github"
+    }
+  ],
+  "verdict": {
+    "score": 78,
+    "why": "Official Intel MIT release from the GDC 2026 neural texture compression work, cross-vendor, with real docs. Useful for game devs fighting VRAM with PBR sets. Developer SDK only (build from source, Windows/DX12), and lossy, so niche for artists."
+  },
+  "image": {
+    "url": "https://opengraph.githubassets.com/1/intel/tsnc",
+    "alt": "GitHub card for intel/tsnc: Intel(R) Texture Set Neural Compression SDK",
+    "credit": "GitHub / Intel"
+  },
+  "verification": {
+    "checked_at": "2026-12-13T08:37:19Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 35253 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-13T08:37:19Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-13T08:37:19Z",
+  "history": [
+    {
+      "operation_id": "f9d7d75e-39ee-44d4-b354-f6022fdf84cf",
+      "action": "submit",
+      "at": "2026-12-13T08:37:19Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "c97b545fb7f81509da80ac64990e3a8077cff1f1f915cdd5fb24cdb30d01bed3",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
