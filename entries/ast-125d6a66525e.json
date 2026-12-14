@@ -71,7 +71,7 @@
     "credit": "NVIDIA / Efficient-Large-Model"
   },
   "verification": {
-    "checked_at": "2026-12-14T08:36:39Z",
+    "checked_at": "2026-12-14T08:37:43Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -91,12 +91,12 @@
       "detail": "image/jpg, 78755 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-14T08:36:39Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-14T08:36:39Z",
+  "updated_at": "2026-12-14T08:37:43Z",
   "history": [
     {
       "operation_id": "fd2278e3-bda6-47b8-8883-b25c866f9cbf",
@@ -106,6 +106,15 @@
       "payload_sha256": "66a96f98b5d2d1aab29bad92d1e3263221cd83443a0c9eac7ae0ee244f084b07",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "7901354c-5f35-4e07-8448-e20937dccf14",
+      "action": "update",
+      "at": "2026-12-14T08:37:43Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "4384f250ca2da0a312722a933871c47abc6387325732ba08571849057f07c50a",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
