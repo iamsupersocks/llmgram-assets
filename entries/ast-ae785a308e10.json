@@ -1,0 +1,110 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-ae785a308e10",
+  "name": "MoGe-2 ViT-L (Microsoft monocular geometry: metric point maps, depth, FOV)",
+  "summary": "Microsoft's MoGe-2 weights on Hugging Face: from a single open-domain image it recovers a metric-scale 3D point map, metric depth, normals and camera FOV in one forward pass. Useful for image-to-3D, scene reconstruction and depth pipelines. Code MIT, weights CC BY-NC-SA 4.0.",
+  "category": "models-weights",
+  "tags": [
+    "monocular-depth",
+    "3d-reconstruction",
+    "point-map",
+    "geometry",
+    "microsoft",
+    "open-weights"
+  ],
+  "publisher": {
+    "name": "Microsoft",
+    "url": "https://github.com/microsoft/MoGe"
+  },
+  "resource_url": "https://huggingface.co/microsoft/moge-2-vitl",
+  "download_url": "https://huggingface.co/microsoft/moge-2-vitl/tree/main",
+  "access": {
+    "model": "research-only",
+    "license": "CC-BY-NC-SA-4.0 (weights); MIT (code)",
+    "license_url": "https://huggingface.co/microsoft/moge-2-vitl/blob/main/README.md",
+    "commercial_use": "no",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Weights non-commercial, share-alike; trained on datasets with non-commercial terms (e.g. Waymo Open Dataset). Source code MIT (DINOv2 parts Apache-2.0). MoGe-2 paper dates from July 2025; this HF repo was published 2026-12-11."
+  },
+  "procedure": [
+    "git clone https://github.com/microsoft/MoGe and install per README",
+    "Load the model id microsoft/moge-2-vitl (weights download from Hugging Face)",
+    "Run inference on an image to get point map, depth, normals and FOV"
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "pytorch weights"
+    ],
+    "cadence": "HF repo created 2026-12-11"
+  },
+  "source": {
+    "url": "https://x.com/HuggingPapers/status/2132151958857285875",
+    "author": "@HuggingPapers",
+    "published_at": "2026-12-13T16:33:35Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://github.com/microsoft/MoGe",
+      "author": "",
+      "published_at": null,
+      "kind": "github"
+    },
+    {
+      "url": "https://wangrc.site/MoGe2Page/",
+      "author": "",
+      "published_at": null,
+      "kind": "website"
+    }
+  ],
+  "verdict": {
+    "score": 70,
+    "why": "Solid single-image metric geometry from Microsoft, free to download; non-commercial weights limit product use."
+  },
+  "image": {
+    "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/microsoft/moge-2-vitl.png",
+    "alt": "",
+    "credit": "Microsoft"
+  },
+  "verification": {
+    "checked_at": "2026-12-14T08:36:44Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 355297 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-14T08:36:44Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-14T08:36:44Z",
+  "history": [
+    {
+      "operation_id": "2804aec2-0253-4f5a-9093-6b6a90ca8bd1",
+      "action": "submit",
+      "at": "2026-12-14T08:36:44Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "f854751809b973ab59889fbafd56201cc5336d23f50e9264246dcbca182f2370",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
