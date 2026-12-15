@@ -65,7 +65,7 @@
     "credit": "Poly Haven / Dimitrios Savva (CC0)"
   },
   "verification": {
-    "checked_at": "2026-12-15T08:32:25Z",
+    "checked_at": "2026-12-15T08:32:37Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -85,12 +85,12 @@
       "detail": "image/png, 2735881 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-15T08:32:25Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-15T08:32:25Z",
+  "updated_at": "2026-12-15T08:32:37Z",
   "history": [
     {
       "operation_id": "26f044ef-7e24-4abb-b827-57ffc440711e",
@@ -100,6 +100,15 @@
       "payload_sha256": "d4c406804c8439c6a0fba4b76ee70df4127367139a7400188d8241c228a1a521",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "e9bd40e9-9bc0-4a3c-b570-a46b4f8f9fe8",
+      "action": "update",
+      "at": "2026-12-15T08:32:37Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "27d1863ec3554b26a0479b1146ceee23e9ccc530a6ab2fa350f86f49acaecdb4",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
