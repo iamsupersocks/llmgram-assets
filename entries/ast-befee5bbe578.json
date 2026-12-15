@@ -1,0 +1,104 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-befee5bbe578",
+  "name": "charbaby: reference photos to rigged 3D characters",
+  "summary": "Local, headless CLI and MCP server that turns a few reference photos of a person into a rigged, relightable 3D character: fixed quad base mesh, 53-bone skeleton, 67 morph targets (52 ARKit + 15 visemes), 4K de-lit PBR skin, strand hair, LOD chain. Exports GLB, FBX and USD for Three.js/WebGPU, Blender/Cycles and Unreal. Work in progress: hair has open defects and nothing has passed human visual review yet.",
+  "category": "tools",
+  "tags": [
+    "3d-characters",
+    "image-to-3d",
+    "rigging",
+    "blender",
+    "unreal",
+    "threejs",
+    "webgpu",
+    "mcp",
+    "arkit-blendshapes"
+  ],
+  "publisher": {
+    "name": "Directed Games (charbaby contributors)",
+    "url": "https://directedgames.com/tools/charbaby/"
+  },
+  "resource_url": "https://github.com/directed-games/charbaby",
+  "download_url": "https://github.com/directed-games/charbaby",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/directed-games/charbaby/blob/main/LICENSE",
+    "commercial_use": "restricted",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT covers charbaby's code; base meshes stated CC0. Dependencies (MPFB2, Marigold weights, MediaPipe, optional models) keep their own licenses; LICENSES.md still marks some 'confirm upstream' and some local models TEST ONLY. Some hair parts withheld."
+  },
+  "procedure": [
+    "Clone github.com/directed-games/charbaby (Python, NVIDIA GPU with CUDA recommended; --cpu-only path exists but is slower).",
+    "Install with: python -m pip install -e \".[dev,gpu]\"",
+    "Install Blender 5.3 plus the MPFB2 extension for the default base mesh (or fetch CharMorph Vitruvian CC0 assets for vitruvian_cc0_v1).",
+    "Provide front, three-quarter, profile and back reference photos, then run charbaby build and charbaby deliver (GLB/FBX/USD)."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "GLB",
+      "FBX",
+      "USD",
+      ".cbhair"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/jgrebski/status/2132579816498925906",
+    "author": "@jgrebski",
+    "published_at": "2026-12-14T20:53:44Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 62,
+    "why": "Ambitious clean-room MIT pipeline aimed at production-ready characters, primary repo from the author. But repo created Dec 14 (single snapshot), author says WIP with no human visual review, and upstream dependency licenses are not all confirmed. Hold until a first end-to-end build is shown."
+  },
+  "image": {
+    "url": "https://opengraph.githubassets.com/8984ab805022286aa2a435a61898979c8fc24007c628ba5156c82c6c7eb66aa5/directed-games/charbaby",
+    "alt": "Local, headless image-to-3D realistic character creation engine for Three.js/WebGPU, Blender, and Unreal. MIT. - directed-games/charbaby",
+    "credit": "Directed Games (charbaby contributors)"
+  },
+  "verification": {
+    "checked_at": "2026-12-15T08:31:29Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 58942 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-15T08:31:29Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-15T08:31:29Z",
+  "history": [
+    {
+      "operation_id": "34346e84-cd27-4b81-b564-29095da32728",
+      "action": "submit",
+      "at": "2026-12-15T08:31:29Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "c5786d3f4a27be0d1143076c20b1985347c9d8696432a670f15c3d5be7b997d8",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
