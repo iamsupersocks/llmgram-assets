@@ -75,7 +75,7 @@
     "credit": "InSpatio (CC BY 4.0)"
   },
   "verification": {
-    "checked_at": "2026-12-15T08:31:03Z",
+    "checked_at": "2026-12-15T08:31:14Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -95,12 +95,12 @@
       "detail": "image/jpg, 282933 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-15T08:31:03Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-15T08:31:03Z",
+  "updated_at": "2026-12-15T08:31:14Z",
   "history": [
     {
       "operation_id": "91d4bee1-0ae0-40a1-b938-e7e2e07befdc",
@@ -110,6 +110,15 @@
       "payload_sha256": "65fb4b2c88137d6e802ff4874cf182a93b372e68f0d3acddb6a0089dfd06ee4b",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "0599652d-fb7c-4d40-90cf-3a71c77c9129",
+      "action": "update",
+      "at": "2026-12-15T08:31:14Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "dcff299ba1d0f93419e137a000ca244b154810bbb3fbb5c41b8de5c4e7e000e2",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
