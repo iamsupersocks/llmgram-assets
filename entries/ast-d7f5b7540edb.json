@@ -1,0 +1,115 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-d7f5b7540edb",
+  "name": "InSpatio R2S2R: 1,218 simulation-ready 3D objects",
+  "summary": "1,218 simulation-ready 3D objects of retail and household products (bottles, cans, snack boxes, containers) for robot grasping and pick-and-place. Each object ships as a USD package (model.usdc + textures) with collision shapes, materials, mass, dimensions and a preview. It belongs to InSpatio's open real-to-sim-to-real pipeline (Apache-2.0 code), where a π0.5 policy trained only on simulated data reached 92% success on a real robot.",
+  "category": "datasets",
+  "tags": [
+    "3d-objects",
+    "usd",
+    "isaac-sim",
+    "mujoco",
+    "robotics",
+    "simulation",
+    "sim2real",
+    "digital-twin"
+  ],
+  "publisher": {
+    "name": "InSpatio",
+    "url": "https://r2s2r.inspatio.com/"
+  },
+  "resource_url": "https://huggingface.co/datasets/inspatio/R2S2R",
+  "download_url": "https://huggingface.co/datasets/inspatio/R2S2R/tree/main/objects",
+  "access": {
+    "model": "open-source",
+    "license": "CC-BY-4.0",
+    "license_url": "https://huggingface.co/datasets/inspatio/R2S2R/blob/main/objects/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "CC BY 4.0 covers objects, previews and catalog (credit InSpatio). Pipeline code Apache-2.0 on GitHub. Some materials reference Isaac Sim shaders (OmniGlass.mdl) that are not redistributed. Robot trajectories not released yet."
+  },
+  "procedure": [
+    "Open the Hugging Face dataset page (also mirrored on ModelScope).",
+    "Pick an object in the gallery or look up its ID in metadata/objects.parquet (mass, dimensions, SHA-256).",
+    "Download objects/<dir>/obj_XXXXXX.zip, extract it and open model.usdc, keeping the textures/ folder beside it.",
+    "Or bulk-fetch with the repo CLI: r2s2r assets fetch (32 paper objects by default, --subset all for the full 7.2 GB catalog), then r2s2r assets verify."
+  ],
+  "stats": {
+    "count": "1,218 objects",
+    "size": "7.2 GB installed (full catalog)",
+    "formats": [
+      "USDC",
+      "ZIP",
+      "Parquet"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/InSpatio_AI/status/2132454024905621565",
+    "author": "@InSpatio_AI",
+    "published_at": "2026-12-14T12:33:53Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://github.com/inspatio/InSpatio-R2S2R",
+      "author": "inspatio",
+      "published_at": "2026-12-14T09:17:38Z",
+      "kind": "github"
+    },
+    {
+      "url": "https://r2s2r.inspatio.com/",
+      "author": "InSpatio",
+      "published_at": null,
+      "kind": "website"
+    }
+  ],
+  "verdict": {
+    "score": 82,
+    "why": "Primary release from the publisher (Dec 14), large set of physics-checked 3D objects under CC BY 4.0, direct per-object ZIP downloads with no signup, plus Apache-2.0 pipeline. Niche-ish (robotics/sim) but reusable as generic product props in USD."
+  },
+  "image": {
+    "url": "https://huggingface.co/datasets/inspatio/R2S2R/resolve/main/previews/gallery/cover.jpg",
+    "alt": "Rendered bottles, cans, cartons and food containers from the R2S2R object packages on a blue background",
+    "credit": "InSpatio (CC BY 4.0)"
+  },
+  "verification": {
+    "checked_at": "2026-12-15T08:31:03Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 282933 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-15T08:31:03Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-15T08:31:03Z",
+  "history": [
+    {
+      "operation_id": "91d4bee1-0ae0-40a1-b938-e7e2e07befdc",
+      "action": "submit",
+      "at": "2026-12-15T08:31:03Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "65fb4b2c88137d6e802ff4874cf182a93b372e68f0d3acddb6a0089dfd06ee4b",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
