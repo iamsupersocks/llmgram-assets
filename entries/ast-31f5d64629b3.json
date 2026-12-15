@@ -1,0 +1,105 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-31f5d64629b3",
+  "name": "Stadium Limestone Gravel Floor (Poly Haven, 8K PBR texture, CC0)",
+  "summary": "Free 8K scanned PBR texture of a compacted beige limestone gravel floor with fine dust and scattered stones, covering a 2 x 2 m real-world area. Ships diffuse, normal (GL/DX), roughness, AO, ARM and displacement maps, plus ready-made Blender, glTF and MaterialX versions. Useful for ground in arenas, paths, ruins and outdoor game levels.",
+  "category": "textures-materials",
+  "tags": [
+    "pbr",
+    "texture",
+    "8k",
+    "gravel",
+    "ground",
+    "cc0",
+    "blender",
+    "gltf",
+    "photoscan"
+  ],
+  "publisher": {
+    "name": "Poly Haven (scan by Dimitrios Savva)",
+    "url": "https://polyhaven.com/"
+  },
+  "resource_url": "https://polyhaven.com/a/stadium_limestone_gravel_floor",
+  "download_url": "https://polyhaven.com/a/stadium_limestone_gravel_floor",
+  "access": {
+    "model": "free",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "CC0: no attribution required, commercial use allowed."
+  },
+  "procedure": [
+    "Open the Poly Haven asset page.",
+    "Choose resolution (1K to 8K) and format (JPG/PNG/EXR maps, .blend, glTF or MaterialX).",
+    "Click Download; no account needed. Also available via the Poly Haven Blender add-on and the public API."
+  ],
+  "stats": {
+    "count": "1 material, 7 maps",
+    "size": "8192 x 8192 max; 2 x 2 m real-world scale",
+    "formats": [
+      "JPG",
+      "PNG",
+      "EXR",
+      "BLEND",
+      "glTF",
+      "MTLX"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/polyhaven/status/2132415409999511594",
+    "author": "@polyhaven",
+    "published_at": "2026-12-14T10:00:26Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 72,
+    "why": "New Poly Haven release (published Dec 14), primary page, CC0, direct 8K downloads without signup. Single texture, so modest scope, but production-quality and immediately usable."
+  },
+  "image": {
+    "url": "https://cdn.polyhaven.com/asset_img/primary/stadium_limestone_gravel_floor.png?height=780",
+    "alt": "Flat render of the beige limestone gravel floor texture with dust and small stones",
+    "credit": "Poly Haven / Dimitrios Savva (CC0)"
+  },
+  "verification": {
+    "checked_at": "2026-12-15T08:32:25Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 2735881 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-15T08:32:25Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-15T08:32:25Z",
+  "history": [
+    {
+      "operation_id": "26f044ef-7e24-4abb-b827-57ffc440711e",
+      "action": "submit",
+      "at": "2026-12-15T08:32:25Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "d4c406804c8439c6a0fba4b76ee70df4127367139a7400188d8241c228a1a521",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
