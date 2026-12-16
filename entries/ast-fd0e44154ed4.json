@@ -74,7 +74,7 @@
     "credit": "Haskell-Things"
   },
   "verification": {
-    "checked_at": "2026-12-16T08:41:26Z",
+    "checked_at": "2026-12-16T08:42:20Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -94,12 +94,12 @@
       "detail": "image/png, 94438 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-16T08:41:26Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-16T08:41:26Z",
+  "updated_at": "2026-12-16T08:42:20Z",
   "history": [
     {
       "operation_id": "cf6e759c-7f71-4af4-9bed-a7b2350444dc",
@@ -109,6 +109,15 @@
       "payload_sha256": "7ddbd90dc31d814cec43ea8d61efd8c213f2ca2f4daa21aae82a8704d9b37b91",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "78fe27b0-5d8c-4910-9011-51bd0a597763",
+      "action": "update",
+      "at": "2026-12-16T08:42:20Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "71459ef97e7f17a513d30d01c0a04d3fcad0de1be6cb5cc9ddbf1bf23c24a14e",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
