@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-2f34ca51e09f",
+  "name": "M PLUS F Latin (variable font, Thin–Black + F1/F2 morph axis, OFL)",
+  "summary": "New Latin typeface from the M+ FONTS project with two variable axes: weight (100–900) and a custom Morph axis (MORF 0–60) that moves from F1 (geometric/humanist) to F2 (neo-grotesque). Ships as one variable TTF, 18 static TTF + 18 static OTF (F1 and F2 families, 9 weights each) and WOFF2 webfonts.",
+  "category": "fonts",
+  "tags": [
+    "variable-font",
+    "sans-serif",
+    "ofl",
+    "m+-fonts",
+    "webfont",
+    "typography"
+  ],
+  "publisher": {
+    "name": "M+ FONTS Project (Coji Morishita)",
+    "url": "https://mplusfonts.github.io/"
+  },
+  "resource_url": "https://github.com/coz-m/MPLUS_FONTS/tree/master/fonts/MPLUSF",
+  "download_url": "https://github.com/coz-m/MPLUS_FONTS/tree/master/fonts/MPLUSF",
+  "access": {
+    "model": "open-source",
+    "license": "OFL-1.1",
+    "license_url": "https://github.com/coz-m/MPLUS_FONTS/blob/master/OFL.txt",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "SIL Open Font License: free for commercial use and embedding; fonts may not be sold on their own. Not on Google Fonts yet; files still being refined in the repo."
+  },
+  "procedure": [
+    "Open the MPLUSF folder in the coz-m/MPLUS_FONTS GitHub repo.",
+    "Download the variable font (variable/MPLUSFLatin[MORF,wght].ttf), or static ttf/ otf files, or webfonts/ WOFF2.",
+    "On the web, use font-variation-settings \"MORF\" 0 (F1) to 60 (F2) with font-weight 100–900."
+  ],
+  "stats": {
+    "count": "1 variable + 36 static files (2 families × 9 weights × TTF/OTF)",
+    "size": "~3.6 MB",
+    "formats": [
+      "TTF",
+      "OTF",
+      "WOFF2",
+      "variable TTF"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/coz/status/2133067076218802298",
+    "author": "@coz",
+    "published_at": "2026-12-16T05:09:56Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 74,
+    "why": "Announced by the M+ FONTS designer himself; OFL-1.1 verified in repo; files present (variable + 36 statics + WOFF2). The custom Morph axis between two personalities is distinctive. Freshly published, may still get tweaks."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2133066364369965056/img/fRICWDdsB1EqzevA.jpg",
+    "alt": "M PLUS F Latin specimen: large 'Aa' with alphabet and numerals in Thin, Regular and Black weights",
+    "credit": "@coz on X"
+  },
+  "verification": {
+    "checked_at": "2026-12-16T08:38:01Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 80823 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-16T08:38:01Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-16T08:38:01Z",
+  "history": [
+    {
+      "operation_id": "e6d27144-9203-45d0-b77e-52eb7cfaa5a3",
+      "action": "submit",
+      "at": "2026-12-16T08:38:01Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "481686bcfba52cfdc7c3e4a8c7de97b627c624c5a45d4be4d14a1e2728e3657c",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
