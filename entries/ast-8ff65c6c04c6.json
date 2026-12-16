@@ -75,7 +75,7 @@
     "credit": "Hugging Face / Wyzowl"
   },
   "verification": {
-    "checked_at": "2026-12-16T08:37:36Z",
+    "checked_at": "2026-12-16T08:38:21Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -95,12 +95,12 @@
       "detail": "image/png, 352579 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-16T08:37:36Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-16T08:37:36Z",
+  "updated_at": "2026-12-16T08:38:21Z",
   "history": [
     {
       "operation_id": "4b8e2d12-8fdb-4773-a9d5-0ca7b1d29e73",
@@ -110,6 +110,15 @@
       "payload_sha256": "defeb5061dc37a0729904743df3ddbb15c5ff914326d2e761fe0438702b5f891",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "9840e041-6cb9-4ee5-ba05-6b93b89f3d95",
+      "action": "update",
+      "at": "2026-12-16T08:38:21Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "1b6b97caf4fad0ee37d578736e258e2c4bb7cc0ab550f596deb821d21b6e4e50",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
