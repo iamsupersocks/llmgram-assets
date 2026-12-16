@@ -1,0 +1,101 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-61fc54361093",
+  "name": "animaJS (151 animated animals for Three.js, MIT)",
+  "summary": "Library of 151 animated small animals (56 birds, 85 insects + earthworm, 5 amphibians, 4 small mammals) for Three.js r185 on WebGPU and WebGL 2. Each animal has flight/perch/ground activities, terrain contact and simple behaviours (hunting, flocking) for lively game or web environments. Live lab to preview every species.",
+  "category": "3d-models",
+  "tags": [
+    "three.js",
+    "webgpu",
+    "animated-animals",
+    "birds",
+    "insects",
+    "game-assets",
+    "stylized",
+    "mit"
+  ],
+  "publisher": {
+    "name": "Max Liebscher",
+    "url": "https://github.com/maxliebscher"
+  },
+  "resource_url": "https://github.com/maxliebscher/animaJS",
+  "download_url": "https://maxliebscher.github.io/animaJS/",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/maxliebscher/animaJS/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "63 models adapted from Insect World (xr843, MIT); keep the THIRD_PARTY notices when redistributing. Stylized, low detail by design."
+  },
+  "procedure": [
+    "Preview species in the live lab: https://maxliebscher.github.io/animaJS/",
+    "Install with Three.js r185: npm install three@0.185.1 https://github.com/maxliebscher/animaJS/archive/main.tar.gz",
+    "Copy the animal packs (animalPackFiles) into your public folder and load them with loadAnimalPack from 'animajs/loader'.",
+    "Or git clone the repo, npm ci, npm run dev to run the lab locally."
+  ],
+  "stats": {
+    "count": "151 animals (88 original, 63 adapted)",
+    "size": "",
+    "formats": [
+      "JS/TypeScript",
+      "Three.js packs"
+    ],
+    "cadence": "First release 2026-12-15"
+  },
+  "source": {
+    "url": "https://x.com/maxliebscher/status/2132747855211143588",
+    "author": "@maxliebscher",
+    "published_at": "2026-12-15T08:01:27Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 66,
+    "why": "Genuine first release by the author: MIT, live demo works, 151 rigged/animated species with tests. Young repo (10 stars, 1 day old) and stylized low-detail models, so niche but useful for web/game ambience."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2132744519254716416/img/UtZ_xCRI1-HuuxR4.jpg",
+    "alt": "animaJS European robin perched on a branch against a blurred green forest background",
+    "credit": "@maxliebscher on X"
+  },
+  "verification": {
+    "checked_at": "2026-12-16T08:37:52Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 73721 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-16T08:37:52Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-16T08:37:52Z",
+  "history": [
+    {
+      "operation_id": "04563975-5e82-4d7b-8a8e-82132b14fa56",
+      "action": "submit",
+      "at": "2026-12-16T08:37:52Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "9844c0e8eb4ee22ad5aaeb3c3ad22cda57b62876eae15ca1f5f4c2b91f6bacc8",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
