@@ -1,0 +1,115 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-bd15f09d1fe5",
+  "name": "Dust 9B (Sandflow, open-weights 3D-as-code model, CC BY-NC 4.0)",
+  "summary": "9B-parameter model (fine-tune of Qwen3.5-9B) that writes a 3D object as Python code for the Sand3D library, in one shot, from 1-4 images, a sentence or plans. Open weights on Hugging Face (single 18.8 GB safetensors, transformers/vLLM), plus 2B and 4B variants. Sandflow reports it leads open models on 3DCodeBench one-shot (vendor claim). Licensed CC BY-NC 4.0: research / non-commercial only.",
+  "category": "models-weights",
+  "tags": [
+    "3d-as-code",
+    "text-to-3d",
+    "image-to-3d",
+    "cad",
+    "sand3d",
+    "open-weights",
+    "qwen3.5",
+    "non-commercial"
+  ],
+  "publisher": {
+    "name": "Sandflow",
+    "url": "https://sandflow.ai/"
+  },
+  "resource_url": "https://huggingface.co/Sandflow/dust-research-v1-9b",
+  "download_url": "https://huggingface.co/Sandflow/dust-research-v1-9b/tree/main",
+  "access": {
+    "model": "research-only",
+    "license": "CC-BY-NC-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "commercial_use": "no",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Weights CC BY-NC 4.0 (no commercial use, attribution). Base Qwen3.5-9B is Apache-2.0 (QWEN_LICENSE in repo). Not gated. Generated code targets the Sand3D library (Apache-2.0)."
+  },
+  "procedure": [
+    "Open https://huggingface.co/Sandflow/dust-research-v1-9b (no login, not gated)",
+    "Download model.safetensors (18.8 GB) and config/tokenizer files, or `huggingface-cli download Sandflow/dust-research-v1-9b`",
+    "Load with transformers or vLLM (example in model card), pass 1-4 images or a text prompt",
+    "Run the returned Python with the Sand3D library (github.com/Sandflow-ai/sand3d) to build the mesh",
+    "Smaller variants: dust-research-v1-4b and -2b (same license)"
+  ],
+  "stats": {
+    "count": "",
+    "size": "9B params; 18.8 GB safetensors",
+    "formats": [
+      "safetensors",
+      "python"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/Sandflow_ai/status/2132808165926285680",
+    "author": "@Sandflow_ai",
+    "published_at": "2026-12-15T12:01:07Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://sandflow.ai/dust/",
+      "author": "Sandflow",
+      "published_at": "2026-12-15T00:00:00Z",
+      "kind": "website"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.20963",
+      "author": "Sandflow",
+      "published_at": null,
+      "kind": "article"
+    }
+  ],
+  "verdict": {
+    "score": 78,
+    "why": "Real, ungated open weights with explicit license; strong release signal (3.2k likes/3.2k bookmarks). Non-commercial CC BY-NC limits builders to research/prototyping. Benchmark claims are vendor-reported. Complements Sand3D already in catalog."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2132807855229005825/img/cTKVY2b6oXILi-RC.jpg",
+    "alt": "",
+    "credit": "@Sandflow_ai"
+  },
+  "verification": {
+    "checked_at": "2026-12-16T08:41:19Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 13113 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-16T08:41:19Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-16T08:41:19Z",
+  "history": [
+    {
+      "operation_id": "6f679855-9f6f-466c-b7c1-d9e030e1c4b7",
+      "action": "submit",
+      "at": "2026-12-16T08:41:19Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "1cb2a08eabcb50a92840f59aace98771ca237d72fbe457a0759548c78537f538",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
