@@ -1,0 +1,101 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-9233e2e97f62",
+  "name": "dcc-mcp-blender (DCC Buddy: Blender add-on with 200+ typed MCP tools)",
+  "summary": "MIT Blender add-on that runs an MCP server inside Blender so AI agents (Claude Desktop, Codex, Cursor, Gemini CLI…) can model, unwrap UVs, rig, build materials and render in a live session through 200+ typed tools, plus a typed skill system for custom skill folders. Part of the DCC Buddy adapter family (Maya, Houdini, Substance…). Requires Blender 4.5+.",
+  "category": "tools",
+  "tags": [
+    "blender",
+    "add-on",
+    "mcp",
+    "ai-agents",
+    "rigging",
+    "uv",
+    "materials",
+    "rendering"
+  ],
+  "publisher": {
+    "name": "DCC-MCP (DCC Buddy)",
+    "url": "https://github.com/dcc-mcp"
+  },
+  "resource_url": "https://github.com/dcc-mcp/dcc-mcp-blender",
+  "download_url": "https://github.com/dcc-mcp/dcc-mcp-blender/releases/tag/v0.2.32",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/dcc-mcp/dcc-mcp-blender/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Requires Blender 4.5+ and an MCP-capable agent client. Also on PyPI (dcc-mcp-blender)."
+  },
+  "procedure": [
+    "Download the add-on ZIP for your OS (Windows/macOS/Linux) from the latest GitHub release (v0.2.32).",
+    "In Blender 4.5+: Edit > Preferences > Add-ons > Install from Disk, select the ZIP and enable it.",
+    "Install the DCC Buddy agent skill/plugin for your client (Codex: codex plugin add dcc-mcp@dcc-mcp; others: dcc-mcp-agent-plugins guide).",
+    "Run dccmcp list to check Blender is registered, then ask your agent to inspect or edit the scene."
+  ],
+  "stats": {
+    "count": "200+ MCP tools",
+    "size": "",
+    "formats": [
+      "Blender add-on ZIP",
+      "Python wheel"
+    ],
+    "cadence": "Frequent releases (v0.2.32 on 2026-12-14)"
+  },
+  "source": {
+    "url": "https://x.com/dextune/status/2133011729760039085",
+    "author": "@dextune",
+    "published_at": "2026-12-16T01:30:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 76,
+    "why": "Actively maintained MIT Blender MCP add-on with per-OS release ZIPs, PyPI package and CI on Blender 4.5/5.2. Broader scope than other Blender MCPs in catalog (rigging, UV, materials). 80 stars since April, organic. Small X traction."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/HZl6fcnbYAAyWCR.jpg",
+    "alt": "dcc-mcp-blender banner: AI-driven 3D creation inside Blender, 200+ tools, with a weathered wooden crate and its UV layout",
+    "credit": "@dextune on X"
+  },
+  "verification": {
+    "checked_at": "2026-12-16T08:37:44Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 151911 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-16T08:37:44Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-16T08:37:44Z",
+  "history": [
+    {
+      "operation_id": "7add0a9c-b734-4a66-8655-cb110c8fde5e",
+      "action": "submit",
+      "at": "2026-12-16T08:37:44Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "6b9a76c269718c6670f62be440bbf0c144ada4a0e915692a52b226549f3ed344",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
