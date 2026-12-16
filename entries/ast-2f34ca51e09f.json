@@ -60,7 +60,7 @@
     "credit": "@coz on X"
   },
   "verification": {
-    "checked_at": "2026-12-16T08:38:01Z",
+    "checked_at": "2026-12-16T08:38:26Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -80,12 +80,12 @@
       "detail": "image/jpg, 80823 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-16T08:38:01Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-16T08:38:01Z",
+  "updated_at": "2026-12-16T08:38:26Z",
   "history": [
     {
       "operation_id": "e6d27144-9203-45d0-b77e-52eb7cfaa5a3",
@@ -95,6 +95,15 @@
       "payload_sha256": "481686bcfba52cfdc7c3e4a8c7de97b627c624c5a45d4be4d14a1e2728e3657c",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "34d9849c-6efe-4459-96ec-c5bdc3ead40b",
+      "action": "update",
+      "at": "2026-12-16T08:38:26Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "7350e546dbf0c83ac66bd1b2db7fb47d83ec17eea9360d6706f6bc3cd2dafad3",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
