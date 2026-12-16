@@ -77,7 +77,7 @@
     "credit": "@xenovacom / Hugging Face"
   },
   "verification": {
-    "checked_at": "2026-12-16T08:38:12Z",
+    "checked_at": "2026-12-16T08:38:31Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -97,12 +97,12 @@
       "detail": "image/jpg, 44075 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-16T08:38:12Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-16T08:38:12Z",
+  "updated_at": "2026-12-16T08:38:31Z",
   "history": [
     {
       "operation_id": "0b3405be-8064-46ab-9269-e30b40e2474d",
@@ -112,6 +112,15 @@
       "payload_sha256": "1e304ebb15c0d1bfc881d293654c929cede47d4149e3e4edcc5141b7a5ae9af0",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "201c5294-6f8a-495c-aa09-18fdd31dc925",
+      "action": "update",
+      "at": "2026-12-16T08:38:31Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "13cba83a9525143ce699fd71ae4fa975fdcea2a888a12f7b47c3b19a12ab5857",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
