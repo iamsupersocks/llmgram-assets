@@ -1,0 +1,114 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-fd0e44154ed4",
+  "name": "ImplicitCAD (programmatic CAD in Haskell, AGPL-3.0)",
+  "summary": "Programmatic CAD: solids described as code with CSG, rounded unions, shells and extrusions. Ships extopenscad, an OpenSCAD-compatible language, plus a Haskell API. Exports STL, OBJ, SVG, DXF, PNG, Three.js and G-code. Long-running project (since 2011, last release 0.4.1.0, repo still active Nov 2026).",
+  "category": "tools",
+  "tags": [
+    "cad",
+    "programmatic-cad",
+    "openscad",
+    "haskell",
+    "csg",
+    "stl",
+    "3d-printing",
+    "gcode"
+  ],
+  "publisher": {
+    "name": "Haskell-Things",
+    "url": "https://github.com/Haskell-Things"
+  },
+  "resource_url": "https://github.com/Haskell-Things/ImplicitCAD",
+  "download_url": "https://hackage.haskell.org/package/implicit",
+  "access": {
+    "model": "open-source",
+    "license": "AGPL-3.0",
+    "license_url": "https://github.com/Haskell-Things/ImplicitCAD/blob/master/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "AGPL-3.0 copyleft: modified versions offered over a network must publish source. Models you design are your own output."
+  },
+  "procedure": [
+    "Install GHC and cabal (apt/brew or GHCup)",
+    "`cabal update && cabal install implicit` (Hackage release 0.4.1.0) or clone the GitHub repo and `cabal install`",
+    "Write a .escad/.scad file, e.g. `circle(30);`",
+    "Run `extopenscad test.escad` (add ~/.cabal/bin to PATH); choose output format by extension (stl, obj, svg, dxf, png, gcode)"
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "stl",
+      "obj",
+      "svg",
+      "dxf",
+      "png",
+      "gcode",
+      "threejs",
+      "scad"
+    ],
+    "cadence": "Last release 0.4.1.0 (Dec 2023); commits through Nov 2026"
+  },
+  "source": {
+    "url": "https://x.com/hsianghui/status/2132708710476894681",
+    "author": "@hsianghui",
+    "published_at": "2026-12-15T05:25:55Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://implicitcad.org/",
+      "author": "",
+      "published_at": null,
+      "kind": "website"
+    }
+  ],
+  "verdict": {
+    "score": 62,
+    "why": "Mature, clearly licensed code-CAD tool with OpenSCAD compatibility and broad export formats (verified in source). Old project resurfaced, not news; Haskell toolchain is a barrier for most users."
+  },
+  "image": {
+    "url": "https://opengraph.githubassets.com/821673f6ef78df6ad4c9f40056a232dacc245a0f74813f7aa91092cb61ef373e/Haskell-Things/ImplicitCAD",
+    "alt": "A math-inspired CAD program in haskell. CSG, bevels, and shells; 2D & 3D geometry; 2D gcode generation... - Haskell-Things/ImplicitCAD",
+    "credit": "Haskell-Things"
+  },
+  "verification": {
+    "checked_at": "2026-12-16T08:41:26Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 94438 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-16T08:41:26Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-16T08:41:26Z",
+  "history": [
+    {
+      "operation_id": "cf6e759c-7f71-4af4-9bed-a7b2350444dc",
+      "action": "submit",
+      "at": "2026-12-16T08:41:26Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "7ddbd90dc31d814cec43ea8d61efd8c213f2ca2f4daa21aae82a8704d9b37b91",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
