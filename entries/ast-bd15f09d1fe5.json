@@ -75,7 +75,7 @@
     "credit": "@Sandflow_ai"
   },
   "verification": {
-    "checked_at": "2026-12-16T08:41:19Z",
+    "checked_at": "2026-12-16T08:42:16Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -95,12 +95,12 @@
       "detail": "image/jpg, 13113 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-16T08:41:19Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-16T08:41:19Z",
+  "updated_at": "2026-12-16T08:42:16Z",
   "history": [
     {
       "operation_id": "6f679855-9f6f-466c-b7c1-d9e030e1c4b7",
@@ -110,6 +110,15 @@
       "payload_sha256": "1cb2a08eabcb50a92840f59aace98771ca237d72fbe457a0759548c78537f538",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "184f4680-635b-48ac-a201-efda7689cbd9",
+      "action": "update",
+      "at": "2026-12-16T08:42:16Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "13ee89a082a07a384622fc686d5a72c6069ef56c4341399fa93e8b21cfc850c3",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
