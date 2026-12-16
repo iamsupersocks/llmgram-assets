@@ -61,7 +61,7 @@
     "credit": "@dextune on X"
   },
   "verification": {
-    "checked_at": "2026-12-16T08:37:44Z",
+    "checked_at": "2026-12-16T08:38:26Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -81,12 +81,12 @@
       "detail": "image/jpg, 151911 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-16T08:37:44Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-16T08:37:44Z",
+  "updated_at": "2026-12-16T08:38:26Z",
   "history": [
     {
       "operation_id": "7add0a9c-b734-4a66-8655-cb110c8fde5e",
@@ -96,6 +96,15 @@
       "payload_sha256": "6b9a76c269718c6670f62be440bbf0c144ada4a0e915692a52b226549f3ed344",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "94e78cf2-e538-4cc4-9304-4c2b74960f67",
+      "action": "update",
+      "at": "2026-12-16T08:38:26Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "4907c9d59fe4faccc67f937611da490baf5d5169780b8424f7317d8049164899",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
