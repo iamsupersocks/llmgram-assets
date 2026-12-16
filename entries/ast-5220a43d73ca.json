@@ -1,0 +1,110 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-5220a43d73ca",
+  "name": "CADground (open-source 3D agent harness for real-world scans, GPL-3.0)",
+  "summary": "Local web app + MCP server that lets an AI agent fly a virtual drone through a real-world scan (GLB meshes, PLY/PCD point clouds, E57), take measurements, build editable CAD geometry and check it against the scan. Runs with `npx cadground@latest`; bring your own MCP client or provider. Joint project by Flatlogic and Optelos; hosted CADground Cloud is a separate paid option.",
+  "category": "tools",
+  "tags": [
+    "3d-agent",
+    "mcp",
+    "scan-to-cad",
+    "point-cloud",
+    "drone",
+    "measurement",
+    "cad",
+    "open-source"
+  ],
+  "publisher": {
+    "name": "Flatlogic & Optelos",
+    "url": "https://github.com/flatlogic"
+  },
+  "resource_url": "https://github.com/flatlogic/cadground",
+  "download_url": "https://www.npmjs.com/package/cadground",
+  "access": {
+    "model": "open-source",
+    "license": "GPL-3.0-only",
+    "license_url": "https://github.com/flatlogic/cadground/blob/master/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 local; CADground Cloud is a paid hosted plan",
+    "notes": "GPL-3.0 copyleft. Local use needs Node.js 24 and WebGL2; AI calls use your own provider/MCP client. Repo is a 5-week-old public mirror (squashed 'Update...' commits)."
+  },
+  "procedure": [
+    "Install Node.js 24",
+    "Run `npx cadground@latest` (opens http://127.0.0.1:5173/)",
+    "Open a bundled demo (Roof inspection / Scaniverse room) or import your GLB/PLY/PCD/E57 scan",
+    "Connect your MCP client or configure built-in chat, then ask the agent to measure or reconstruct"
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "GLB",
+      "PLY",
+      "PCD",
+      "E57"
+    ],
+    "cadence": "6 releases since 2026-11-07 (v0.4.0 on 2026-12-14)"
+  },
+  "source": {
+    "url": "https://x.com/Okendokenn/status/2132821520988676422",
+    "author": "@Okendokenn",
+    "published_at": "2026-12-15T12:54:11Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://cadground.ai/",
+      "author": "",
+      "published_at": null,
+      "kind": "website"
+    }
+  ],
+  "verdict": {
+    "score": 66,
+    "why": "Real installable GPL-3.0 tool with npm package, demos and MCP; novel agent-in-scan workflow. Young repo (created 2026-11-07, 53 stars, 5 forks, 563 npm downloads/month)."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2132799238291542016/img/a_SyBxAVnEvdIY5n.jpg",
+    "alt": "",
+    "credit": "@Okendokenn"
+  },
+  "verification": {
+    "checked_at": "2026-12-16T08:41:55Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 403,
+      "detail": "reachable, access restricted"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 77797 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-16T08:41:55Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-16T08:41:55Z",
+  "history": [
+    {
+      "operation_id": "47471020-5064-4e18-91ef-e33cb18722c5",
+      "action": "submit",
+      "at": "2026-12-16T08:41:55Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "a8cd762abbcf6259fea70885d7543667994a3a1eade37bc7bcc5aa99f4631741",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
