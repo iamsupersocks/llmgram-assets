@@ -61,7 +61,7 @@
     "credit": "@maxliebscher on X"
   },
   "verification": {
-    "checked_at": "2026-12-16T08:37:52Z",
+    "checked_at": "2026-12-16T08:38:26Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -81,12 +81,12 @@
       "detail": "image/jpg, 73721 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-16T08:37:52Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-16T08:37:52Z",
+  "updated_at": "2026-12-16T08:38:26Z",
   "history": [
     {
       "operation_id": "04563975-5e82-4d7b-8a8e-82132b14fa56",
@@ -96,6 +96,15 @@
       "payload_sha256": "9844c0e8eb4ee22ad5aaeb3c3ad22cda57b62876eae15ca1f5f4c2b91f6bacc8",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "b836cbb5-c928-4be9-807a-290c206241c7",
+      "action": "update",
+      "at": "2026-12-16T08:38:26Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "9253c05a4e2ffbcccad9f88a088d907cb6f4a359017d2dcd6a0c1867a9751f6c",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
