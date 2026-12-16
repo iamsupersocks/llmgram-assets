@@ -1,0 +1,115 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-8ff65c6c04c6",
+  "name": "SFX Kit by Wyzowl (320 CC0 sound effects with AI-ready metadata)",
+  "summary": "320 original sound effects for video, motion design and UI (whooshes, impacts, risers, clicks, notifications, logo stings, foley…) in 28 categories. Every sound ships with structured data (use, when not to use, duration, sync point, level) in sounds.json/catalogue.md so AI editing agents can pick and place them. All synthesised by code, no samples. CC0, no credit required.",
+  "category": "audio-sfx",
+  "tags": [
+    "sound-effects",
+    "cc0",
+    "wav",
+    "motion-design",
+    "ui-sounds",
+    "video-editing",
+    "ai-agents",
+    "foley"
+  ],
+  "publisher": {
+    "name": "Wyzowl",
+    "url": "https://github.com/wyzowl"
+  },
+  "resource_url": "https://github.com/wyzowl/sfx-kit",
+  "download_url": "https://huggingface.co/datasets/wyzowl/sfx-kit",
+  "access": {
+    "model": "free",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/wyzowl/sfx-kit/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Public domain dedication; no attribution required (optional credit: \"SFX Kit by Wyzowl\"). Sounds generated with code written with Claude, per README."
+  },
+  "procedure": [
+    "Open https://github.com/wyzowl/sfx-kit (or the Hugging Face dataset mirror).",
+    "Download the repo as ZIP or git clone it (67 MB of WAV).",
+    "Browse catalogue.md or sounds.json to pick sounds by moment, length and sync point.",
+    "For AI editors: give the agent the repo URL plus GUIDE.md so it selects and times sounds itself."
+  ],
+  "stats": {
+    "count": "320 sounds, 28 categories",
+    "size": "67 MB",
+    "formats": [
+      "WAV 48kHz/24-bit",
+      "JSON",
+      "Markdown"
+    ],
+    "cadence": "v1.0.0"
+  },
+  "source": {
+    "url": "https://x.com/shuixingji1207/status/2132738638601699537",
+    "author": "@shuixingji1207",
+    "published_at": "2026-12-15T07:24:50Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/777iiikk/status/2132858621533036637",
+      "author": "@777iiikk",
+      "published_at": "2026-12-15T15:21:36Z",
+      "kind": "x_post"
+    },
+    {
+      "url": "https://huggingface.co/datasets/wyzowl/sfx-kit",
+      "author": "Wyzowl",
+      "published_at": null,
+      "kind": "huggingface"
+    }
+  ],
+  "verdict": {
+    "score": 84,
+    "why": "Real CC0 SFX library (320 WAV verified in repo tree, LICENSE CC0-1.0) from a known video studio, with unusual per-sound metadata that makes it agent-usable. Strong organic traction (1.2K likes, 1.8K bookmarks). Repo 2 months old, 419 stars, normal growth."
+  },
+  "image": {
+    "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/datasets/wyzowl/sfx-kit.png",
+    "alt": "Hugging Face social card for the wyzowl/sfx-kit dataset",
+    "credit": "Hugging Face / Wyzowl"
+  },
+  "verification": {
+    "checked_at": "2026-12-16T08:37:36Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 352579 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-16T08:37:36Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-16T08:37:36Z",
+  "history": [
+    {
+      "operation_id": "4b8e2d12-8fdb-4773-a9d5-0ca7b1d29e73",
+      "action": "submit",
+      "at": "2026-12-16T08:37:36Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "defeb5061dc37a0729904743df3ddbb15c5ff914326d2e761fe0438702b5f891",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
