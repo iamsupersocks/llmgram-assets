@@ -1,0 +1,117 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-ac1da7b449d7",
+  "name": "Diffusers.js (Hugging Face: image, video & music generation in the browser via WebGPU)",
+  "summary": "Hugging Face's JavaScript port of the Diffusers API with custom WebGPU kernels: run diffusion models locally in the browser, no server or API key. Launch support for 8 families: Qwen-Image 2.1, FLUX.3 Klein, Ideogram 4.6, DreamLite, Bonsai Image, Kandinsky ImageSR 2.0 (image), Wan 2.1 (video), ACE-Step 1.5 (music). Loads Hub weights as published (Safetensors, GGUF, MLX, NF4), with LoRAs, schedulers and CPU offloading.",
+  "category": "tools",
+  "tags": [
+    "hugging-face",
+    "webgpu",
+    "diffusion",
+    "in-browser",
+    "image-generation",
+    "video-generation",
+    "music-generation",
+    "javascript"
+  ],
+  "publisher": {
+    "name": "Hugging Face",
+    "url": "https://huggingface.co/"
+  },
+  "resource_url": "https://github.com/huggingface/diffusers.js",
+  "download_url": "https://registry.npmjs.org/@huggingface/diffusers",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/huggingface/diffusers.js/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Library is Apache-2.0; each model checkpoint keeps its own license (check before commercial use). Preview release (0.0.1-preview.1); needs a WebGPU browser and downloads several GB of weights on first run."
+  },
+  "procedure": [
+    "npm install --save-exact @huggingface/diffusers@preview",
+    "Load a supported checkpoint with DiffusionPipeline.from_pretrained(model) (check DiffusionPipeline.checkAvailability first).",
+    "Call the pipeline with a prompt; serve the app over HTTPS or localhost in a WebGPU-enabled browser.",
+    "Call pipe.dispose() when done to free GPU memory."
+  ],
+  "stats": {
+    "count": "8 model families at launch",
+    "size": "Model downloads 3.6–13.1 GB",
+    "formats": [
+      "npm",
+      "Safetensors",
+      "GGUF",
+      "MLX",
+      "NF4"
+    ],
+    "cadence": "Preview launched 2026-12-15"
+  },
+  "source": {
+    "url": "https://x.com/xenovacom/status/2132896217134682610",
+    "author": "@xenovacom",
+    "published_at": "2026-12-15T17:51:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/TeksEdge/status/2132913590738813203",
+      "author": "@TeksEdge",
+      "published_at": "2026-12-15T19:00:02Z",
+      "kind": "x_post"
+    },
+    {
+      "url": "https://x.com/linoy_tsaban/status/2132938771142488545",
+      "author": "@linoy_tsaban",
+      "published_at": "2026-12-15T20:40:05Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 82,
+    "why": "Official Hugging Face release (announced by Xenova, HF), Apache-2.0 verified, npm package published 2026-12-15. Makes local image/video/music generation shareable as a URL. Preview stage and per-model licenses are the caveats."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/HZmwXccWkAA8DaC.jpg",
+    "alt": "Diffusers.js demo: text-to-image with Ternary Bonsai Image 4B generating an icy bonsai in a rainy forest",
+    "credit": "@xenovacom / Hugging Face"
+  },
+  "verification": {
+    "checked_at": "2026-12-16T08:38:12Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 44075 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-16T08:38:12Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-16T08:38:12Z",
+  "history": [
+    {
+      "operation_id": "0b3405be-8064-46ab-9269-e30b40e2474d",
+      "action": "submit",
+      "at": "2026-12-16T08:38:12Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "1e304ebb15c0d1bfc881d293654c929cede47d4149e3e4edcc5141b7a5ae9af0",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
