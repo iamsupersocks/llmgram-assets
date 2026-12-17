@@ -27,7 +27,10 @@
     "price": "$0",
     "notes": "MIT covers original code and three Soft Porcelain maps only; models, data, artwork, media and third-party material are excluded and carry their own terms (see LICENSES.md)."
   },
-  "procedure": [],
+  "procedure": [
+    "Open the GitHub repo and follow the README to run the editor in the browser",
+    "Check LICENSES.md for each bundled model, artwork or third-party component before shipping exports"
+  ],
   "stats": {
     "count": "",
     "size": "",
@@ -43,7 +46,7 @@
   "related_sources": [],
   "verdict": {
     "score": 55,
-    "why": "Interesting but hype-framed relay post; repo age/star history unverified (GitHub API rate-limited) and asset licensing is mixed."
+    "why": "Held: hype-framed relay post, repo age/star history unverified (GitHub API rate-limited), image not verified, MIT covers code only."
   },
   "image": {
     "url": "https://pbs.twimg.com/amplify_video_thumb/2133297877673795584/img/s-rJhSNEj9m8T4Iy.jpg",
@@ -51,7 +54,7 @@
     "credit": "@vexkern"
   },
   "verification": {
-    "checked_at": "2026-12-17T08:31:49Z",
+    "checked_at": "2026-12-17T08:32:16Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -70,7 +73,7 @@
   "flags": [],
   "added_at": "2026-12-17T08:31:49Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-17T08:31:49Z",
+  "updated_at": "2026-12-17T08:32:16Z",
   "history": [
     {
       "operation_id": "c9ce904a-c1da-48a6-856e-2ef81e0f5551",
@@ -79,6 +82,15 @@
       "actor": "oauth:Cursor",
       "payload_sha256": "1ecad8d495a443dc837cdf59fd069d42a6289384ada1a880b4bdfb0656a416b5",
       "result": "created",
+      "status": "candidate"
+    },
+    {
+      "operation_id": "98a8f574-7c0d-4ba6-abee-43668072ba41",
+      "action": "update",
+      "at": "2026-12-17T08:32:16Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "2b77a219c9cc40a2952e1f7015764945e3b8e4dcc7c5905ee17b7ea42beca6bb",
+      "result": "updated",
       "status": "candidate"
     }
   ]
