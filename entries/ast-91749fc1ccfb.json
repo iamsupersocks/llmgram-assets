@@ -65,7 +65,7 @@
     "credit": "Comfy Org"
   },
   "verification": {
-    "checked_at": "2026-12-17T08:31:49Z",
+    "checked_at": "2026-12-17T08:32:20Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -85,12 +85,12 @@
       "detail": "image/png, 2032208 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-17T08:31:49Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-17T08:31:49Z",
+  "updated_at": "2026-12-17T08:32:20Z",
   "history": [
     {
       "operation_id": "cea93974-e84f-4df0-a99d-ce2dba4e29c2",
@@ -100,6 +100,15 @@
       "payload_sha256": "1211e57fec4dc14f01303e6750056edf22942a842b94622793602e12a6008647",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "b87c81ae-5297-45be-ba28-6697829aa87c",
+      "action": "update",
+      "at": "2026-12-17T08:32:20Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "eeddc672d3fec6c7acf2e6dd7a2129a6909087ef400d0042cd75461c3315d14a",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
