@@ -1,0 +1,85 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-2cd2f7553996",
+  "name": "Humanoit (browser 3D character editor)",
+  "summary": "Open-source browser 3D character editor: body and face sculpting, strand-based hair grooming, garment design and animation, with voice-to-face animation and an MCP interface for agents.",
+  "category": "tools",
+  "tags": [
+    "character-creator",
+    "three.js",
+    "hair",
+    "cloth",
+    "browser",
+    "mcp"
+  ],
+  "publisher": {
+    "name": "azakhary",
+    "url": "https://github.com/azakhary"
+  },
+  "resource_url": "https://github.com/azakhary/humanoit",
+  "download_url": null,
+  "access": {
+    "model": "open-source",
+    "license": "MIT (code only)",
+    "license_url": "https://github.com/azakhary/humanoit/blob/main/LICENSES.md",
+    "commercial_use": "restricted",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT covers original code and three Soft Porcelain maps only; models, data, artwork, media and third-party material are excluded and carry their own terms (see LICENSES.md)."
+  },
+  "procedure": [],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/vexkern/status/2133298147036192779",
+    "author": "@vexkern",
+    "published_at": "2026-12-16T20:28:07Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 55,
+    "why": "Interesting but hype-framed relay post; repo age/star history unverified (GitHub API rate-limited) and asset licensing is mixed."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2133297877673795584/img/s-rJhSNEj9m8T4Iy.jpg",
+    "alt": "",
+    "credit": "@vexkern"
+  },
+  "verification": {
+    "checked_at": "2026-12-17T08:31:49Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 96331 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-17T08:31:49Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-17T08:31:49Z",
+  "history": [
+    {
+      "operation_id": "c9ce904a-c1da-48a6-856e-2ef81e0f5551",
+      "action": "submit",
+      "at": "2026-12-17T08:31:49Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "1ecad8d495a443dc837cdf59fd069d42a6289384ada1a880b4bdfb0656a416b5",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
