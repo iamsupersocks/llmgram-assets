@@ -1,0 +1,103 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-a273d7a3cd11",
+  "name": "Ora 9B (Amazon FAR open-weight robot VLA)",
+  "summary": "9B vision-language-action model from Amazon FAR (finetuned from Qwen3.5-9B) that interleaves reasoning and actions in one token stream and controls two robot arms at 30 Hz. BF16, FP8 and NVFP4 checkpoints, a demo Space and a simulation playground; paper and training code announced as coming soon.",
+  "category": "models-weights",
+  "tags": [
+    "robotics",
+    "vla",
+    "bimanual",
+    "open-weights",
+    "simulation"
+  ],
+  "publisher": {
+    "name": "Amazon FAR",
+    "url": "https://huggingface.co/Amazon-FAR"
+  },
+  "resource_url": "https://huggingface.co/Amazon-FAR/Ora-BF16",
+  "download_url": "https://huggingface.co/collections/Amazon-FAR/ora-6b20afcb4bc1fc17457e350c",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://huggingface.co/Amazon-FAR/Ora-BF16/blob/main/README.md",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Apache-2.0 on model card; base Qwen3.5-9B. Paper, training code and RL infra not yet released. Performance figures are vendor claims."
+  },
+  "procedure": [
+    "Pick a checkpoint (BF16 reference, FP8 or NVFP4) in the Hugging Face collection",
+    "Follow the usage section of github.com/amazon-far/Ora",
+    "Try the demo at huggingface.co/spaces/Amazon-FAR/Ora"
+  ],
+  "stats": {
+    "count": "",
+    "size": "9B parameters",
+    "formats": [
+      "safetensors"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/heetezition/status/2133415148757123497",
+    "author": "@heetezition",
+    "published_at": "2026-12-17T04:13:03Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://github.com/amazon-far/Ora",
+      "author": "amazon-far",
+      "published_at": null,
+      "kind": "github"
+    }
+  ],
+  "verdict": {
+    "score": 75,
+    "why": "Big-lab Apache-2.0 robot policy with sim playground; claims (30 Hz, 1M context) unverified, training code pending."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2133414868829298689/img/7w-zThGSf11Rb5LF.jpg",
+    "alt": "",
+    "credit": "@heetezition"
+  },
+  "verification": {
+    "checked_at": "2026-12-17T08:31:49Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 120068 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-17T08:31:49Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-17T08:31:49Z",
+  "history": [
+    {
+      "operation_id": "0c729331-0e83-439f-97b9-0a1aae8f1cfd",
+      "action": "submit",
+      "at": "2026-12-17T08:31:49Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "93d9cf0db147cfe7ea5d17fa5ccc62679b1d980651e70401dffedde95a3c4caf",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
