@@ -1,0 +1,105 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-91749fc1ccfb",
+  "name": "Comfy Tatami (open-weight PBR material estimation)",
+  "summary": "ComfyUI's first in-house open-weight model: five LoRAs (on Qwen-Image-Edit-2509, finetuned from Marigold v2 on Quixel Megascans materials) that turn one texture image into base color, normal, height, roughness and AO maps. Ships with seamless-tiling nodes and image-to-material / text-to-material workflows; runs on a single consumer GPU.",
+  "category": "textures-materials",
+  "tags": [
+    "pbr",
+    "materials",
+    "comfyui",
+    "lora",
+    "open-weights",
+    "texture-generation"
+  ],
+  "publisher": {
+    "name": "Comfy Org",
+    "url": "https://comfy.org/"
+  },
+  "resource_url": "https://huggingface.co/Comfy-Org/Comfy-Tatami",
+  "download_url": "https://huggingface.co/Comfy-Org/Comfy-Tatami/tree/main",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://huggingface.co/Comfy-Org/Comfy-Tatami/blob/main/README.md",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Weights Apache-2.0 per model card and Comfy blog; base models Marigold v2 and Qwen-Image-Edit-2509 are Apache-2.0. Requires ComfyUI."
+  },
+  "procedure": [
+    "Update ComfyUI (or use the Texture generator app in Comfy Desktop)",
+    "Download the diffusion model, embeddings, VAEs and five comfy_tatami_* LoRAs from the Hugging Face repo into the listed ComfyUI model folders",
+    "Load the image-to-material or text-to-material template workflow",
+    "Export the five PBR maps to Blender, Unreal or any 3D tool"
+  ],
+  "stats": {
+    "count": "5 LoRAs (one per PBR map)",
+    "size": "",
+    "formats": [
+      "safetensors"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/ComfyUI/status/2133300358457999598",
+    "author": "@ComfyUI",
+    "published_at": "2026-12-16T20:36:54Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://blog.comfy.org/p/comfy-tatami-open-weight-pbr-material",
+      "author": "Comfy Org",
+      "published_at": "2026-12-16T00:00:00Z",
+      "kind": "article"
+    }
+  ],
+  "verdict": {
+    "score": 88,
+    "why": "Official release, Apache-2.0 weights checked on HF card, fills the gap between research-only material models and closed APIs."
+  },
+  "image": {
+    "url": "https://huggingface.co/Comfy-Org/Comfy-Tatami/resolve/main/examples/hero_banners/cliff_rock_hero_banner.png",
+    "alt": "Comfy Tatami hero banner: cliff rock texture and its generated PBR maps",
+    "credit": "Comfy Org"
+  },
+  "verification": {
+    "checked_at": "2026-12-17T08:31:49Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 2032208 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-17T08:31:49Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-17T08:31:49Z",
+  "history": [
+    {
+      "operation_id": "cea93974-e84f-4df0-a99d-ce2dba4e29c2",
+      "action": "submit",
+      "at": "2026-12-17T08:31:49Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "1211e57fec4dc14f01303e6750056edf22942a842b94622793602e12a6008647",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
