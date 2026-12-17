@@ -59,11 +59,11 @@
   },
   "image": {
     "url": "https://pbs.twimg.com/amplify_video_thumb/2133414868829298689/img/7w-zThGSf11Rb5LF.jpg",
-    "alt": "",
+    "alt": "Robot arm holding a cup at a coffee station during an Ora demo",
     "credit": "@heetezition"
   },
   "verification": {
-    "checked_at": "2026-12-17T08:31:49Z",
+    "checked_at": "2026-12-17T08:32:20Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -83,12 +83,12 @@
       "detail": "image/jpg, 120068 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-17T08:31:49Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-17T08:31:49Z",
+  "updated_at": "2026-12-17T08:32:20Z",
   "history": [
     {
       "operation_id": "0c729331-0e83-439f-97b9-0a1aae8f1cfd",
@@ -98,6 +98,15 @@
       "payload_sha256": "93d9cf0db147cfe7ea5d17fa5ccc62679b1d980651e70401dffedde95a3c4caf",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "719446d5-8daf-46ca-8a83-9380d0f0415e",
+      "action": "update",
+      "at": "2026-12-17T08:32:20Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "0ccd25e5edb1cbc8ce8043cedfa4d0eb65f16750cde8d549812db5836f5f80a5",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
