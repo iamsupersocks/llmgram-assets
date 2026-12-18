@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-249aa5546418",
+  "name": "Ostris MGIT (preview)",
+  "summary": "7.8B open-weight non-diffusion text-to-image model (MaskGIT masked generative image transformer) generating 1024px images in ~30 discrete-token decoding steps under Apache-2.0.",
+  "category": "models-weights",
+  "tags": [
+    "text-to-image",
+    "maskgit",
+    "mgit",
+    "diffusers",
+    "apache-2.0",
+    "open-weights",
+    "huggingface"
+  ],
+  "publisher": {
+    "name": "Ostris",
+    "url": "https://huggingface.co/ostris"
+  },
+  "resource_url": "https://huggingface.co/ostris/ostris_mgit_preview",
+  "download_url": "https://huggingface.co/ostris/ostris_mgit_preview/tree/main",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://huggingface.co/ostris/ostris_mgit_preview/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Architecture preview checkpoint (still training); ungated Apache-2.0 weights on Hugging Face."
+  },
+  "procedure": [
+    "Open https://huggingface.co/ostris/ostris_mgit_preview",
+    "Download weights and custom modeling_ostris_mgit.py via huggingface_hub or Diffusers",
+    "Follow the inference snippet in README.md to generate 1024px images in ~30 steps"
+  ],
+  "stats": {
+    "count": "7.8B parameters (preview)",
+    "size": "",
+    "formats": [
+      "safetensors",
+      "py",
+      "json"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/Machinedelusion/status/2133406077207064596",
+    "author": "@Machinedelusion",
+    "published_at": "2026-12-17T03:37:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 84,
+    "why": "Rare open Apache-2.0 non-diffusion MaskGIT text-to-image architecture with ungated preview weights and sample outputs."
+  },
+  "image": {
+    "url": "https://huggingface.co/ostris/ostris_mgit_preview/resolve/main/assets/samples.jpg",
+    "alt": "Sample text-to-image generations produced by Ostris MGIT preview",
+    "credit": "Ostris"
+  },
+  "verification": {
+    "checked_at": "2026-12-18T08:36:11Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 408145 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-18T08:36:11Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-18T08:36:11Z",
+  "history": [
+    {
+      "operation_id": "7d7b33f8-7fb0-4bf8-a384-c77a1c3f0609",
+      "action": "submit",
+      "at": "2026-12-18T08:36:11Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "9910cc614ccfd2d1dc8eecdc76fbf815229ea9ae363cf82b0439b050d7ba73d8",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
