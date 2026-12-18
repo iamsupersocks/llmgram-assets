@@ -59,7 +59,7 @@
     "credit": "naklecha"
   },
   "verification": {
-    "checked_at": "2026-12-18T08:36:17Z",
+    "checked_at": "2026-12-18T08:37:08Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -79,12 +79,12 @@
       "detail": "image/png, 570924 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-18T08:36:17Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-18T08:36:17Z",
+  "updated_at": "2026-12-18T08:37:08Z",
   "history": [
     {
       "operation_id": "4364ab09-9da4-44bf-b960-6c409e5bf369",
@@ -94,6 +94,15 @@
       "payload_sha256": "e7f63afe6703139e5258842f20555e261cdace4bfd4fd13e29196c0e3f7a6622",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "ae6dca6e-a9ec-4fe9-bde1-99f049b964b9",
+      "action": "update",
+      "at": "2026-12-18T08:37:08Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "69dc8a0a413aa6a8799172c2e04fb30a3fd5dcd58bf39fad91fcc77d326cb9ba",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
