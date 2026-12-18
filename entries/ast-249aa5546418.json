@@ -60,7 +60,7 @@
     "credit": "Ostris"
   },
   "verification": {
-    "checked_at": "2026-12-18T08:36:11Z",
+    "checked_at": "2026-12-18T08:37:02Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -80,12 +80,12 @@
       "detail": "image/jpg, 408145 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-18T08:36:11Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-18T08:36:11Z",
+  "updated_at": "2026-12-18T08:37:02Z",
   "history": [
     {
       "operation_id": "7d7b33f8-7fb0-4bf8-a384-c77a1c3f0609",
@@ -95,6 +95,15 @@
       "payload_sha256": "9910cc614ccfd2d1dc8eecdc76fbf815229ea9ae363cf82b0439b050d7ba73d8",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "1fabf397-5f7e-4f68-be66-5167d3b79331",
+      "action": "update",
+      "at": "2026-12-18T08:37:02Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "270c30de57014eac3fbf65568aff6ff8a8fbadadab2b8dc7a7e9b7fb037671c3",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
