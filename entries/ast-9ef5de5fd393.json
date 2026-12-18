@@ -1,0 +1,101 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-9ef5de5fd393",
+  "name": "AllWeatherJS",
+  "summary": "Open-source procedural weather and atmosphere system for Three.js (WebGPU & WebGL 2) with skies, rain, snow, seasonal transitions, and stereo sound.",
+  "category": "simulation",
+  "tags": [
+    "threejs",
+    "webgpu",
+    "webgl",
+    "weather",
+    "procedural",
+    "shader",
+    "3d"
+  ],
+  "publisher": {
+    "name": "Max Liebscher",
+    "url": "https://github.com/maxliebscher"
+  },
+  "resource_url": "https://github.com/maxliebscher/AllWeatherJS",
+  "download_url": "https://maxliebscher.github.io/AllWeatherJS/",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/maxliebscher/AllWeatherJS/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT License, Copyright (c) 2026 Max Liebscher and AllWeatherJS contributors."
+  },
+  "procedure": [
+    "Open the GitHub repository at https://github.com/maxliebscher/AllWeatherJS",
+    "Clone or install the Three.js package per the README instructions",
+    "Test parameters interactively in the live WebGPU/WebGL 2 demo at https://maxliebscher.github.io/AllWeatherJS/"
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "JS",
+      "TS",
+      "GLSL/WGSL",
+      "Three.js"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/BeyondTheBoxCN/status/2133728960865607732",
+    "author": "@BeyondTheBoxCN",
+    "published_at": "2026-12-18T01:00:01Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 86,
+    "why": "Clean MIT-licensed procedural weather simulation for Three.js with working WebGPU/WebGL 2 live demo and audio."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/maxliebscher/AllWeatherJS/main/docs/media/launch.jpg",
+    "alt": "AllWeatherJS procedural weather scene showing rain, snow, and mountain valley seasons in Three.js",
+    "credit": "Max Liebscher"
+  },
+  "verification": {
+    "checked_at": "2026-12-18T08:36:00Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 205303 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-18T08:36:00Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-18T08:36:00Z",
+  "history": [
+    {
+      "operation_id": "87e6cba6-d76c-49d0-bde0-49dbb29f3916",
+      "action": "submit",
+      "at": "2026-12-18T08:36:00Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "17bfa2a9283ac243464699881d682943b7fd4e8543940480dd97cb721b708b7e",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
