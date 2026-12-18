@@ -61,7 +61,7 @@
     "credit": "Max Liebscher"
   },
   "verification": {
-    "checked_at": "2026-12-18T08:36:00Z",
+    "checked_at": "2026-12-18T08:36:50Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -81,12 +81,12 @@
       "detail": "image/jpg, 205303 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-18T08:36:00Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-18T08:36:00Z",
+  "updated_at": "2026-12-18T08:36:50Z",
   "history": [
     {
       "operation_id": "87e6cba6-d76c-49d0-bde0-49dbb29f3916",
@@ -96,6 +96,15 @@
       "payload_sha256": "17bfa2a9283ac243464699881d682943b7fd4e8543940480dd97cb721b708b7e",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "f4411d8a-1b6a-4e56-bd66-22b5c9cc158b",
+      "action": "update",
+      "at": "2026-12-18T08:36:50Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "b8dc5da6a69202535c5c5739af2ed9d670fc3afbeee8f0e869f2496ac759d99b",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
