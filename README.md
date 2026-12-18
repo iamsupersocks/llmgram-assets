@@ -1,7 +1,31 @@
-# llmgram-assets
+<div align="center">
 
-Catalog of free and freemium resources (3D models, textures, audio, datasets,
-weights, tools) published on <https://llmgram.app/asset-signal.html>.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/supersocks/dark.svg">
+  <img src=".github/supersocks/light.svg" alt="An open archive box holding documents, in ASCII" width="420">
+</picture>
+
+# LLMgram Assets
+
+**Check the license, access conditions and download steps before you use an asset.**
+
+A catalog of free and freemium 3D models, textures, audio, datasets, model weights and tools. Each resource has its own terms.
+
+<p>
+  <a href="#what-a-record-holds"><img src="https://img.shields.io/badge/Records-JSON-98571f?style=flat-square" alt="Records: JSON"></a>
+  <a href="#mcp-server"><img src="https://img.shields.io/badge/Interface-MCP-5a6098?style=flat-square" alt="Interface: MCP"></a>
+</p>
+
+<p><strong><a href="https://llmgram.app/asset-signal.html">Browse Asset Signal →</a></strong></p>
+
+<p>
+  <a href="#what-a-record-holds">Record format</a> ·
+  <a href="#publication-rule">Publication rule</a> ·
+  <a href="#mcp-server">MCP server</a> ·
+  <a href="#manual-edits">Manual edits</a>
+</p>
+
+</div>
 
 One JSON file per resource in `entries/`. Git history is the audit trail:
 every addition or correction made through the MCP server is one commit with
