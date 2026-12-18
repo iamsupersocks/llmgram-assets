@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-a8fbd1f59660",
+  "name": "Caramel-2",
+  "summary": "1.1B open-source offline text-to-speech model outputting 48 kHz expressive English speech (laughs, pauses, stutters) with two voices and six tones, running locally on Apple Silicon Macs under Apache-2.0.",
+  "category": "models-weights",
+  "tags": [
+    "tts",
+    "audio",
+    "speech",
+    "apple-silicon",
+    "48khz",
+    "apache-2.0",
+    "open-weights"
+  ],
+  "publisher": {
+    "name": "naklecha (Cloudy)",
+    "url": "https://github.com/naklecha"
+  },
+  "resource_url": "https://github.com/naklecha/caramel-2",
+  "download_url": "https://huggingface.co/naklecha/caramel-2",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/naklecha/caramel-2/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Apache-2.0 on both GitHub repo and ungated Hugging Face weights; explicitly free for commercial use."
+  },
+  "procedure": [
+    "Clone https://github.com/naklecha/caramel-2",
+    "Download the ungated model weights from https://huggingface.co/naklecha/caramel-2",
+    "Run offline inference locally on Apple Silicon Mac per the README setup"
+  ],
+  "stats": {
+    "count": "1.1B parameters, 2 voices, 6 tones, 48 kHz",
+    "size": "",
+    "formats": [
+      "safetensors",
+      "wav"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/Machinedelusion/status/2133324539916423667",
+    "author": "@Machinedelusion",
+    "published_at": "2026-12-16T22:13:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 87,
+    "why": "Expressive 48 kHz offline TTS under Apache-2.0 with ungated Hugging Face weights (2,400+ downloads) and consumer Mac support."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/naklecha/caramel-2/main/cover.png",
+    "alt": "Caramel-2 offline 1.1B expressive text-to-speech model cover",
+    "credit": "naklecha"
+  },
+  "verification": {
+    "checked_at": "2026-12-18T08:36:17Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 570924 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-18T08:36:17Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-18T08:36:17Z",
+  "history": [
+    {
+      "operation_id": "4364ab09-9da4-44bf-b960-6c409e5bf369",
+      "action": "submit",
+      "at": "2026-12-18T08:36:17Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "e7f63afe6703139e5258842f20555e261cdace4bfd4fd13e29196c0e3f7a6622",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
