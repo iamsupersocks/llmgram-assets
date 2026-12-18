@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-e43c3877e7c1",
+  "name": "google/model-viewer",
+  "summary": "Open-source web component built on Three.js to render interactive 3D glTF/GLB models in the browser and in AR with built-in camera controls and lighting defaults.",
+  "category": "tools",
+  "tags": [
+    "3d",
+    "gltf",
+    "glb",
+    "web-component",
+    "ar",
+    "threejs",
+    "apache-2.0"
+  ],
+  "publisher": {
+    "name": "Google",
+    "url": "https://modelviewer.dev/"
+  },
+  "resource_url": "https://github.com/google/model-viewer",
+  "download_url": "https://modelviewer.dev/",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/google/model-viewer/blob/master/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Official Google Apache-2.0 web component; npm package and CDN available."
+  },
+  "procedure": [
+    "Install @google/model-viewer via npm or include the module script from https://modelviewer.dev/",
+    "Add a <model-viewer src=\"model.glb\" camera-controls auto-rotate ar> element to your HTML",
+    "Customize lighting, environment HDRIs, and animations via attributes"
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "glTF",
+      "GLB",
+      "USDZ (iOS AR)"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/hsianghui/status/2133579853731676454",
+    "author": "@hsianghui",
+    "published_at": "2026-12-17T15:07:31Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 88,
+    "why": "Battle-tested Apache-2.0 standard web component for embedding interactive glTF/GLB 3D models and AR on the web."
+  },
+  "image": {
+    "url": "https://modelviewer.dev/shared-assets/models/NeilArmstrongTwitter.png",
+    "alt": "Interactive 3D spacesuit model rendered with google/model-viewer",
+    "credit": "Google model-viewer"
+  },
+  "verification": {
+    "checked_at": "2026-12-18T08:36:22Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 389770 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-18T08:36:22Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-18T08:36:22Z",
+  "history": [
+    {
+      "operation_id": "845f816b-d00b-44aa-98d6-d05b8df7c1c5",
+      "action": "submit",
+      "at": "2026-12-18T08:36:22Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "6091990926af0065cae22db67baa6f22ea5887b3f31c487b47822c099fbb2cf6",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
