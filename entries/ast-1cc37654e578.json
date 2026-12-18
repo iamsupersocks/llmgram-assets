@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-1cc37654e578",
+  "name": "Trelis Streaming Text-to-Speech 1 EN",
+  "summary": "Apache-2.0 real-time English streaming TTS model (~0.91B params, Qwen3-TTS-12Hz-0.6B finetune) producing 24 kHz audio on an 80 ms frame clock with zero-shot voice cloning while text streams in.",
+  "category": "models-weights",
+  "tags": [
+    "tts",
+    "streaming-tts",
+    "voice-cloning",
+    "audio",
+    "apache-2.0",
+    "safetensors",
+    "huggingface"
+  ],
+  "publisher": {
+    "name": "Trelis Research",
+    "url": "https://huggingface.co/Trelis"
+  },
+  "resource_url": "https://huggingface.co/Trelis/streaming-text-to-speech-1-en",
+  "download_url": "https://huggingface.co/Trelis/streaming-text-to-speech-1-en/tree/main",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://huggingface.co/Trelis/streaming-text-to-speech-1-en",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Ungated Hugging Face weights under Apache-2.0; optional paid hosted API at trelis.com."
+  },
+  "procedure": [
+    "Open https://huggingface.co/Trelis/streaming-text-to-speech-1-en",
+    "Download model.safetensors and config files via git-lfs or huggingface_hub",
+    "Run with Transformers using the streaming TTS setup documented in the model card"
+  ],
+  "stats": {
+    "count": "914.6M parameters",
+    "size": "",
+    "formats": [
+      "safetensors",
+      "flac",
+      "json"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/TrelisResearch/status/2133552884490858519",
+    "author": "@TrelisResearch",
+    "published_at": "2026-12-17T13:20:21Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 85,
+    "why": "Ungated Apache-2.0 streaming TTS weights with 24 kHz output, 80 ms frame clock, and zero-shot voice cloning."
+  },
+  "image": {
+    "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Trelis/streaming-text-to-speech-1-en.png",
+    "alt": "Trelis/streaming-text-to-speech-1-en Hugging Face model card thumbnail",
+    "credit": "Trelis Research / Hugging Face"
+  },
+  "verification": {
+    "checked_at": "2026-12-18T08:36:06Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 362037 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-18T08:36:06Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-18T08:36:06Z",
+  "history": [
+    {
+      "operation_id": "9d74692c-91b1-400e-83b6-36169f3c1038",
+      "action": "submit",
+      "at": "2026-12-18T08:36:06Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "5959ab17244858b5e7fc3cc10c9def85ce690f7b3d92e3f4bc98ee366ea9b0c7",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
