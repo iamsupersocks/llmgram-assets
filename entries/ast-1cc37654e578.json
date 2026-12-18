@@ -60,7 +60,7 @@
     "credit": "Trelis Research / Hugging Face"
   },
   "verification": {
-    "checked_at": "2026-12-18T08:36:06Z",
+    "checked_at": "2026-12-18T08:36:56Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -80,12 +80,12 @@
       "detail": "image/png, 362037 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-18T08:36:06Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-18T08:36:06Z",
+  "updated_at": "2026-12-18T08:36:56Z",
   "history": [
     {
       "operation_id": "9d74692c-91b1-400e-83b6-36169f3c1038",
@@ -95,6 +95,15 @@
       "payload_sha256": "5959ab17244858b5e7fc3cc10c9def85ce690f7b3d92e3f4bc98ee366ea9b0c7",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "9594c62c-6f09-471b-9308-a8e9e0e2bb38",
+      "action": "update",
+      "at": "2026-12-18T08:36:56Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "4e1d14abafd6e9d264c83e85acc536dbca8b171dc556c677d0c412d7e707898b",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
