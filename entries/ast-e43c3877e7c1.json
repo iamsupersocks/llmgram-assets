@@ -60,7 +60,7 @@
     "credit": "Google model-viewer"
   },
   "verification": {
-    "checked_at": "2026-12-18T08:36:22Z",
+    "checked_at": "2026-12-18T08:37:15Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -80,12 +80,12 @@
       "detail": "image/png, 389770 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-18T08:36:22Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-18T08:36:22Z",
+  "updated_at": "2026-12-18T08:37:15Z",
   "history": [
     {
       "operation_id": "845f816b-d00b-44aa-98d6-d05b8df7c1c5",
@@ -95,6 +95,15 @@
       "payload_sha256": "6091990926af0065cae22db67baa6f22ea5887b3f31c487b47822c099fbb2cf6",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "df371838-967d-44cc-92b3-75438aa2c996",
+      "action": "update",
+      "at": "2026-12-18T08:37:15Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "ad760aff4d3d3af3479f75760a9b77256c785e3bd8d63a57d71037a1a75a9e96",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
