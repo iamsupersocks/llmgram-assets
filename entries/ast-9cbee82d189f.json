@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-9cbee82d189f",
+  "name": "FilmCraft",
+  "summary": "Open-source non-linear video editor written in pure Rust with timeline editing, color grading, audio mixing, titles, and captions on macOS, Windows, Linux, and WebAssembly.",
+  "category": "tools",
+  "tags": [
+    "video-editor",
+    "nle",
+    "rust",
+    "color-grading",
+    "audio-mixing",
+    "wasm"
+  ],
+  "publisher": {
+    "name": "ArtCraft (storytold)",
+    "url": "https://github.com/storytold"
+  },
+  "resource_url": "https://github.com/storytold/filmcraft",
+  "download_url": "https://github.com/storytold/filmcraft/releases",
+  "access": {
+    "model": "open-source",
+    "license": "MIT OR Apache-2.0",
+    "license_url": "https://github.com/storytold/filmcraft/blob/main/LICENSE-MIT",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Dual-licensed under MIT or Apache-2.0. Cross-platform native desktop builds plus browser WebAssembly target."
+  },
+  "procedure": [
+    "Download a release binary from https://github.com/storytold/filmcraft/releases or clone the repository and build from source with Rust."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "WebAssembly"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/wushi123321/status/2133885850622841022",
+    "author": "@wushi123321",
+    "published_at": "2026-12-18T11:23:27Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 85,
+    "why": "Permissively dual-licensed (MIT/Apache-2.0) pure-Rust NLE covering timeline, color, audio, and captions across desktop and WebAssembly."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/storytold/filmcraft/main/assets/app-icon/hicolor/256x256/apps/ai.storyteller.filmcraft.png",
+    "alt": "FilmCraft application icon",
+    "credit": "ArtCraft"
+  },
+  "verification": {
+    "checked_at": "2026-12-19T08:37:25Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 58560 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-19T08:37:25Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-19T08:37:25Z",
+  "history": [
+    {
+      "operation_id": "1c9317c3-ee38-4a04-a7b4-04c6de5f2c2a",
+      "action": "submit",
+      "at": "2026-12-19T08:37:25Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "12247d5f9623c4f4f07ae7f091a2b3e66d7f78735b3393a323f55f35931f7d48",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
