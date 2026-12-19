@@ -60,7 +60,7 @@
     "credit": "Cole Foster"
   },
   "verification": {
-    "checked_at": "2026-12-19T08:37:57Z",
+    "checked_at": "2026-12-19T08:38:18Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -74,12 +74,12 @@
       "detail": "image/png, 5794 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-19T08:37:57Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-19T08:37:57Z",
+  "updated_at": "2026-12-19T08:38:18Z",
   "history": [
     {
       "operation_id": "7f268068-931c-4008-aced-fb3d0481c677",
@@ -89,6 +89,15 @@
       "payload_sha256": "10e6eb905e17cb1ff149f7ef589e93216898c940e26b70fca37c699cd08e9e76",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "c17eaa27-cdc1-405c-b6bb-8b69b78c854a",
+      "action": "update",
+      "at": "2026-12-19T08:38:18Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "6a08fb1e39cf7481a8ffd0e52a83276219cf7153400275decaa67c4e0c0725f4",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
