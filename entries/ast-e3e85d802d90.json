@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-e3e85d802d90",
+  "name": "Swash",
+  "summary": "Real-time GPU beach, ocean, breaking surf, and interactive sand simulation for Three.js + WebGPU, with live procedurally synthesized surf audio.",
+  "category": "simulation",
+  "tags": [
+    "three.js",
+    "webgpu",
+    "water-simulation",
+    "fluid",
+    "shader",
+    "procedural-audio"
+  ],
+  "publisher": {
+    "name": "Zicore",
+    "url": "https://github.com/Zicore"
+  },
+  "resource_url": "https://github.com/Zicore/swash",
+  "download_url": "https://zicore.github.io/swash/",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/Zicore/swash/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Code, shaders, synthesized audio, and icons are MIT; bundled Poly Haven 3D rock/shell scans are CC0 (see CREDITS.md). Requires Git LFS to clone assets and a WebGPU browser."
+  },
+  "procedure": [
+    "Install Git LFS (`git lfs install`) and clone https://github.com/Zicore/swash.",
+    "Run `npm install` (Node 22+) and `npm run dev` to launch locally, or test directly at https://zicore.github.io/swash/ in a WebGPU-capable browser."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "TypeScript",
+      "Three.js",
+      "WebGPU",
+      "WGSL"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/ZicoreNeo/status/2133893869582352856",
+    "author": "@ZicoreNeo",
+    "published_at": "2026-12-18T11:55:18Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 88,
+    "why": "High-craft open-source WebGPU shallow-water + sand + procedural surf audio reference with live demo, MIT code and CC0 scans."
+  },
+  "image": {
+    "url": "https://media.githubusercontent.com/media/Zicore/swash/main/docs/images/swash.jpg",
+    "alt": "Swash: real-time WebGPU surf running up a beach between granite boulders",
+    "credit": "Zicore"
+  },
+  "verification": {
+    "checked_at": "2026-12-19T08:37:12Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 208810 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-19T08:37:12Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-19T08:37:12Z",
+  "history": [
+    {
+      "operation_id": "019b7812-4ea9-4b60-851c-9d835a414d85",
+      "action": "submit",
+      "at": "2026-12-19T08:37:12Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "7458ac8ae35c4d53c047f93f5a5094af297af525990ecbcec2ac58f376539d9a",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
