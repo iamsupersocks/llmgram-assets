@@ -58,7 +58,7 @@
     "credit": "ArtCraft"
   },
   "verification": {
-    "checked_at": "2026-12-19T08:37:25Z",
+    "checked_at": "2026-12-19T08:37:57Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -78,12 +78,12 @@
       "detail": "image/png, 58560 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-19T08:37:25Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-19T08:37:25Z",
+  "updated_at": "2026-12-19T08:37:57Z",
   "history": [
     {
       "operation_id": "1c9317c3-ee38-4a04-a7b4-04c6de5f2c2a",
@@ -93,6 +93,15 @@
       "payload_sha256": "12247d5f9623c4f4f07ae7f091a2b3e66d7f78735b3393a323f55f35931f7d48",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "7fcf2071-d46c-447a-b294-b31ccff515fa",
+      "action": "update",
+      "at": "2026-12-19T08:37:57Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "887904aed670f2fe33779143cdaa3c45ed5594e82c502c7a538fda1f394b33a6",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
