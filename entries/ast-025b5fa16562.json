@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-025b5fa16562",
+  "name": "WateryJS",
+  "summary": "Open-source real-time water simulation and rendering library for Three.js (WebGPU and WebGL 2) covering rivers, lakes, breaking waves, and cracking ice.",
+  "category": "simulation",
+  "tags": [
+    "three.js",
+    "webgpu",
+    "webgl2",
+    "water",
+    "shader",
+    "simulation"
+  ],
+  "publisher": {
+    "name": "Max Liebscher",
+    "url": "https://github.com/maxliebscher"
+  },
+  "resource_url": "https://github.com/maxliebscher/WateryJS",
+  "download_url": "https://maxliebscher.github.io/WateryJS/",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/maxliebscher/WateryJS/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT licensed (package wateryjs v0.8.4). Runs on both WebGPU and WebGL 2."
+  },
+  "procedure": [
+    "Preview the live scenes at https://maxliebscher.github.io/WateryJS/.",
+    "Clone https://github.com/maxliebscher/WateryJS or install the `wateryjs` package to integrate rivers, lakes, waves, and ice into Three.js scenes."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "JavaScript",
+      "Three.js",
+      "WebGPU",
+      "WebGL 2"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/maxliebscher/status/2134047844617138404",
+    "author": "@maxliebscher",
+    "published_at": "2026-12-18T22:07:09Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 86,
+    "why": "Drop-in MIT water library for Three.js supporting both WebGPU and WebGL 2 with interactive gallery and multiple water regimes."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/maxliebscher/WateryJS/main/docs/media/launch.jpg",
+    "alt": "WateryJS demo showing skiff wake, rapids, breaking waves, and ice in Three.js",
+    "credit": "Max Liebscher"
+  },
+  "verification": {
+    "checked_at": "2026-12-19T08:37:12Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 142187 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-19T08:37:12Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-19T08:37:12Z",
+  "history": [
+    {
+      "operation_id": "4c31e671-7f29-459f-8f7e-3c581bd81f15",
+      "action": "submit",
+      "at": "2026-12-19T08:37:12Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "c4b2545f062f0423ec8dba1cce02e187a8a2c68155894e9d2073d8a51567ef8b",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
