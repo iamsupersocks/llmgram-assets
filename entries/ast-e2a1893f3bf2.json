@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-e2a1893f3bf2",
+  "name": "Physika",
+  "summary": "Open-source rigid-body and destruction physics engine for Blender 4.5+ and Python, designed for fast baking and agent-driven scene iteration on macOS, Linux, and Windows.",
+  "category": "simulation",
+  "tags": [
+    "blender",
+    "physics",
+    "rigid-body",
+    "destruction",
+    "simulation",
+    "python"
+  ],
+  "publisher": {
+    "name": "Voyager",
+    "url": "https://github.com/voyager-so"
+  },
+  "resource_url": "https://github.com/voyager-so/physika",
+  "download_url": "https://github.com/voyager-so/physika/releases",
+  "access": {
+    "model": "open-source",
+    "license": "MIT OR Apache-2.0 (engine/CLI); GPL-3.0-or-later (Blender add-on)",
+    "license_url": "https://github.com/voyager-so/physika/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Engine and Python CLI are dual-licensed MIT / Apache-2.0; the Blender 4.5+ add-on is GPL-3.0-or-later. Bundled extension ZIPs and wheels carry both licences."
+  },
+  "procedure": [
+    "Download the Blender 4.5+ extension ZIP from https://github.com/voyager-so/physika/releases or install the CLI via `pip install physika`.",
+    "Enable the Physika add-on in Blender 4.5+ (macOS, Linux, or Windows) to set up and bake rigid-body destruction scenes."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "Blender 4.5+ add-on",
+      "Python wheel (PyPI)",
+      "C++/Rust native engine"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/Machinedelusion/status/2134093104219111716",
+    "author": "@Machinedelusion",
+    "published_at": "2026-12-19T01:07:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 87,
+    "why": "Fast open-source Blender rigid-body & destruction engine with PyPI package, cross-platform builds, and clear dual MIT/Apache-2.0 + GPL-3.0 licensing."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/voyager-so/physika/main/docs/images/readme-header-light.png",
+    "alt": "Physika by Voyager header banner",
+    "credit": "Voyager"
+  },
+  "verification": {
+    "checked_at": "2026-12-19T08:37:12Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 24658 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-19T08:37:12Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-19T08:37:12Z",
+  "history": [
+    {
+      "operation_id": "5c6936a7-3597-43c1-b8af-e1c94aac3d24",
+      "action": "submit",
+      "at": "2026-12-19T08:37:12Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "d0657a3b07820ce97c783c5e3f802146dfb5c0cb8e78e4b6a837cc23166368e8",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
