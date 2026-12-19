@@ -1,0 +1,94 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-9ded10d15e72",
+  "name": "Impact VFX: 49 Pixel Effect Animations",
+  "summary": "49 CC0 pixel-art VFX sprite animations (48x48, 434 frames across 13 elemental/combat effects) with PNG strips, single frames, atlas.json, tagged Aseprite sources, and a Godot 4 example.",
+  "category": "images-video",
+  "tags": [
+    "pixel-art",
+    "vfx",
+    "sprites",
+    "cc0",
+    "aseprite",
+    "godot",
+    "2d-assets"
+  ],
+  "publisher": {
+    "name": "Cole Foster",
+    "url": "https://colefoster.itch.io/"
+  },
+  "resource_url": "https://colefoster.itch.io/impact-vfx",
+  "download_url": null,
+  "access": {
+    "model": "free",
+    "license": "CC0-1.0",
+    "license_url": "https://colefoster.itch.io/impact-vfx",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "CC0 public domain, free download on itch.io with no runtime script/shader dependencies."
+  },
+  "procedure": [
+    "Open https://colefoster.itch.io/impact-vfx and click Download Now (free / name your own price).",
+    "Import the 48x48 PNG sprite sheets + atlas.json, edit the tagged .aseprite files, or open the included Godot 4 example project."
+  ],
+  "stats": {
+    "count": "49 animations (13 effects, 434 frames)",
+    "size": "",
+    "formats": [
+      "PNG",
+      "JSON (atlas.json)",
+      "Aseprite (.aseprite)",
+      "Godot 4 project"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/assethoardapp/status/2134157028570353848",
+    "author": "@assethoardapp",
+    "published_at": "2026-12-19T05:21:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 84,
+    "why": "Clean, ready-to-import CC0 2D VFX pack with consistent 48x48 pixel grid, seamless loops, Aseprite sources, and Godot 4 sample."
+  },
+  "image": {
+    "url": "https://img.itch.zone/aW1nLzMzNDA0NjU3LnBuZw==/original/3Hse9D.png",
+    "alt": "Impact VFX: 49 Pixel Effect Animations sprite preview",
+    "credit": "Cole Foster"
+  },
+  "verification": {
+    "checked_at": "2026-12-19T08:37:57Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 5794 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-19T08:37:57Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-19T08:37:57Z",
+  "history": [
+    {
+      "operation_id": "7f268068-931c-4008-aced-fb3d0481c677",
+      "action": "submit",
+      "at": "2026-12-19T08:37:57Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "10e6eb905e17cb1ff149f7ef589e93216898c940e26b70fca37c699cd08e9e76",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
