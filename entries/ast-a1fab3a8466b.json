@@ -1,0 +1,106 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-a1fab3a8466b",
+  "name": "Astral3D",
+  "summary": "Open-source web 3D engine and visual editor built on Vue 3 and Three.js. Supports 30+ 3D/CAD/BIM formats including RVT, IFC, DWG, and DXF, with BIM lightweighting, particle effects, a plugin system, and a script runtime.",
+  "category": "tools",
+  "tags": [
+    "3d",
+    "threejs",
+    "vue3",
+    "bim",
+    "cad",
+    "webgl",
+    "editor",
+    "ifc",
+    "dwg"
+  ],
+  "publisher": {
+    "name": "mlt131220",
+    "url": "https://github.com/mlt131220"
+  },
+  "resource_url": "https://github.com/mlt131220/Astral3D",
+  "download_url": "https://github.com/mlt131220/Astral3D",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/mlt131220/Astral3D/blob/HEAD/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Apache-2.0 licensed. Online demo available at https://editor.astraljs.com."
+  },
+  "procedure": [
+    "Try the online demo at https://editor.astraljs.com or clone https://github.com/mlt131220/Astral3D.",
+    "Install dependencies and run the Vue 3 + Three.js editor locally.",
+    "Import 3D, BIM (RVT/IFC), or CAD (DWG/DXF) files and edit scenes, particles, or plugins."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "RVT",
+      "IFC",
+      "DWG",
+      "DXF",
+      "GLTF",
+      "OBJ",
+      "FBX"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/hsianghui/status/2134397665274478809",
+    "author": "@hsianghui",
+    "published_at": "2026-12-19T21:17:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Permissive Apache-2.0 web 3D/BIM/CAD editor with broad format support and live demo."
+  },
+  "image": {
+    "url": "https://opengraph.githubassets.com/517c0ef53ce0c2aff08d6388fad1237f90a42d6858ff08d4a761f45eac4a773e/mlt131220/Astral3D",
+    "alt": "基于Vue3 + THREE.JS 免费开源的三维引擎及配套编辑器，包含BIM轻量化、CAD解析预览、粒子系统、插件系统等功能。               A free and open-source 3D engine based on Vue3 + THREE.JS and its accompanying editor, featuring functions such as BIM...",
+    "credit": "mlt131220"
+  },
+  "verification": {
+    "checked_at": "2026-12-20T08:36:54Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 159216 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-20T08:36:54Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-20T08:36:54Z",
+  "history": [
+    {
+      "operation_id": "be908169-685e-451c-bc51-81a182013c0b",
+      "action": "submit",
+      "at": "2026-12-20T08:36:54Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "cf6df04b611ecaa3df6336f66fb470daaaaf2a46f0dc853d3ee7bd4cad8caf03",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
