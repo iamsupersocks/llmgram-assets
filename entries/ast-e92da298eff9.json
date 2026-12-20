@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-e92da298eff9",
+  "name": "Google GNM (GNM Head & GNM Prediction)",
+  "summary": "Google's open-source 3D parametric human head model (GNM Head) and monocular inference/fitting suite (GNM Prediction). Fits expressive 3D human heads with disentangled identity, expressions, eyeballs, teeth, and tongue from unconstrained RGB photos or video.",
+  "category": "models-weights",
+  "tags": [
+    "3d",
+    "human-head",
+    "3dmm",
+    "parametric-model",
+    "avatar",
+    "monocular-fitting",
+    "google"
+  ],
+  "publisher": {
+    "name": "Google",
+    "url": "https://google.github.io/GNM/"
+  },
+  "resource_url": "https://github.com/google/GNM",
+  "download_url": "https://github.com/google/GNM",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/google/GNM/blob/HEAD/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Explicitly released under Apache 2.0 for both non-commercial and commercial applications. Checkpoints can optionally be fetched via Kaggle."
+  },
+  "procedure": [
+    "Clone https://github.com/google/GNM and follow the setup instructions for GNM Head and GNM Prediction.",
+    "Download the model checkpoints (optional Kaggle download supported).",
+    "Run monocular fitting on RGB images or video to reconstruct expressive 3D human head meshes."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "Python",
+      "3D Mesh",
+      "Mitsuba"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/ww424605/status/2134567706926190614",
+    "author": "@ww424605",
+    "published_at": "2026-12-20T08:32:54Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 9,
+    "why": "Google's Apache-2.0 3D morphable human head ecosystem with newly released monocular fitting (Dec 17, 2026) and explicit commercial-use permission."
+  },
+  "image": {
+    "url": "https://opengraph.githubassets.com/60d0aa757b43b4e4be3dfbbff8d2835d39348862b376b59a696b6eb21a421a3c/google/GNM",
+    "alt": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head. - google/GNM",
+    "credit": "Google"
+  },
+  "verification": {
+    "checked_at": "2026-12-20T08:36:54Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 48346 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-20T08:36:54Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-20T08:36:54Z",
+  "history": [
+    {
+      "operation_id": "aa2465cd-fed5-4951-8ac4-ca9b5f3ba874",
+      "action": "submit",
+      "at": "2026-12-20T08:36:54Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "288c5df212e0599acc70a6cc71e9ecd88ca5a5a29c33997c23977a26c8615629",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
