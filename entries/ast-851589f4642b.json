@@ -57,7 +57,7 @@
     "credit": "TiElixir"
   },
   "verification": {
-    "checked_at": "2026-12-20T08:37:09Z",
+    "checked_at": "2026-12-20T08:38:16Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -77,12 +77,12 @@
       "detail": "image/png, 108108 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-20T08:37:09Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-20T08:37:09Z",
+  "updated_at": "2026-12-20T08:38:16Z",
   "history": [
     {
       "operation_id": "8c834372-4761-4be6-8b89-1679e7da1f67",
@@ -92,6 +92,15 @@
       "payload_sha256": "6188d13cebeb07f399c7712f6ce16f9cb21184130adab9716224fa18180ef47b",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "6a596f9f-9c20-45ba-8894-139e4d62ede7",
+      "action": "update",
+      "at": "2026-12-20T08:38:16Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "02fd30cc9adce0613133bf6c2480942243ca1e7f35cb75f6d29368c3d428f775",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
