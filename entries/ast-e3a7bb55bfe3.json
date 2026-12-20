@@ -61,7 +61,7 @@
     "credit": "@Mi0Sagar"
   },
   "verification": {
-    "checked_at": "2026-12-20T08:37:09Z",
+    "checked_at": "2026-12-20T08:38:01Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -81,12 +81,12 @@
       "detail": "image/jpg, 142240 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-20T08:37:09Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-20T08:37:09Z",
+  "updated_at": "2026-12-20T08:38:01Z",
   "history": [
     {
       "operation_id": "495f23ea-265c-4333-854d-f6314b700558",
@@ -96,6 +96,15 @@
       "payload_sha256": "ad980db5c51c3a11f11e78de9c7cb4be8dcb276a74f707fa03532f0d1b26965d",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "033570a2-4226-449c-a793-2e063faf60d7",
+      "action": "update",
+      "at": "2026-12-20T08:38:01Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "6694d6b1d9e0bd0c54f2660d6790f423493c0c449552b8b9d5a6c100eb839df9",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
