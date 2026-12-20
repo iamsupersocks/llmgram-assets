@@ -59,7 +59,7 @@
     "credit": "@doodi_dev"
   },
   "verification": {
-    "checked_at": "2026-12-20T08:37:09Z",
+    "checked_at": "2026-12-20T08:38:08Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -79,12 +79,12 @@
       "detail": "image/jpg, 300430 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-20T08:37:09Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-20T08:37:09Z",
+  "updated_at": "2026-12-20T08:38:08Z",
   "history": [
     {
       "operation_id": "43db3078-d648-4b82-8a10-9f57e597fa97",
@@ -94,6 +94,15 @@
       "payload_sha256": "b35875d4fc7591d3992af9effbf888ddf716de97f21a3256619dfe4504c80806",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "3ed8dca8-de64-4d8c-82a0-c4abfe4bed8b",
+      "action": "update",
+      "at": "2026-12-20T08:38:08Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "1fac1aba6d166c574bc13778f8c69831535e7b393de0ab316ddeb0235d463576",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
