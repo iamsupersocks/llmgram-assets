@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-67e12495d4e2",
+  "name": "Hard Surface Stamps - Free Pack",
+  "summary": "Free pack of 30 sci-fi and mechanical hard-surface sculpt stamps for Blender, including bolts, vents, panels, hatches, ports, fans, greebles, pipes, and 2 seamless tiles, plus 2048px 16-bit PNG height maps and 1024px OpenGL normal maps.",
+  "category": "textures-materials",
+  "tags": [
+    "blender",
+    "sculpt-brushes",
+    "height-maps",
+    "normal-maps",
+    "hard-surface",
+    "sci-fi",
+    "stamps"
+  ],
+  "publisher": {
+    "name": "ia Y",
+    "url": "https://aestheticdreams23.gumroad.com/"
+  },
+  "resource_url": "https://aestheticdreams23.gumroad.com/l/wfwyr",
+  "download_url": "https://aestheticdreams23.gumroad.com/l/wfwyr",
+  "access": {
+    "model": "freemium",
+    "license": "Custom Free Commercial License (no resale/redistribution)",
+    "license_url": "https://aestheticdreams23.gumroad.com/l/wfwyr",
+    "commercial_use": "yes",
+    "signup_required": true,
+    "price": "$0+ (30-stamp free pack; full 300-stamp pack paid)",
+    "notes": "Personal and commercial project use permitted; do not resell or redistribute the stamps themselves. Gumroad $0 checkout requires an email. Patterns generated with AI-written Python; tested in Blender 5.3."
+  },
+  "procedure": [
+    "Open https://aestheticdreams23.gumroad.com/l/wfwyr and enter $0 for the free pack.",
+    "Complete Gumroad checkout with an email to download the 20.4 MB ZIP archive.",
+    "Open the .blend Asset Browser library in Blender or load the 16-bit PNG height maps and OpenGL normal maps in any 3D software."
+  ],
+  "stats": {
+    "count": "30 stamps (1 .blend + 30 height + 30 normal maps)",
+    "size": "20.4 MB",
+    "formats": [
+      "BLEND",
+      "PNG",
+      "ZIP"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/IanArchive1379/status/2134556548303372630",
+    "author": "@IanArchive1379",
+    "published_at": "2026-12-20T07:48:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Immediately usable commercial-friendly pack of 30 Blender hard-surface brushes with 16-bit height and normal maps."
+  },
+  "image": {
+    "url": "https://public-files.gumroad.com/3w1p0wq8uqscbaxjofe4jcgxanc0",
+    "alt": "Hard Surface Stamps - Free Pack Blender sci-fi wall render",
+    "credit": "ia Y (Gumroad)"
+  },
+  "verification": {
+    "checked_at": "2026-12-20T08:37:32Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 87038 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-20T08:37:32Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-20T08:37:32Z",
+  "history": [
+    {
+      "operation_id": "0f5d829a-cf4d-45c5-9adc-413bb0abea49",
+      "action": "submit",
+      "at": "2026-12-20T08:37:32Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "77cdb7f6c5198b6e92aa293eeab83705867d1d988db30b11b3b6ff9335c46932",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
