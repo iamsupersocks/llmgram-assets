@@ -1,0 +1,97 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-851589f4642b",
+  "name": "Blender-Anything",
+  "summary": "Open-source AI agent skill that reconstructs an editable real-scale Blender 5 scene from a phone video of a room plus one known reference measurement (such as a floor tile), explicitly labeling measured vs. guessed dimensions.",
+  "category": "tools",
+  "tags": [
+    "blender",
+    "3d-reconstruction",
+    "video-to-3d",
+    "ai-agents",
+    "skill"
+  ],
+  "publisher": {
+    "name": "TiElixir",
+    "url": "https://github.com/TiElixir"
+  },
+  "resource_url": "https://github.com/TiElixir/blender-anything",
+  "download_url": "https://github.com/TiElixir/blender-anything",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/TiElixir/blender-anything/blob/HEAD/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT licensed. Requires Blender 5 and an AI coding agent."
+  },
+  "procedure": [
+    "Clone https://github.com/TiElixir/blender-anything.",
+    "Provide a room walkthrough video and one known physical measurement (e.g., floor tile size).",
+    "Run the skill with a coding agent to generate a real-scale editable Blender 5 scene with confidence annotations."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "BLEND (Blender 5)",
+      "Agent Skill"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/jayjayq8/status/2134303424552550553",
+    "author": "@jayjayq8",
+    "published_at": "2026-12-19T15:02:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "MIT-licensed phone-video-to-Blender-5 scene reconstruction workflow with explicit scale calibration and uncertainty labels."
+  },
+  "image": {
+    "url": "https://opengraph.githubassets.com/3df8c319674ea12c63fe1da796df552a7625c8425417fd15a4c228ec2e4e7bd9/TiElixir/blender-anything",
+    "alt": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses. - TiElixir/blender-anything",
+    "credit": "TiElixir"
+  },
+  "verification": {
+    "checked_at": "2026-12-20T08:37:09Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 108108 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-20T08:37:09Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-20T08:37:09Z",
+  "history": [
+    {
+      "operation_id": "8c834372-4761-4be6-8b89-1679e7da1f67",
+      "action": "submit",
+      "at": "2026-12-20T08:37:09Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "6188d13cebeb07f399c7712f6ce16f9cb21184130adab9716224fa18180ef47b",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
