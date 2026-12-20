@@ -60,7 +60,7 @@
     "credit": "ia Y (Gumroad)"
   },
   "verification": {
-    "checked_at": "2026-12-20T08:37:32Z",
+    "checked_at": "2026-12-20T08:38:08Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -80,12 +80,12 @@
       "detail": "image/jpg, 87038 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-20T08:37:32Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-20T08:37:32Z",
+  "updated_at": "2026-12-20T08:38:08Z",
   "history": [
     {
       "operation_id": "0f5d829a-cf4d-45c5-9adc-413bb0abea49",
@@ -95,6 +95,15 @@
       "payload_sha256": "77cdb7f6c5198b6e92aa293eeab83705867d1d988db30b11b3b6ff9335c46932",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "90ddf4b3-bbf9-4922-b911-f550de5f5032",
+      "action": "update",
+      "at": "2026-12-20T08:38:08Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "2e5a40fc502c0b50ac0f6fb06b48d9e74af1c8e61b778b32410f099b77829b8f",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
