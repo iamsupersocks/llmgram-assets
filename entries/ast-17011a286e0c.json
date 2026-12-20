@@ -1,0 +1,101 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-17011a286e0c",
+  "name": "Mazat",
+  "summary": "Open-source anime-style 3D character editor for games and animation. Builds rigged Chibi, Anime, and PS2-style VRM 1.0 avatars in the browser, on desktop (Windows/macOS), or via AI agent workflows, with export for Unity, Unreal, Godot, and Blender.",
+  "category": "tools",
+  "tags": [
+    "3d",
+    "vrm",
+    "character-creator",
+    "anime",
+    "blender",
+    "godot",
+    "unity",
+    "unreal",
+    "browser"
+  ],
+  "publisher": {
+    "name": "Maravilla Labs LLC",
+    "url": "https://mazat.maravilla.fun/"
+  },
+  "resource_url": "https://github.com/maravillalabs/mazat",
+  "download_url": "https://github.com/maravillalabs/mazat/releases/latest",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/maravillalabs/mazat/blob/HEAD/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT licensed. Runs directly in the browser at mazat.maravilla.fun/studio/ or via desktop download (Mazat.zip, ~1.33 GB)."
+  },
+  "procedure": [
+    "Open the web studio at https://mazat.maravilla.fun/studio/ or download Mazat.zip from the latest GitHub release.",
+    "Customize proportions, palette, and toon shading in Chibi, Anime, or PS2 styles.",
+    "Export a rigged VRM 1.0 avatar for Unity, Unreal, Godot, or Blender."
+  ],
+  "stats": {
+    "count": "",
+    "size": "~1.33 GB (desktop ZIP); browser version requires no install",
+    "formats": [
+      "VRM 1.0",
+      "ZIP"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/Machinedelusion/status/2134455492038598775",
+    "author": "@Machinedelusion",
+    "published_at": "2026-12-20T01:07:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 9,
+    "why": "MIT-licensed browser and desktop VRM 1.0 character maker with real game-engine export and zero signup."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2134305606064566273/img/lRw1DSp894pREzpz.jpg",
+    "alt": "",
+    "credit": "@Machinedelusion"
+  },
+  "verification": {
+    "checked_at": "2026-12-20T08:36:54Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 57889 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-20T08:36:54Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-20T08:36:54Z",
+  "history": [
+    {
+      "operation_id": "f4845d95-be0c-4e6a-a1d5-0dd32f5ae25a",
+      "action": "submit",
+      "at": "2026-12-20T08:36:54Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "becf9dbb17c5e9039f20bc359a72e46bd8ae90606e2551270de7b1a744f5bfae",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
