@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-f8d3f570cba6",
+  "name": "AnyVFX",
+  "summary": "Open-source AI-agent workflow and measurement toolkit that converts short looping VFX GIFs (beams, shock rings, splashes, sparks, dust) into a single paste-ready WebGL2 Shadertoy fragment shader with no textures or extra buffers.",
+  "category": "tools",
+  "tags": [
+    "vfx",
+    "shaders",
+    "shadertoy",
+    "webgl2",
+    "glsl",
+    "ai-agents"
+  ],
+  "publisher": {
+    "name": "gokayfem",
+    "url": "https://github.com/gokayfem"
+  },
+  "resource_url": "https://github.com/gokayfem/anyvfx",
+  "download_url": "https://github.com/gokayfem/anyvfx",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/gokayfem/anyvfx/blob/HEAD/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT licensed. Designed to be driven by an AI coding agent following SKILL.md with measurement tools in tools/."
+  },
+  "procedure": [
+    "Clone https://github.com/gokayfem/anyvfx.",
+    "Provide a short looping VFX GIF and point your coding agent at SKILL.md.",
+    "Paste the generated single-pass mainImage WebGL2 fragment shader into Shadertoy or your WebGL2 pipeline."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "GLSL",
+      "WebGL2",
+      "Shadertoy"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/doodi_dev/status/2134502805582876920",
+    "author": "@doodi_dev",
+    "published_at": "2026-12-20T04:15:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Clean MIT toolkit that turns reference VFX GIFs into standalone texture-free WebGL2 fragment shaders."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/HZ4u1S8acAAOUit.jpg?name=orig",
+    "alt": "",
+    "credit": "@doodi_dev"
+  },
+  "verification": {
+    "checked_at": "2026-12-20T08:37:09Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 300430 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-20T08:37:09Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-20T08:37:09Z",
+  "history": [
+    {
+      "operation_id": "43db3078-d648-4b82-8a10-9f57e597fa97",
+      "action": "submit",
+      "at": "2026-12-20T08:37:09Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "b35875d4fc7591d3992af9effbf888ddf716de97f21a3256619dfe4504c80806",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
