@@ -1,0 +1,101 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-e3a7bb55bfe3",
+  "name": "Bob",
+  "summary": "Single-binary (~1.1 MB, zero runtime dependencies) 3D modeling, lighting, and path-tracing engine built for AI agents. Agents write short Bob scripts, read diagnostic checks returned by the engine, iterate, and output 3D models, renders, or videos editable in Blender.",
+  "category": "tools",
+  "tags": [
+    "3d",
+    "path-tracing",
+    "rendering",
+    "modeling",
+    "ai-agents",
+    "cli",
+    "blender"
+  ],
+  "publisher": {
+    "name": "Bndrwe (Andrew)",
+    "url": "https://github.com/Bndrwe"
+  },
+  "resource_url": "https://github.com/Bndrwe/bob",
+  "download_url": "https://github.com/Bndrwe/bob/releases/latest",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/Bndrwe/bob/blob/HEAD/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT licensed. Prebuilt static binary available in GitHub Releases (v0.1.10)."
+  },
+  "procedure": [
+    "Download the latest static binary from https://github.com/Bndrwe/bob/releases/latest or use the one-line installer in the README.",
+    "Write or let an AI agent generate a Bob scene script.",
+    "Run Bob to path-trace images/videos or export 3D files for Blender and other 3D tools."
+  ],
+  "stats": {
+    "count": "",
+    "size": "~1.1 MB single static binary",
+    "formats": [
+      "Static Binary",
+      "3D",
+      "PNG",
+      "Video"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/Mi0Sagar/status/2134521701715042641",
+    "author": "@Mi0Sagar",
+    "published_at": "2026-12-20T05:30:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Ultra-compact MIT path-tracing and 3D modeling binary with zero dependencies and real release artifacts."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/HZ9YLOOWYAA9rIo.jpg?name=orig",
+    "alt": "",
+    "credit": "@Mi0Sagar"
+  },
+  "verification": {
+    "checked_at": "2026-12-20T08:37:09Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 142240 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-20T08:37:09Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-20T08:37:09Z",
+  "history": [
+    {
+      "operation_id": "495f23ea-265c-4333-854d-f6314b700558",
+      "action": "submit",
+      "at": "2026-12-20T08:37:09Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "ad980db5c51c3a11f11e78de9c7cb4be8dcb276a74f707fa03532f0d1b26965d",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
