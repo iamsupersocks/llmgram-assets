@@ -61,7 +61,7 @@
     "credit": "@ItsKiraExe"
   },
   "verification": {
-    "checked_at": "2026-12-21T08:32:40Z",
+    "checked_at": "2026-12-21T08:33:48Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -81,12 +81,12 @@
       "detail": "image/jpg, 106058 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-21T08:32:40Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-21T08:32:40Z",
+  "updated_at": "2026-12-21T08:33:48Z",
   "history": [
     {
       "operation_id": "a8676a1f-7f5d-4a73-8fc2-0151945e4785",
@@ -96,6 +96,15 @@
       "payload_sha256": "8e1d41e1a286a8d27d2bbb1128ade5e3d7066e11fdfee45688ff47e603433d4f",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "ecc8ddf5-673c-44bb-bf9d-f506dc02550d",
+      "action": "update",
+      "at": "2026-12-21T08:33:48Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "01b12d2dbd806150bf6f30a4996d17dced1f1b4a0eb704761aae9292ed244e91",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
