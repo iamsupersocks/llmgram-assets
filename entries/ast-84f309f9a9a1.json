@@ -1,0 +1,101 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-84f309f9a9a1",
+  "name": "Reyk",
+  "summary": "Free open-source typeface family by Noah Burney in nine weights (Thin to Black) with a large x-height for small-size legibility and display character; includes static TTF/OTF, variable fonts, WOFF/WOFF2, and Glyphs source.",
+  "category": "fonts",
+  "tags": [
+    "font",
+    "typeface",
+    "ofl",
+    "variable-font",
+    "sans-serif",
+    "ui"
+  ],
+  "publisher": {
+    "name": "Noah Burney",
+    "url": "https://noahburney.xyz/reyk"
+  },
+  "resource_url": "https://github.com/nwah/Reyk",
+  "download_url": "https://github.com/nwah/Reyk/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "OFL-1.1",
+    "license_url": "https://github.com/nwah/Reyk/blob/HEAD/OFL.txt",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "SIL Open Font License 1.1; Google Fonts contribution scaffold (fonts and source included)."
+  },
+  "procedure": [
+    "Open https://github.com/nwah/Reyk or download the repository ZIP.",
+    "Pick static fonts from fonts/ttf/ or fonts/otf/, variable fonts from fonts/variable/, or web fonts from fonts/woff2/.",
+    "Optionally preview glyphs interactively at https://noahburney.xyz/reyk."
+  ],
+  "stats": {
+    "count": "9 weights (Thin to Black) + variable font",
+    "size": "",
+    "formats": [
+      "TTF",
+      "OTF",
+      "WOFF",
+      "WOFF2",
+      "Glyphs"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/bram_naus/status/2134925622858092637",
+    "author": "@bram_naus",
+    "published_at": "2026-12-21T08:15:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 82,
+    "why": "Clean OFL-1.1 typeface family with 9 weights, variable font, web fonts, and editable Glyphs source."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/nwah/Reyk/HEAD/documentation/specimen.png",
+    "alt": "Reyk typeface specimen showing nine weights from Thin to Black",
+    "credit": "Noah Burney"
+  },
+  "verification": {
+    "checked_at": "2026-12-21T08:32:29Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 136184 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-21T08:32:29Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-21T08:32:29Z",
+  "history": [
+    {
+      "operation_id": "986431c1-5097-4f34-ac1e-0565d3bdae33",
+      "action": "submit",
+      "at": "2026-12-21T08:32:29Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "833b228a9769da0c2f2d988ff4b60ae9791ac8996ac624702364460a4417b95c",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
