@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-f97698dee8dc",
+  "name": "Chotu-TTS v0.3",
+  "summary": "Apache-2.0 ultra-compact 792K-parameter English streaming text-to-speech model (0.95 MB INT8 ONNX) with 8 built-in voices, 5 ms time-to-first-audio, and up to 125x real-time CPU/WASM inference.",
+  "category": "models-weights",
+  "tags": [
+    "tts",
+    "audio",
+    "speech",
+    "onnx",
+    "cpu",
+    "wasm",
+    "apache-2.0"
+  ],
+  "publisher": {
+    "name": "KingNish",
+    "url": "https://huggingface.co/KingNish"
+  },
+  "resource_url": "https://huggingface.co/KingNish/Chotu-TTS-v0.3",
+  "download_url": "https://huggingface.co/KingNish/Chotu-TTS-v0.3/tree/main",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://huggingface.co/KingNish/Chotu-TTS-v0.3",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Apache-2.0 weights (INT8 ONNX, FP32 ONNX, PyTorch .pt) plus pip package chotu-tts and browser Space demo."
+  },
+  "procedure": [
+    "Download chotu_tts_v0_3_int8_all.onnx (0.95 MB) or FP32/PyTorch weights from https://huggingface.co/KingNish/Chotu-TTS-v0.3/tree/main.",
+    "Or install via pip: pip install chotu-tts.",
+    "Run local CPU or browser WASM streaming TTS inference using any of the 8 built-in English voices."
+  ],
+  "stats": {
+    "count": "8 built-in voices, 792K parameters",
+    "size": "0.95 MB (INT8 ONNX)",
+    "formats": [
+      "ONNX",
+      "PT",
+      "WAV"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/VoltableCom/status/2134715010819514801",
+    "author": "@VoltableCom",
+    "published_at": "2026-12-20T18:18:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 88,
+    "why": "Sub-1 MB Apache-2.0 ONNX TTS weights that run locally on CPU and WASM with 8 voices and 5 ms TTFA."
+  },
+  "image": {
+    "url": "https://huggingface.co/KingNish/Chotu-TTS-v0.3/resolve/main/assets/hero-banner.png",
+    "alt": "Chotu-TTS v0.3 hero banner showing 0.95 MB INT8 model specs",
+    "credit": "KingNish"
+  },
+  "verification": {
+    "checked_at": "2026-12-21T08:32:54Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 465421 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-21T08:32:54Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-21T08:32:54Z",
+  "history": [
+    {
+      "operation_id": "8801d2ef-d06e-4ff9-a378-9dccab643f27",
+      "action": "submit",
+      "at": "2026-12-21T08:32:54Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "ebcb4ab86eb32c203f78080ff79d520970ced478e906b2141e9f80faf98b8b2c",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
