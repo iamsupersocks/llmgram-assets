@@ -2,7 +2,7 @@
   "schema_version": "llmgram-asset/v1",
   "id": "ast-18873e6da539",
   "name": "Gaussian Splat Lite (WebGPU Gaussian splat renderer for Three.js)",
-  "summary": "Open-source 3D Gaussian Splatting renderer for Three.js with WebGPU and automatic WebGL2 fallback. Loads PLY, SPZ, SOG and RAD files, streams large scenes with LOD (RAD, SOG, LCC2), converts PLY/SPZ to streamable formats in the browser or CLI, and supports SDF recolor/hide edits and offscreen capture. An upcoming v2.0 adds shader modifiers (procedural splats, per-splat physics, portals), shown in a live preview.",
+  "summary": "Open-source 3D Gaussian Splatting renderer for Three.js with WebGPU and automatic WebGL2 fallback. v2.0 adds programmable shader modifiers (procedural splats, per-splat physics, portals), GPU sorting & picking, and depth of field; loads PLY, SPZ, SOG and RAD files with LOD streaming.",
   "category": "tools",
   "tags": [
     "gaussian-splatting",
@@ -55,15 +55,9 @@
   },
   "related_sources": [
     {
-      "url": "https://x.com/s21walker/status/2130213450320380279",
-      "author": "@s21walker",
-      "published_at": "2026-12-08T08:10:38Z",
-      "kind": "x_post"
-    },
-    {
-      "url": "https://x.com/thelaurenneal/status/2129991995632292106",
-      "author": "@thelaurenneal",
-      "published_at": "2026-12-07T17:30:39Z",
+      "url": "https://x.com/lyzzz97/status/2134907850631921868",
+      "author": "@lyzzz97",
+      "published_at": "2026-12-21T07:04:00Z",
       "kind": "x_post"
     }
   ],
@@ -77,7 +71,7 @@
     "credit": "@lyzzz97"
   },
   "verification": {
-    "checked_at": "2026-12-08T08:33:29Z",
+    "checked_at": "2026-12-21T08:34:07Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -102,7 +96,7 @@
   "flags": [],
   "added_at": "2026-12-08T08:32:34Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-08T08:33:29Z",
+  "updated_at": "2026-12-21T08:34:07Z",
   "history": [
     {
       "operation_id": "42697acd-5810-4f23-acd0-219efc8187a0",
@@ -119,6 +113,15 @@
       "at": "2026-12-08T08:33:29Z",
       "actor": "oauth:Cursor",
       "payload_sha256": "1ca5ba14982a5ea7b5e7530d2c8dad54944f6b404e3fd5bc926be2d336ff63b6",
+      "result": "updated",
+      "status": "published"
+    },
+    {
+      "operation_id": "6a8a601c-fa31-49a2-ac81-44ac0785ce04",
+      "action": "update",
+      "at": "2026-12-21T08:34:07Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "d7094e0568f1dfc18d1356e25eddc01b4e89a514f1b868bc5f32c1622e5f6a73",
       "result": "updated",
       "status": "published"
     }
