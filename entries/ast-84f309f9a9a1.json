@@ -61,7 +61,7 @@
     "credit": "Noah Burney"
   },
   "verification": {
-    "checked_at": "2026-12-21T08:32:29Z",
+    "checked_at": "2026-12-21T08:33:36Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -81,12 +81,12 @@
       "detail": "image/png, 136184 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-21T08:32:29Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-21T08:32:29Z",
+  "updated_at": "2026-12-21T08:33:36Z",
   "history": [
     {
       "operation_id": "986431c1-5097-4f34-ac1e-0565d3bdae33",
@@ -96,6 +96,15 @@
       "payload_sha256": "833b228a9769da0c2f2d988ff4b60ae9791ac8996ac624702364460a4417b95c",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "03677e6d-e3d5-4edf-af4b-a1ad3103828d",
+      "action": "update",
+      "at": "2026-12-21T08:33:36Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "72f20ea89848906a6bd0cd5bfd5246cdd043811738ec78a93533892322cb4e59",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
