@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-b08145b7b522",
+  "name": "MotionKit",
+  "summary": "Local Windows NVIDIA GPU video-to-MoCap wrapper around RGB MoCap and GEM-X that turns single-person phone videos into 30 fps FBX and BVH animations with contact presets.",
+  "category": "animations-mocap",
+  "tags": [
+    "mocap",
+    "animation",
+    "fbx",
+    "bvh",
+    "video-to-mocap",
+    "windows"
+  ],
+  "publisher": {
+    "name": "Qwaleea2023",
+    "url": "https://github.com/Qwaleea2023"
+  },
+  "resource_url": "https://github.com/Qwaleea2023/MotionKit",
+  "download_url": "https://github.com/Qwaleea2023/MotionKit",
+  "access": {
+    "model": "unknown",
+    "license": "Unspecified (no LICENSE file in repo)",
+    "license_url": null,
+    "commercial_use": "unknown",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "HELD: No LICENSE file at repository root; wraps RGB MoCap + GEM-X (~23.6 GB, 45–50 GB free space required) whose default models carry non-commercial/AGPL constraints."
+  },
+  "procedure": [
+    "Clone https://github.com/Qwaleea2023/MotionKit on Windows x64 with an NVIDIA GPU.",
+    "Install the RGB MoCap and GEM-X runtime (~45–50 GB free disk space).",
+    "Load a single-person video clip, pick a contact preset, and export FBX/BVH."
+  ],
+  "stats": {
+    "count": "",
+    "size": "~23.6 GB installed (RGB MoCap + GEM-X)",
+    "formats": [
+      "FBX",
+      "BVH"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/playvasyarun/status/2134788301450064019",
+    "author": "@playvasyarun",
+    "published_at": "2026-12-20T23:09:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 65,
+    "why": "Useful local phone-video-to-FBX/BVH mocap wrapper, but held due to missing repo LICENSE file and upstream RGB MoCap/GEM-X licensing constraints."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2134788266217938946/img/ZRHIZp5Vsf4JSNhr.jpg",
+    "alt": "",
+    "credit": "@playvasyarun"
+  },
+  "verification": {
+    "checked_at": "2026-12-21T08:32:59Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 81616 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-21T08:32:59Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-21T08:32:59Z",
+  "history": [
+    {
+      "operation_id": "94ea72c8-1f79-43ef-ac36-f590821faa17",
+      "action": "submit",
+      "at": "2026-12-21T08:32:59Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "6318d1b6caa9d549bf8bec0994829402a91419f8c02ed6341728c651c055c368",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
