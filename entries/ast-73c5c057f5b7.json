@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-73c5c057f5b7",
+  "name": "OpenTV (opendesign-tv)",
+  "summary": "Apache-2.0 open-source AI video and short-drama studio with an infinite canvas, 3D Director Desk, 22 local AI agents, and 200+ video templates for motion comics and short-form films.",
+  "category": "tools",
+  "tags": [
+    "video",
+    "ai-video",
+    "3d-director",
+    "templates",
+    "apache-2.0",
+    "open-source"
+  ],
+  "publisher": {
+    "name": "nexu-io",
+    "url": "https://github.com/nexu-io"
+  },
+  "resource_url": "https://github.com/nexu-io/opendesign-tv",
+  "download_url": "https://github.com/nexu-io/opendesign-tv/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/nexu-io/opendesign-tv/blob/HEAD/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Apache-2.0 self-hosted studio (Node.js 22.19+); optional paid model subscriptions available via OpenDesign Go."
+  },
+  "procedure": [
+    "Clone https://github.com/nexu-io/opendesign-tv.",
+    "Install dependencies with Node.js 22.19+ and start the local studio.",
+    "Direct scenes on the canvas using the 3D Director Desk and bundled video templates."
+  ],
+  "stats": {
+    "count": "200+ video templates, 22 local AI agents",
+    "size": "",
+    "formats": [
+      "MP4",
+      "WebP",
+      "Node.js"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/socialFi_sensei/status/2134869052757782746",
+    "author": "@socialFi_sensei",
+    "published_at": "2026-12-21T04:30:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 80,
+    "why": "Apache-2.0 open-source video production canvas with 3D Director Desk and 200+ reusable templates."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/nexu-io/opendesign-tv/HEAD/docs/assets/readme/opentv-hero.webp",
+    "alt": "OpenTV infinite canvas and 3D Director Desk interface",
+    "credit": "nexu-io"
+  },
+  "verification": {
+    "checked_at": "2026-12-21T08:32:48Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/webp, 320006 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-21T08:32:48Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-21T08:32:48Z",
+  "history": [
+    {
+      "operation_id": "8db01279-add8-478d-9f89-e783a819a557",
+      "action": "submit",
+      "at": "2026-12-21T08:32:48Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "9ed2a73ad7c292350a18a53787a924d5056ea5faabb87592618fccde0a6e3d01",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
