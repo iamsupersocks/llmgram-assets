@@ -62,7 +62,7 @@
     "credit": "CodeByPinar"
   },
   "verification": {
-    "checked_at": "2026-12-21T08:32:34Z",
+    "checked_at": "2026-12-21T08:33:42Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -82,12 +82,12 @@
       "detail": "image/png, 21882 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-21T08:32:34Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-21T08:32:34Z",
+  "updated_at": "2026-12-21T08:33:42Z",
   "history": [
     {
       "operation_id": "bd82b0be-446a-4441-944e-f3e76e0e8991",
@@ -97,6 +97,15 @@
       "payload_sha256": "e5defee2ec1bd656cf884456aa2d4f89082212bbd2bbdcf51eea06e0fdaf1dd2",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "c05a5f93-b468-43cc-bc41-82d198366799",
+      "action": "update",
+      "at": "2026-12-21T08:33:42Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "6f769b54ff1bee639a05fe68db11f91266962c774cba16dc729d3ee3f7d2f6ae",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
