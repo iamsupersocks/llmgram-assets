@@ -1,0 +1,101 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-84700d03ab49",
+  "name": "MyMeshy",
+  "summary": "Local-first MIT-licensed AI 3D asset generation pipeline (text-to-3D, image-to-3D, and AI mesh texturing) with mesh cleanup, decimation, UV unwrapping, PBR texture baking, multi-format export, and an MCP server.",
+  "category": "tools",
+  "tags": [
+    "3d-generation",
+    "ai-3d",
+    "pbr",
+    "glb",
+    "mcp",
+    "local-first",
+    "mit"
+  ],
+  "publisher": {
+    "name": "Felippe (felippeomgt)",
+    "url": "https://github.com/felippeomgt"
+  },
+  "resource_url": "https://github.com/felippeomgt/mymeshy",
+  "download_url": "https://github.com/felippeomgt/mymeshy/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/felippeomgt/mymeshy/blob/HEAD/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT code; runs 100% locally on your GPU (check underlying downloaded model weights licenses separately)."
+  },
+  "procedure": [
+    "Clone https://github.com/felippeomgt/mymeshy.",
+    "Install Python 3.11 FastAPI backend and React frontend dependencies per README.",
+    "Run locally on an NVIDIA GPU to generate/texture meshes and export GLB, GLTF, OBJ, or FBX."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "GLB",
+      "GLTF",
+      "OBJ",
+      "FBX"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/ItsKiraExe/status/2134693303304007803",
+    "author": "@ItsKiraExe",
+    "published_at": "2026-12-20T16:51:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 83,
+    "why": "Complete local-first MIT 3D generation and PBR baking workflow with GLB/FBX/OBJ export and MCP integration."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/HZ_0PtmWoAAvLxc.jpg?name=orig",
+    "alt": "",
+    "credit": "@ItsKiraExe"
+  },
+  "verification": {
+    "checked_at": "2026-12-21T08:32:40Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 106058 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-21T08:32:40Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-21T08:32:40Z",
+  "history": [
+    {
+      "operation_id": "a8676a1f-7f5d-4a73-8fc2-0151945e4785",
+      "action": "submit",
+      "at": "2026-12-21T08:32:40Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "8e1d41e1a286a8d27d2bbb1128ade5e3d7066e11fdfee45688ff47e603433d4f",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
