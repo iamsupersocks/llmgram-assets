@@ -1,0 +1,102 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-fb7fc0b8d1c6",
+  "name": "glb2pixel",
+  "summary": "MIT-licensed tool that converts rigged 3D characters (GLB, FBX, .blend) into directional cel-shaded pixel-art sprite sheets and a playable Godot 4 scene via Blender, bundled with a CC0 test character and an Agent Skill.",
+  "category": "tools",
+  "tags": [
+    "3d-to-2d",
+    "pixel-art",
+    "sprites",
+    "blender",
+    "godot4",
+    "glb",
+    "mit"
+  ],
+  "publisher": {
+    "name": "CodeByPinar",
+    "url": "https://github.com/CodeByPinar"
+  },
+  "resource_url": "https://github.com/CodeByPinar/glb2pixel",
+  "download_url": "https://github.com/CodeByPinar/glb2pixel/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/CodeByPinar/glb2pixel/blob/HEAD/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT license; bundled test character Mina is CC0. Requires Blender for rendering."
+  },
+  "procedure": [
+    "Clone https://github.com/CodeByPinar/glb2pixel (or download ZIP).",
+    "Install Blender and follow the README CLI command on any rigged GLB, FBX, or .blend character.",
+    "Import the generated directional sprite sheets and Godot 4 SpriteFrames scene into Godot 4."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "GLB",
+      "FBX",
+      "BLEND",
+      "PNG",
+      "Godot 4 Scene"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/pinariisko/status/2134703166939689217",
+    "author": "@pinariisko",
+    "published_at": "2026-12-20T17:31:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 86,
+    "why": "Practical MIT 3D-to-pixel-art sprite pipeline with consistent multi-direction renders and direct Godot 4 scene export."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/CodeByPinar/glb2pixel/HEAD/samples/demo_godot.png",
+    "alt": "glb2pixel generated isometric pixel-art character running in a Godot 4 demo scene",
+    "credit": "CodeByPinar"
+  },
+  "verification": {
+    "checked_at": "2026-12-21T08:32:34Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 21882 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-21T08:32:34Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-21T08:32:34Z",
+  "history": [
+    {
+      "operation_id": "bd82b0be-446a-4441-944e-f3e76e0e8991",
+      "action": "submit",
+      "at": "2026-12-21T08:32:34Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "e5defee2ec1bd656cf884456aa2d4f89082212bbd2bbdcf51eea06e0fdaf1dd2",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
