@@ -59,7 +59,7 @@
     "credit": "ZSeven-W/op-studio"
   },
   "verification": {
-    "checked_at": "2026-12-22T08:37:20Z",
+    "checked_at": "2026-12-22T08:38:14Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -79,12 +79,12 @@
       "detail": "image/png, 715824 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-22T08:37:20Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-22T08:37:20Z",
+  "updated_at": "2026-12-22T08:38:14Z",
   "history": [
     {
       "operation_id": "59734f37-8f47-490a-9aa7-f92b0cdb864a",
@@ -94,6 +94,15 @@
       "payload_sha256": "0c1c8e70e41b3e7de21d524e581eb4a280276aa6d7cda7e8ec64f1edaef8b85f",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "28163e9a-ad14-4f56-a59b-78c1da43bcb5",
+      "action": "update",
+      "at": "2026-12-22T08:38:14Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "c7b842ee3d71c0a9f44777f121264a1a8d0bccd08f41ccff77a2c7453b71ddee",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
