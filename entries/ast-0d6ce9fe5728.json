@@ -60,7 +60,7 @@
     "credit": "owoevan-dev/sfx-skill"
   },
   "verification": {
-    "checked_at": "2026-12-22T08:37:36Z",
+    "checked_at": "2026-12-22T08:38:19Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -80,12 +80,12 @@
       "detail": "image/png, 28834 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-22T08:37:36Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-22T08:37:36Z",
+  "updated_at": "2026-12-22T08:38:19Z",
   "history": [
     {
       "operation_id": "de271c86-6fd7-4105-ba5f-66eabeb629e7",
@@ -95,6 +95,15 @@
       "payload_sha256": "33e2cdb12d3b3fd9478d76b33df3a47ecb97f5771bc95f209dc7f77d9dcce813",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "dacfa9a8-5a33-4bae-ba3b-7c677639d1a8",
+      "action": "update",
+      "at": "2026-12-22T08:38:19Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "6904db410976493cecaa262357c00722b65d75d27f8093b1be666b314de5dc3c",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
