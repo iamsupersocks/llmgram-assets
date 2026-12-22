@@ -1,0 +1,101 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-af56dccc738f",
+  "name": "Troodos Pond Footbridge (20K HDRI)",
+  "summary": "Unclipped 20K dusk HDRI of a wooden footbridge over a calm garden pond with clear twilight sky and surrounding trees (12 EVs dynamic range), downloadable in 1K to 20K EXR and HDR.",
+  "category": "hdri-environments",
+  "tags": [
+    "hdri",
+    "20k",
+    "cc0",
+    "dusk",
+    "outdoor",
+    "pond",
+    "nature",
+    "exr",
+    "blender"
+  ],
+  "publisher": {
+    "name": "Poly Haven",
+    "url": "https://polyhaven.com/"
+  },
+  "resource_url": "https://polyhaven.com/a/troodos_pond_footbridge",
+  "download_url": "https://polyhaven.com/a/troodos_pond_footbridge",
+  "access": {
+    "model": "free",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Public domain (CC0 1.0); no attribution or account required."
+  },
+  "procedure": [
+    "Open https://polyhaven.com/a/troodos_pond_footbridge.",
+    "Select desired resolution (1K, 2K, 4K, 8K, 16K, or 20K) and format (EXR or HDR).",
+    "Click Download to save the environment map directly without signing in."
+  ],
+  "stats": {
+    "count": "1 HDRI environment (6 resolutions: 1K–20K)",
+    "size": "Up to 1.75 GB (20K EXR) / 559 MB (20K HDR)",
+    "formats": [
+      "EXR",
+      "HDR"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/polyhaven/status/2134952102048764005",
+    "author": "@polyhaven",
+    "published_at": "2026-12-21T10:00:21Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 5,
+    "why": "Production-grade unclipped 20K CC0 HDRI (12 EVs) from Poly Haven with direct EXR/HDR downloads and zero friction."
+  },
+  "image": {
+    "url": "https://cdn.polyhaven.com/asset_img/thumbs/troodos_pond_footbridge.png?width=630&quality=95&v=577869bf",
+    "alt": "Troodos Pond Footbridge 20K dusk HDRI preview sphere and panorama",
+    "credit": "Poly Haven (Dimitrios Savva & Jarod Guest)"
+  },
+  "verification": {
+    "checked_at": "2026-12-22T08:37:03Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 481098 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-22T08:37:03Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-22T08:37:03Z",
+  "history": [
+    {
+      "operation_id": "1a2f1baa-e856-47a8-bd7a-284125c459d2",
+      "action": "submit",
+      "at": "2026-12-22T08:37:03Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "c2bf966bb282f552219eca5dec4dad05fa00a237114c607d9e1180ca37028030",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
