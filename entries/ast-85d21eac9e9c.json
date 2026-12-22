@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-85d21eac9e9c",
+  "name": "DeFormer Studio",
+  "summary": "Native macOS Apple Silicon SwiftUI app powered by Meta Research DeFormer (PyTorch MPS fp16) that splits audio tracks into 12 separate stems plus instrumental locally.",
+  "category": "audio-sfx",
+  "tags": [
+    "stem-separation",
+    "audio",
+    "macos",
+    "apple-silicon",
+    "deformer",
+    "music",
+    "non-commercial"
+  ],
+  "publisher": {
+    "name": "teyformstudio",
+    "url": "https://github.com/teyformstudio"
+  },
+  "resource_url": "https://github.com/teyformstudio/deformer-studio",
+  "download_url": "https://github.com/teyformstudio/deformer-studio/releases",
+  "access": {
+    "model": "research-only",
+    "license": "CC-BY-NC-4.0",
+    "license_url": "https://github.com/teyformstudio/deformer-studio/blob/HEAD/LICENSE",
+    "commercial_use": "no",
+    "signup_required": false,
+    "price": "$0 (non-commercial only)",
+    "notes": "Licensed under CC-BY-NC-4.0 (non-commercial, inherited from Meta Research DeFormer). Held pending PM decision on non-commercial audio tools."
+  },
+  "procedure": [
+    "Open https://github.com/teyformstudio/deformer-studio/releases on macOS 13.0+ (Apple Silicon).",
+    "Download the app or follow the Quick Start in the README to install local PyTorch MPS dependencies.",
+    "Drop an audio track into the app to separate 12 stems locally (non-commercial use only)."
+  ],
+  "stats": {
+    "count": "1 macOS Apple Silicon desktop app (12 stems + instrumental)",
+    "size": "",
+    "formats": [
+      "Audio stems"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/my_zen_guru/status/2135275800513712284",
+    "author": "@my_zen_guru",
+    "published_at": "2026-12-22T07:26:37Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 3,
+    "why": "Useful local 12-stem Apple Silicon separator, but restricted to CC-BY-NC-4.0 non-commercial use; kept on hold."
+  },
+  "image": {
+    "url": "https://opengraph.githubassets.com/9e2cf641b679536c4b2d7fd4e01a2c51761fe0baa8f95b4f6cb9175e09090ac6/teyformstudio/deformer-studio",
+    "alt": "Contribute to teyformstudio/deformer-studio development by creating an account on GitHub.",
+    "credit": "teyformstudio"
+  },
+  "verification": {
+    "checked_at": "2026-12-22T08:37:47Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 52730 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-22T08:37:47Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-22T08:37:47Z",
+  "history": [
+    {
+      "operation_id": "c3ac25ef-6243-48d0-a43f-88321235c5f5",
+      "action": "submit",
+      "at": "2026-12-22T08:37:47Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "9b69c2f64d51f7742f243fd0ca3f51ac1f562278ca6b1f9fead89d87e650120e",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
