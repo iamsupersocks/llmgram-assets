@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-0d6ce9fe5728",
+  "name": "sfx-skill",
+  "summary": "Open-source Agent Skill and Python pipeline that designs game and app sound effects as editable layers (attack, body, sub, tail) combining synthesis and CC0 field recordings, then renders variants, levels loudness, creates seamless loops, and exports for Unity/Godot without generative audio models.",
+  "category": "audio-sfx",
+  "tags": [
+    "sfx",
+    "sound-design",
+    "cc0",
+    "procedural-audio",
+    "unity",
+    "godot",
+    "python",
+    "mit"
+  ],
+  "publisher": {
+    "name": "owoevan-dev",
+    "url": "https://github.com/owoevan-dev"
+  },
+  "resource_url": "https://github.com/owoevan-dev/sfx-skill",
+  "download_url": "https://github.com/owoevan-dev/sfx-skill",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/owoevan-dev/sfx-skill/blob/HEAD/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT-licensed code using synthesis and CC0 field recordings; requires Python 3.10+."
+  },
+  "procedure": [
+    "Clone https://github.com/owoevan-dev/sfx-skill (requires Python 3.10+).",
+    "Install dependencies and load the skill into your coding agent or run its layered project files directly.",
+    "Edit sound layers, render leveled variations/loops, and export audio assets for Unity or Godot."
+  ],
+  "stats": {
+    "count": "1 open-source SFX synthesis & layering toolkit",
+    "size": "",
+    "formats": [
+      "WAV",
+      "Project files"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/yamatoke72/status/2134929995139285089",
+    "author": "@yamatoke72",
+    "published_at": "2026-12-21T08:32:30Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 4,
+    "why": "Deterministic, editable layered SFX design workflow combining synthesis and CC0 recordings under MIT, avoiding black-box audio generation."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/owoevan-dev/sfx-skill/HEAD/assets/brand/logo-1200.png",
+    "alt": "sfx-skill layered game sound effect design toolkit banner",
+    "credit": "owoevan-dev/sfx-skill"
+  },
+  "verification": {
+    "checked_at": "2026-12-22T08:37:36Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 28834 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-22T08:37:36Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-22T08:37:36Z",
+  "history": [
+    {
+      "operation_id": "de271c86-6fd7-4105-ba5f-66eabeb629e7",
+      "action": "submit",
+      "at": "2026-12-22T08:37:36Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "33e2cdb12d3b3fd9478d76b33df3a47ecb97f5771bc95f209dc7f77d9dcce813",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
