@@ -1,0 +1,109 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-c75f32663a87",
+  "name": "WebSfM",
+  "summary": "Open-source Structure-from-Motion and multi-view stereo photogrammetry running entirely locally in a browser tab. Reconstructs sparse/dense point clouds, meshes, DEMs and orthophotos without desktop installation or server uploads.",
+  "category": "tools",
+  "tags": [
+    "photogrammetry",
+    "sfm",
+    "3d-reconstruction",
+    "point-cloud",
+    "mesh",
+    "browser",
+    "webgpu",
+    "mit"
+  ],
+  "publisher": {
+    "name": "Felix Dahle",
+    "url": "https://github.com/fdahle"
+  },
+  "resource_url": "https://github.com/fdahle/websfm",
+  "download_url": "https://websfm.app/v/1.0.0/",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/fdahle/websfm/blob/HEAD/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT-licensed source code and free local browser app at websfm.app; images stay on-device."
+  },
+  "procedure": [
+    "Open https://websfm.app/v/1.0.0/ in a modern browser (or clone https://github.com/fdahle/websfm to run locally).",
+    "Load overlapping photographs from your machine (processed locally, never uploaded).",
+    "Run the Structure-from-Motion and MVS pipeline and export point clouds, meshes, DEMs, or orthophotos."
+  ],
+  "stats": {
+    "count": "1 browser app + open-source repository (v1.0.0)",
+    "size": "",
+    "formats": [
+      "Point clouds",
+      "3D meshes",
+      "DEM",
+      "Orthophotos"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/ssh4net/status/2135236751946027224",
+    "author": "@ssh4net",
+    "published_at": "2026-12-22T04:51:27Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://arxiv.org/abs/2612.31255",
+      "author": "Felix Dahle",
+      "published_at": null,
+      "kind": "article"
+    }
+  ],
+  "verdict": {
+    "score": 5,
+    "why": "Full local photogrammetry pipeline (SfM + MVS) in a browser tab under MIT with a companion paper and zero cloud upload."
+  },
+  "image": {
+    "url": "https://repository-images.githubusercontent.com/1274342022/ea8dbeff-e15c-4812-881e-7299e72f8817",
+    "alt": "WebSfM browser-based Structure-from-Motion 3D point cloud and camera reconstruction preview",
+    "credit": "Felix Dahle (fdahle/websfm)"
+  },
+  "verification": {
+    "checked_at": "2026-12-22T08:37:08Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 312390 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-22T08:37:08Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-22T08:37:08Z",
+  "history": [
+    {
+      "operation_id": "f52850a9-6827-4b46-a0ea-6908f21caaca",
+      "action": "submit",
+      "at": "2026-12-22T08:37:08Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "1ac6c9c8df1e70f5b086bad2ad69cddd3ecee3a2b3d6812bff74179835564bf7",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
