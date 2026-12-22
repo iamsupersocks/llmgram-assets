@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-660f5b9a7355",
+  "name": "OP Studio",
+  "summary": "Open-source AI-native desktop and WebAssembly editor (formerly OpenPencil, built in Rust and Jian) for vector UI design, interactive prototypes, and part-by-part editable 3D scenes with a built-in MCP server and GLB export.",
+  "category": "tools",
+  "tags": [
+    "vector-design",
+    "3d-editor",
+    "glb",
+    "prototyping",
+    "mcp",
+    "rust",
+    "mit"
+  ],
+  "publisher": {
+    "name": "ZSeven-W",
+    "url": "https://github.com/ZSeven-W"
+  },
+  "resource_url": "https://github.com/ZSeven-W/op-studio",
+  "download_url": "https://github.com/ZSeven-W/op-studio/releases/latest",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/ZSeven-W/op-studio/blob/HEAD/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT-licensed native desktop and WebAssembly builds; includes CLI and built-in MCP server."
+  },
+  "procedure": [
+    "Open https://github.com/ZSeven-W/op-studio/releases/latest.",
+    "Download the native desktop release for your OS (or build from source).",
+    "Create vector interfaces, prototypes, or editable 3D scenes and export 3D models to GLB."
+  ],
+  "stats": {
+    "count": "1 desktop + WebAssembly application",
+    "size": "",
+    "formats": [
+      "GLB",
+      "Vector / UI scenes"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/Brextherfx/status/2135239552545821118",
+    "author": "@Brextherfx",
+    "published_at": "2026-12-22T05:02:34Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 4,
+    "why": "Fast Rust-based MIT design and editable-3D editor with native GLB export and built-in MCP automation."
+  },
+  "image": {
+    "url": "https://repository-images.githubusercontent.com/1159938129/608ddb7a-b99a-4da1-ae2e-8e8abf6b2cc7",
+    "alt": "OP Studio vector design, prototyping, and 3D scene editor preview",
+    "credit": "ZSeven-W/op-studio"
+  },
+  "verification": {
+    "checked_at": "2026-12-22T08:37:20Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 715824 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-22T08:37:20Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-22T08:37:20Z",
+  "history": [
+    {
+      "operation_id": "59734f37-8f47-490a-9aa7-f92b0cdb864a",
+      "action": "submit",
+      "at": "2026-12-22T08:37:20Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "0c1c8e70e41b3e7de21d524e581eb4a280276aa6d7cda7e8ec64f1edaef8b85f",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
