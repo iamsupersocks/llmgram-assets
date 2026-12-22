@@ -69,7 +69,7 @@
     "credit": "Felix Dahle (fdahle/websfm)"
   },
   "verification": {
-    "checked_at": "2026-12-22T08:37:08Z",
+    "checked_at": "2026-12-22T08:38:02Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -89,12 +89,12 @@
       "detail": "image/png, 312390 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-22T08:37:08Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-22T08:37:08Z",
+  "updated_at": "2026-12-22T08:38:02Z",
   "history": [
     {
       "operation_id": "f52850a9-6827-4b46-a0ea-6908f21caaca",
@@ -104,6 +104,15 @@
       "payload_sha256": "1ac6c9c8df1e70f5b086bad2ad69cddd3ecee3a2b3d6812bff74179835564bf7",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "fb78d4e6-dab6-4de6-ad4f-db7399222c88",
+      "action": "update",
+      "at": "2026-12-22T08:38:02Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "3c58af6abf30bfee2d970607c8906f02908cfbd83ca195ff924a5f3c64ea31ee",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
