@@ -62,7 +62,7 @@
     "credit": "opopina/fashioncraft"
   },
   "verification": {
-    "checked_at": "2026-12-22T08:37:13Z",
+    "checked_at": "2026-12-22T08:38:08Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -82,12 +82,12 @@
       "detail": "image/png, 823940 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-22T08:37:13Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-22T08:37:13Z",
+  "updated_at": "2026-12-22T08:38:08Z",
   "history": [
     {
       "operation_id": "a8115091-b50f-4ae1-96a8-ebaac40868cc",
@@ -97,6 +97,15 @@
       "payload_sha256": "64c81f58b172fec74083316bcb661cd163913265e7586e23e5128011a5070581",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "d9ed7313-6a84-46cf-aaf3-2c75e87fdb6e",
+      "action": "update",
+      "at": "2026-12-22T08:38:08Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "6d1705bb8f3076a929064b68f520354dbbb5fbce4daa76916a6db7519ecc3787",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
