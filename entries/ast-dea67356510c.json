@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-dea67356510c",
+  "name": "mote.gs",
+  "summary": "MIT-licensed TypeScript and WGSL WebGPU engine that renders procedural planetary-scale worlds directly as Gaussian splats from density fields with no training, no terrain triangles, and no splat sorting.",
+  "category": "simulation",
+  "tags": [
+    "webgpu",
+    "gaussian-splatting",
+    "wgsl",
+    "procedural",
+    "rendering",
+    "mit",
+    "typescript"
+  ],
+  "publisher": {
+    "name": "3merillon",
+    "url": "https://github.com/3merillon"
+  },
+  "resource_url": "https://github.com/3merillon/mote",
+  "download_url": "https://mote.gs/",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/3merillon/mote/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT License; requires desktop Chrome or Edge 157+ with a WebGPU-capable GPU."
+  },
+  "procedure": [
+    "Try the live engine directly at https://mote.gs in desktop Chrome or Edge 157+.",
+    "Or clone https://github.com/3merillon/mote to inspect and build the TypeScript + WGSL renderer locally."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "TypeScript",
+      "WGSL",
+      "WebGPU"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/3merillon/status/2135482042615779486",
+    "author": "@3merillon",
+    "published_at": "2026-12-22T21:06:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 85,
+    "why": "Original MIT-licensed WebGPU Gaussian-splat terrain engine with zero training, clean WGSL source, and a working live demo."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/3merillon/mote/main/assets/media/overhang.jpg",
+    "alt": "mote.gs procedural WebGPU Gaussian splat terrain render",
+    "credit": "3merillon"
+  },
+  "verification": {
+    "checked_at": "2026-12-23T08:35:12Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": false,
+    "download": {
+      "ok": false,
+      "status": null,
+      "detail": "TimeoutError"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 102675 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-23T08:35:12Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-23T08:35:12Z",
+  "history": [
+    {
+      "operation_id": "be973015-1f95-4c8c-8cc7-7ed695f323cd",
+      "action": "submit",
+      "at": "2026-12-23T08:35:12Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "7a471e54dba4a02aa0be58eae10fd19695598e1bb5302517717d721cde4a7b07",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
