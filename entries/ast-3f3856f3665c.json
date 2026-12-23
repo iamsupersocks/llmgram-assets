@@ -1,0 +1,102 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-3f3856f3665c",
+  "name": "Sculta",
+  "summary": "Pure-Rust headless 3D polyhedral modeling engine (~1.7 MB native, ~0.8 MB WASM) built for AI agents as a fast alternative to headless Blender, with declarative Sculta-Pipe modeling, manifold CSG booleans, GLB export, CLI, and MCP server.",
+  "category": "tools",
+  "tags": [
+    "3d-modeling",
+    "rust",
+    "wasm",
+    "mcp",
+    "cli",
+    "glb",
+    "csg",
+    "agents"
+  ],
+  "publisher": {
+    "name": "wrong-nebula",
+    "url": "https://github.com/wrong-nebula"
+  },
+  "resource_url": "https://github.com/wrong-nebula/sculta",
+  "download_url": "https://github.com/wrong-nebula/sculta/releases",
+  "access": {
+    "model": "open-source",
+    "license": "GPL-3.0",
+    "license_url": "https://github.com/wrong-nebula/sculta/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "GNU GPL v3.0; commercial use permitted under copyleft terms for derivative works."
+  },
+  "procedure": [
+    "Open the Sculta GitHub repository or Releases page.",
+    "Download a prebuilt binary or build from source with Cargo (Rust).",
+    "Run via CLI, WASM, or connect its 4-tool MCP server to an AI agent to generate and export GLB meshes."
+  ],
+  "stats": {
+    "count": "",
+    "size": "~1.7 MB native binary / ~0.8 MB WASM",
+    "formats": [
+      "GLB",
+      "OBJ",
+      "STL",
+      "WASM"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/slash1sol/status/2135462429312344146",
+    "author": "@slash1sol",
+    "published_at": "2026-12-22T19:48:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 88,
+    "why": "Compact pure-Rust headless 3D modeling engine with manifold CSG, built-in preview renderer, and MCP server; strong lightweight alternative to headless Blender."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/wrong-nebula/sculta/main/assets/readme_hero.png",
+    "alt": "Sculta pure-Rust headless 3D modeling engine hero preview",
+    "credit": "wrong-nebula"
+  },
+  "verification": {
+    "checked_at": "2026-12-23T08:34:52Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 1269466 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-23T08:34:52Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-23T08:34:52Z",
+  "history": [
+    {
+      "operation_id": "b3f72f58-3968-4fe1-9436-c5d5ae56180e",
+      "action": "submit",
+      "at": "2026-12-23T08:34:52Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "04616dab369419e4ea3a093c79cf4e5fabf180cb81ed2d3b7761c360ccf4c580",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
