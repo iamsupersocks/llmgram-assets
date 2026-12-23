@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-fd0b8456d997",
+  "name": "Night Environment HDRI 012",
+  "summary": "CC0 360-degree night environment HDRI from ambientCG for photorealistic lighting and reflections, downloadable in 1K to 16K EXR/JPG resolutions with no signup.",
+  "category": "hdri-environments",
+  "tags": [
+    "hdri",
+    "night",
+    "environment",
+    "lighting",
+    "cc0",
+    "exr",
+    "ambientcg"
+  ],
+  "publisher": {
+    "name": "ambientCG",
+    "url": "https://ambientcg.com/"
+  },
+  "resource_url": "https://ambientcg.com/view?id=NightEnvironmentHDRI012",
+  "download_url": "https://ambientcg.com/get?file=NightEnvironmentHDRI012_4K.zip",
+  "access": {
+    "model": "free",
+    "license": "CC0-1.0",
+    "license_url": "https://ambientcg.com/license",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Public Domain (CC0 1.0); free for commercial and non-commercial use without attribution."
+  },
+  "procedure": [
+    "Open the Night Environment HDRI 012 page on ambientCG.",
+    "Choose the desired resolution (1K, 2K, 4K, 8K, 12K, or 16K).",
+    "Click the download button to get the ZIP archive directly without signing in."
+  ],
+  "stats": {
+    "count": "1 HDRI environment in 6 resolutions (1K–16K)",
+    "size": "",
+    "formats": [
+      "EXR",
+      "JPG",
+      "ZIP"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/ambientCG/status/2135390687999013178",
+    "author": "@ambientCG",
+    "published_at": "2026-12-22T15:03:08Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 90,
+    "why": "Clean CC0 night HDRI up to 16K from a trusted PBR/HDRI library with direct, no-signup downloads."
+  },
+  "image": {
+    "url": "https://ambientcg.com/api/metaimage-list?ratio=1.5&id=NightEnvironmentHDRI012",
+    "alt": "Night Environment HDRI 012 preview on ambientCG",
+    "credit": "ambientCG"
+  },
+  "verification": {
+    "checked_at": "2026-12-23T08:34:45Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 241691 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-23T08:34:45Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-23T08:34:45Z",
+  "history": [
+    {
+      "operation_id": "6fa9234f-00b9-42a8-862a-8964874f50ee",
+      "action": "submit",
+      "at": "2026-12-23T08:34:45Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "f3e940ca05f786cdd1cd3dde3e1d3ff54c373963b75fa679b6cffa5d3e30d566",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
