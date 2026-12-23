@@ -1,0 +1,101 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-13753316a997",
+  "name": "Threehalves V12 Simplified Open Model & URDF",
+  "summary": "Rigged humanoid robot 3D model (Draco-compressed GLB and two Blender 4.3 color-scheme .blend files) plus a simplified 37-link/36-joint URDF with OBJ visual and convex STL collision meshes for simulation and renders.",
+  "category": "3d-models",
+  "tags": [
+    "3d-model",
+    "robotics",
+    "urdf",
+    "blender",
+    "glb",
+    "rigged",
+    "simulation"
+  ],
+  "publisher": {
+    "name": "Satyress, Inc.",
+    "url": "https://github.com/SatyressRobotics"
+  },
+  "resource_url": "https://github.com/SatyressRobotics/Public",
+  "download_url": "https://github.com/SatyressRobotics/Public",
+  "access": {
+    "model": "research-only",
+    "license": "CC-BY-NC-SA-4.0",
+    "license_url": "https://github.com/SatyressRobotics/Public/blob/main/LICENSE.txt",
+    "commercial_use": "no",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "CC BY-NC-SA 4.0 (non-commercial, attribution and share-alike required). Publisher asks commercial users to contact info@satyress.com. Held pending PM decision on non-commercial assets."
+  },
+  "procedure": [
+    "Clone or download the SatyressRobotics/Public GitHub repository.",
+    "Open threehalves_v12_beige.blend or threehalves_v12_black.blend in Blender 4.3, load threehalves_v12.glb (Draco-compressed), or use urdf/threehalves_v12.urdf with its urdf/meshes/ folder."
+  ],
+  "stats": {
+    "count": "1 rigged robot model (2 .blend, 1 .glb, 1 URDF)",
+    "size": "",
+    "formats": [
+      "GLB",
+      "BLEND",
+      "URDF",
+      "OBJ",
+      "STL"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/satyressrobots/status/2135423637784248669",
+    "author": "@satyressrobots",
+    "published_at": "2026-12-22T17:14:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 76,
+    "why": "Well-packaged rigged robot model and URDF for simulation/Blender, but licensed CC BY-NC-SA 4.0 (non-commercial), so kept held."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/SatyressRobotics/Public/main/screenshot.PNG",
+    "alt": "Threehalves V12 URDF model in a web viewer",
+    "credit": "Satyress, Inc."
+  },
+  "verification": {
+    "checked_at": "2026-12-23T08:35:45Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 403927 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-23T08:35:45Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-23T08:35:45Z",
+  "history": [
+    {
+      "operation_id": "2e78450e-583a-4800-9260-ae342b020385",
+      "action": "submit",
+      "at": "2026-12-23T08:35:45Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "8ffd0dd97eba288ec3773bd58e579830d2bf4df9b1de5509d8b972e8a2d9f640",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
