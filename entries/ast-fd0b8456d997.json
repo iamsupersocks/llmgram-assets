@@ -60,7 +60,7 @@
     "credit": "ambientCG"
   },
   "verification": {
-    "checked_at": "2026-12-23T08:34:45Z",
+    "checked_at": "2026-12-23T08:35:51Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -80,12 +80,12 @@
       "detail": "image/jpg, 241691 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-23T08:34:45Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-23T08:34:45Z",
+  "updated_at": "2026-12-23T08:35:51Z",
   "history": [
     {
       "operation_id": "6fa9234f-00b9-42a8-862a-8964874f50ee",
@@ -95,6 +95,15 @@
       "payload_sha256": "f3e940ca05f786cdd1cd3dde3e1d3ff54c373963b75fa679b6cffa5d3e30d566",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "20475e8f-e783-41e0-a221-ef9a16d41d54",
+      "action": "update",
+      "at": "2026-12-23T08:35:51Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "bfc89f3a60d3892ab26cafc56799dad7ed70bba3d638a60cdd3a1319c106662e",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
