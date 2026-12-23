@@ -62,7 +62,7 @@
     "credit": "wrong-nebula"
   },
   "verification": {
-    "checked_at": "2026-12-23T08:34:52Z",
+    "checked_at": "2026-12-23T08:35:56Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -82,12 +82,12 @@
       "detail": "image/png, 1269466 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-23T08:34:52Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-23T08:34:52Z",
+  "updated_at": "2026-12-23T08:35:56Z",
   "history": [
     {
       "operation_id": "b3f72f58-3968-4fe1-9436-c5d5ae56180e",
@@ -97,6 +97,15 @@
       "payload_sha256": "04616dab369419e4ea3a093c79cf4e5fabf180cb81ed2d3b7761c360ccf4c580",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "e3752261-c16c-4a0f-8ace-099c015a8522",
+      "action": "update",
+      "at": "2026-12-23T08:35:56Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "c2db117271592e784740851dceb81333c156ae4b56cf1e13d1f2120184325469",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
