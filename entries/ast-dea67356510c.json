@@ -18,7 +18,7 @@
     "url": "https://github.com/3merillon"
   },
   "resource_url": "https://github.com/3merillon/mote",
-  "download_url": "https://mote.gs/",
+  "download_url": "https://github.com/3merillon/mote/archive/refs/heads/main.zip",
   "access": {
     "model": "open-source",
     "license": "MIT",
@@ -59,18 +59,18 @@
     "credit": "3merillon"
   },
   "verification": {
-    "checked_at": "2026-12-23T08:35:12Z",
+    "checked_at": "2026-12-23T08:36:14Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
       "status": 200,
       "detail": "reachable"
     },
-    "download_ok": false,
+    "download_ok": true,
     "download": {
-      "ok": false,
-      "status": null,
-      "detail": "TimeoutError"
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
     },
     "image_ok": true,
     "image": {
@@ -79,12 +79,12 @@
       "detail": "image/jpg, 102675 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-23T08:35:12Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-23T08:35:12Z",
+  "updated_at": "2026-12-23T08:36:14Z",
   "history": [
     {
       "operation_id": "be973015-1f95-4c8c-8cc7-7ed695f323cd",
@@ -94,6 +94,15 @@
       "payload_sha256": "7a471e54dba4a02aa0be58eae10fd19695598e1bb5302517717d721cde4a7b07",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "7ec4b2ee-f4c6-4a5d-bc16-e9ffd685984d",
+      "action": "update",
+      "at": "2026-12-23T08:36:14Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "69bb665b8f1cdafcc89a0aeef913e890fe10a90e2f7778912a244b736adb0d50",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
