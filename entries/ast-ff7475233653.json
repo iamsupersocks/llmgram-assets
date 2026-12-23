@@ -60,7 +60,7 @@
     "credit": "BvhMesh Authors (Peking University)"
   },
   "verification": {
-    "checked_at": "2026-12-23T08:35:05Z",
+    "checked_at": "2026-12-23T08:36:09Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -80,12 +80,12 @@
       "detail": "image/png, 1825981 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-23T08:35:05Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-23T08:35:05Z",
+  "updated_at": "2026-12-23T08:36:09Z",
   "history": [
     {
       "operation_id": "be9eccbe-6dfe-449a-b343-6ac61bf4f9fb",
@@ -95,6 +95,15 @@
       "payload_sha256": "e20a1724642110db49c1d9e61d8d470a4e98ca43e246414d007642bb9df8d152",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "c161d31e-4b39-4714-8362-c4bfbb8bdb28",
+      "action": "update",
+      "at": "2026-12-23T08:36:09Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "896948f6f0a79c204ea86fce19ea6b5598dc7f2e9cec4c736313f83db298a819",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
