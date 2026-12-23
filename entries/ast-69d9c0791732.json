@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-69d9c0791732",
+  "name": "CueTwin",
+  "summary": "MIT-licensed Windows desktop multi-track video editor built with Electron, React, and Remotion, featuring a local API/MCP for AI-driven undoable timeline editing and local Qwen3-TTS voice cloning.",
+  "category": "tools",
+  "tags": [
+    "video-editor",
+    "windows",
+    "mcp",
+    "voice-cloning",
+    "remotion",
+    "mit",
+    "open-source"
+  ],
+  "publisher": {
+    "name": "Athian Games (ar3emis)",
+    "url": "https://github.com/ar3emis"
+  },
+  "resource_url": "https://github.com/ar3emis/cuetwin",
+  "download_url": "https://github.com/ar3emis/cuetwin/releases/latest",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/ar3emis/cuetwin/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT License; Windows desktop installer available on GitHub Releases (v1.2.2). Optional third-party LLM/TTS API keys supported alongside local models."
+  },
+  "procedure": [
+    "Open https://github.com/ar3emis/cuetwin/releases/latest and download the Windows installer.",
+    "Install and launch CueTwin, then edit multi-track timelines manually or connect an AI agent via its local API/MCP."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "Windows Installer",
+      "MP4",
+      "Electron/Remotion"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/Sameek_Kundu/status/2135581768380211291",
+    "author": "@Sameek_Kundu",
+    "published_at": "2026-12-23T03:42:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 84,
+    "why": "MIT-licensed desktop video editor with prebuilt Windows releases, undoable agent timeline API, and local voice cloning."
+  },
+  "image": {
+    "url": "https://repository-images.githubusercontent.com/1386901872/f72daed4-f32c-472e-b894-3cfda2bd7ffc",
+    "alt": "CueTwin open-source Windows video editor preview",
+    "credit": "Athian Games"
+  },
+  "verification": {
+    "checked_at": "2026-12-23T08:35:25Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 370511 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-23T08:35:25Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-23T08:35:25Z",
+  "history": [
+    {
+      "operation_id": "fc84c166-5d6f-496f-9253-5363b5357dc9",
+      "action": "submit",
+      "at": "2026-12-23T08:35:25Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "5aad7005863989fce6dfcd66d540563036856f341fb0ed287d75cce60a61ec59",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
