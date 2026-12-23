@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-ff7475233653",
+  "name": "BvhMesh",
+  "summary": "MIT-licensed official code and Hugging Face weights for BvhMesh (ICLR 2027), a face-first flow-based framework that generates compact, artist-style 3D meshes with clean topology from point clouds or single images.",
+  "category": "models-weights",
+  "tags": [
+    "3d-mesh",
+    "mesh-generation",
+    "iclr-2027",
+    "mit",
+    "huggingface",
+    "weights",
+    "topology"
+  ],
+  "publisher": {
+    "name": "Peking University (sig-pku)",
+    "url": "https://github.com/sig-pku"
+  },
+  "resource_url": "https://github.com/sig-pku/BvhMesh",
+  "download_url": "https://huggingface.co/wst2001/BvhMesh",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/sig-pku/BvhMesh/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT license verified on both the GitHub repository and the Hugging Face weights card."
+  },
+  "procedure": [
+    "Clone https://github.com/sig-pku/BvhMesh and install the Python environment from the README.",
+    "Download pretrained model checkpoints from https://huggingface.co/wst2001/BvhMesh.",
+    "Run inference on point clouds or single images to export artist-style 3D meshes."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "Python",
+      "PyTorch",
+      "OBJ"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/ssh4net/status/2135589351509856318",
+    "author": "@ssh4net",
+    "published_at": "2026-12-23T04:12:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 86,
+    "why": "MIT-licensed code and weights for clean-topology, artist-style 3D mesh generation from images or point clouds."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/sig-pku/BvhMesh/main/assets/teaser.png",
+    "alt": "BvhMesh artist-style 3D mesh generation teaser",
+    "credit": "BvhMesh Authors (Peking University)"
+  },
+  "verification": {
+    "checked_at": "2026-12-23T08:35:05Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 1825981 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-23T08:35:05Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-23T08:35:05Z",
+  "history": [
+    {
+      "operation_id": "be9eccbe-6dfe-449a-b343-6ac61bf4f9fb",
+      "action": "submit",
+      "at": "2026-12-23T08:35:05Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "e20a1724642110db49c1d9e61d8d470a4e98ca43e246414d007642bb9df8d152",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
