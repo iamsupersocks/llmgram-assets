@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-dc7205fb31d0",
+  "name": "Lightflow for Blockbench (Reframed 0.2)",
+  "summary": "Free, open-source Blockbench rendering suite adding animatable lights, Material Studio, visual shader graph, scene links, terrain renderer, and high-resolution studio PNG/cinematic rendering directly inside Blockbench.",
+  "category": "tools",
+  "tags": [
+    "blockbench",
+    "rendering",
+    "shaders",
+    "lighting",
+    "3d",
+    "plugin",
+    "apache-2.0"
+  ],
+  "publisher": {
+    "name": "MidFord",
+    "url": "https://github.com/MidFord"
+  },
+  "resource_url": "https://github.com/MidFord/lightflow-blockbench",
+  "download_url": "https://github.com/MidFord/lightflow-blockbench/releases",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/MidFord/lightflow-blockbench/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Apache License 2.0; requires Blockbench 4.9+ with WebGL."
+  },
+  "procedure": [
+    "Open GitHub Releases for MidFord/lightflow-blockbench and download the release ZIP asset (e.g. lightflow-0.2.1.zip).",
+    "Extract the archive and open Blockbench (4.9 or newer).",
+    "Go to File -> Plugins -> Load Plugin from File and select lightflow_hub.js."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "JS",
+      "ZIP",
+      "PNG"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/ford_mid_wells/status/2135418280512999931",
+    "author": "@ford_mid_wells",
+    "published_at": "2026-12-22T16:52:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 89,
+    "why": "Permissively licensed (Apache-2.0) full rendering and shader-graph suite inside Blockbench with clear release packages and documentation."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/MidFord/lightflow-blockbench/main/assets/readme/0.2.0/hero/night-time-lightflow.webp",
+    "alt": "Lightflow for Blockbench night scene render preview",
+    "credit": "MidFord"
+  },
+  "verification": {
+    "checked_at": "2026-12-23T08:34:58Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/webp, 134656 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-23T08:34:58Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-23T08:34:58Z",
+  "history": [
+    {
+      "operation_id": "2e4ba1bb-1bde-476a-84a8-5524f84963f4",
+      "action": "submit",
+      "at": "2026-12-23T08:34:58Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "17308317816cc74c38262ce9db09b0ae03f06aebd5eb0ed1920a5e13629ffd17",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
