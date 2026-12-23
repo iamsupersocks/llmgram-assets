@@ -60,7 +60,7 @@
     "credit": "MidFord"
   },
   "verification": {
-    "checked_at": "2026-12-23T08:34:58Z",
+    "checked_at": "2026-12-23T08:36:03Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -80,12 +80,12 @@
       "detail": "image/webp, 134656 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-23T08:34:58Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-23T08:34:58Z",
+  "updated_at": "2026-12-23T08:36:03Z",
   "history": [
     {
       "operation_id": "2e4ba1bb-1bde-476a-84a8-5524f84963f4",
@@ -95,6 +95,15 @@
       "payload_sha256": "17308317816cc74c38262ce9db09b0ae03f06aebd5eb0ed1920a5e13629ffd17",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "ad829e4c-996a-49fd-a181-96a3415842e9",
+      "action": "update",
+      "at": "2026-12-23T08:36:03Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "c79c01d5f47c5a902b6370145ce97e7e4faf5868533c5a727ecdf7369157e996",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
