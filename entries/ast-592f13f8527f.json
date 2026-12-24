@@ -18,7 +18,7 @@
     "url": "https://www.heroicons-animated.com/"
   },
   "resource_url": "https://github.com/Aniket-508/heroicons-animated",
-  "download_url": "https://www.heroicons-animated.com/",
+  "download_url": "https://github.com/Aniket-508/heroicons-animated",
   "access": {
     "model": "freemium",
     "license": "MIT (free 316-icon GitHub/npm set)",
@@ -52,37 +52,37 @@
     "why": "Clean MIT-licensed animated Heroicons set (316 free on npm/GitHub) ready for web UIs, with optional Pro expansion."
   },
   "image": {
-    "url": "https://www.heroicons-animated.com/og.png",
-    "alt": "heroicons-animated preview banner",
+    "url": "https://opengraph.githubassets.com/cca2a6031ad51dcd2e99da4c70625780caf3760540a7cf3758a33b0192be4589/Aniket-508/heroicons-animated",
+    "alt": "heroicons-animated GitHub repository preview for 316 free MIT animated Heroicons",
     "credit": "Aniket Pawar / heroicons-animated"
   },
   "verification": {
-    "checked_at": "2026-12-24T08:38:35Z",
+    "checked_at": "2026-12-24T08:40:04Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
       "status": 200,
       "detail": "reachable"
     },
-    "download_ok": false,
+    "download_ok": true,
     "download": {
-      "ok": false,
-      "status": null,
-      "detail": "TimeoutError"
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
     },
-    "image_ok": false,
+    "image_ok": true,
     "image": {
-      "ok": false,
-      "status": null,
-      "detail": "TimeoutError"
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 79400 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-24T08:38:35Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-24T08:38:35Z",
+  "updated_at": "2026-12-24T08:40:04Z",
   "history": [
     {
       "operation_id": "5b4392cb-460d-4213-9caa-53d1e48c6fea",
@@ -92,6 +92,15 @@
       "payload_sha256": "8b0c58773a423acfa9b0c649be44b3bc218f65b324ea4482f74aae34a6507ce3",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "fa08a0df-2ed6-40e0-8f34-d9061e7b8f02",
+      "action": "update",
+      "at": "2026-12-24T08:40:04Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "73316f6a7092aa5086509500dc80090d0fa1f0a17cb641260012d3aa7ea38fb1",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
