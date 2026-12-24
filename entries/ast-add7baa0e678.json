@@ -62,7 +62,7 @@
     "credit": "Bhagath Premdeep / GamesB24"
   },
   "verification": {
-    "checked_at": "2026-12-24T08:38:26Z",
+    "checked_at": "2026-12-24T08:39:52Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -82,12 +82,12 @@
       "detail": "image/png, 219391 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-24T08:38:26Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-24T08:38:26Z",
+  "updated_at": "2026-12-24T08:39:52Z",
   "history": [
     {
       "operation_id": "9fb14829-e770-4426-88b7-5ee0c38fc832",
@@ -97,6 +97,15 @@
       "payload_sha256": "6a6fcf1e5c71f42d6902af7dffd5c9c09a53fc3e16636edcbbf4ecd6b1d9b044",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "66b3c79c-b86f-4dca-a57a-0a0f9c402731",
+      "action": "update",
+      "at": "2026-12-24T08:39:52Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "ceaaad8241a247078d49f1304a8541e628ee85b312e62d4e3cdf2f01f26a20d5",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
