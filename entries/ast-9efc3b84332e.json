@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-9efc3b84332e",
+  "name": "S2S3D (Scene-to-Scene Translation in 3D)",
+  "summary": "Open-source 3D scene re-texturing and relighting framework from Netflix (Paul Debevec et al.), UC Irvine, and CityU HK using video generative priors to translate full 3D scenes consistently.",
+  "category": "models-weights",
+  "tags": [
+    "3d",
+    "relighting",
+    "retexturing",
+    "scene-translation",
+    "apache-2.0",
+    "netflix",
+    "weights"
+  ],
+  "publisher": {
+    "name": "Yuheng Liu / UC Irvine & Netflix",
+    "url": "https://yuheng.ink/project-page/scene-to-scene/"
+  },
+  "resource_url": "https://github.com/yuhengliu02/scene-to-scene",
+  "download_url": "https://huggingface.co/Yuheng02/scene-to-scene",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/yuhengliu02/scene-to-scene/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": true,
+    "price": "$0",
+    "notes": "Code and weights are Apache-2.0. Downloading model weights from Hugging Face requires a free HF account (auto-gated repo)."
+  },
+  "procedure": [
+    "Clone https://github.com/yuhengliu02/scene-to-scene.",
+    "Accept the auto-gated Apache-2.0 repo on https://huggingface.co/Yuheng02/scene-to-scene to download checkpoints.",
+    "Run the inference pipeline on your 3D scene following the repository README."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "Python",
+      "PyTorch checkpoints"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/vexkern/status/2135831436431393157",
+    "author": "@vexkern",
+    "published_at": "2026-12-23T20:14:27Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 9,
+    "why": "Apache-2.0 code and weights from Netflix & UC Irvine for full 3D scene re-texturing and relighting, directly useful for 3D look-dev pipelines."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/yuhengliu02/scene-to-scene/main/res/banner.png",
+    "alt": "S2S3D banner showing 3D scene-to-scene relighting and re-texturing results",
+    "credit": "yuhengliu02 / UC Irvine & Netflix"
+  },
+  "verification": {
+    "checked_at": "2026-12-24T08:37:59Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 1699368 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-24T08:37:59Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-24T08:37:59Z",
+  "history": [
+    {
+      "operation_id": "41f2f9f3-482d-4035-91d6-c813b838035d",
+      "action": "submit",
+      "at": "2026-12-24T08:37:59Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "cd49b0b7ef7cd975e250c94e6d7078cebcdf5c1b26c93031392aa0566bb0ebe0",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
