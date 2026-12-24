@@ -1,0 +1,103 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-c55073305b44",
+  "name": "icons-d2",
+  "summary": "Open-source multi-platform icon library bundling 14,263 icons across 12 styles (Solar, Pixelarticons, withicons Sticker, Vadivam) plus animated icons for React, React Native, Swift, Flutter, and Android.",
+  "category": "icons-ui",
+  "tags": [
+    "icons",
+    "svg",
+    "ui",
+    "react",
+    "flutter",
+    "swift",
+    "android",
+    "mit",
+    "cc-by-4.0"
+  ],
+  "publisher": {
+    "name": "godwin159",
+    "url": "https://github.com/godwin159"
+  },
+  "resource_url": "https://github.com/godwin159/icons-d2",
+  "download_url": "https://github.com/godwin159/icons-d2",
+  "access": {
+    "model": "open-source",
+    "license": "MIT (wrapper); Solar icons CC-BY-4.0, Pixelarticons/withicons/Vadivam MIT",
+    "license_url": "https://github.com/godwin159/icons-d2/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Wrapper and 3 icon sets are MIT; Solar set (10,157 icons by 480 Design) is CC BY 4.0 and requires attribution."
+  },
+  "procedure": [
+    "Open https://github.com/godwin159/icons-d2.",
+    "Install the target package for React, React Native, Swift, Flutter, or Android, or run scripts/generate-icons.mjs from source."
+  ],
+  "stats": {
+    "count": "14,263 icons in 12 styles",
+    "size": "",
+    "formats": [
+      "TSX",
+      "SVG",
+      "Swift",
+      "Flutter",
+      "Android XML"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/shafranofficial/status/2135803537754030343",
+    "author": "@shafranofficial",
+    "published_at": "2026-12-23T18:23:35Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 83,
+    "why": "Large 14k+ multi-platform icon distribution from four well-known open icon sets with clear per-set licensing."
+  },
+  "image": {
+    "url": "https://opengraph.githubassets.com/4e7e63668a3d99a80ee15643b343c6595fb9e0f4830eb24415a0d1bf2a081da5/godwin159/icons-d2",
+    "alt": "icons-d2 GitHub repository card for 14,263 multi-platform open-source icons",
+    "credit": "godwin159"
+  },
+  "verification": {
+    "checked_at": "2026-12-24T08:38:31Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 69014 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-24T08:38:31Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-24T08:38:31Z",
+  "history": [
+    {
+      "operation_id": "97f4d7d9-0221-4c6b-b7cc-a79e8a743bec",
+      "action": "submit",
+      "at": "2026-12-24T08:38:31Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "554d3cef8aa38b91119c4504eba3b7840b14476c4f91b2ee37f3497cc707ae10",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
