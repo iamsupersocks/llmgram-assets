@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-9e8f74dda904",
+  "name": "ZONOS3-Small",
+  "summary": "Zyphra's Apache-2.0 61B-total / 3.9B-active MoE audio-language model unifying text-to-speech (TTS), speech recognition (ASR), and audio understanding across 100+ speech languages with a 44.1 kHz audio codec.",
+  "category": "models-weights",
+  "tags": [
+    "tts",
+    "asr",
+    "audio",
+    "speech",
+    "moe",
+    "apache-2.0",
+    "safetensors",
+    "gguf",
+    "zyphra"
+  ],
+  "publisher": {
+    "name": "Zyphra",
+    "url": "https://www.zyphra.com/our-work/zonos3-small"
+  },
+  "resource_url": "https://huggingface.co/Zyphra/ZONOS3-Small",
+  "download_url": "https://huggingface.co/Zyphra/ZONOS3-Small/tree/main",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://huggingface.co/Zyphra/ZONOS3-Small/blob/main/README.md",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Apache-2.0 open weights in safetensors and GGUF formats; 61B total / 3.9B active MoE requires server-class GPU memory."
+  },
+  "procedure": [
+    "Download weights from https://huggingface.co/Zyphra/ZONOS3-Small (safetensors or GGUF).",
+    "Install the inference library and Studio UI from https://github.com/Zyphra/ZONOS3-Small."
+  ],
+  "stats": {
+    "count": "61B total / 3.9B active parameters, 100+ languages",
+    "size": "",
+    "formats": [
+      "safetensors",
+      "GGUF"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/JustAIToday/status/2135743412808933868",
+    "author": "@JustAIToday",
+    "published_at": "2026-12-23T14:24:40Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 88,
+    "why": "Permissive Apache-2.0 44.1 kHz TTS/ASR/audio-omni weights in safetensors and GGUF with companion open training dataset."
+  },
+  "image": {
+    "url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Zyphra/ZONOS3-Small.png",
+    "alt": "Zyphra ZONOS3-Small Hugging Face model card thumbnail",
+    "credit": "Zyphra / Hugging Face"
+  },
+  "verification": {
+    "checked_at": "2026-12-24T08:38:19Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 356002 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-24T08:38:19Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-24T08:38:19Z",
+  "history": [
+    {
+      "operation_id": "98d43796-56d4-4de7-a7d6-dda695b8089f",
+      "action": "submit",
+      "at": "2026-12-24T08:38:19Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "36ecc5b4de16907535cc82572334b9a073f0f629909c96c11cac8be3342e7d82",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
