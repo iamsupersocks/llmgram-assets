@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-4dcab83fabfa",
+  "name": "Aarfontein Night HDRI",
+  "summary": "Free 24K unclipped night-sky HDRI captured in the South African Karoo (5 hours outside Cape Town) showing soft starlight, a vivid Milky Way, Magellanic Clouds, and natural green horizon airglow.",
+  "category": "hdri-environments",
+  "tags": [
+    "hdri",
+    "night",
+    "milky-way",
+    "stars",
+    "sky",
+    "cc0",
+    "24k",
+    "polyhaven"
+  ],
+  "publisher": {
+    "name": "Poly Haven (Greg Zaal)",
+    "url": "https://polyhaven.com/"
+  },
+  "resource_url": "https://polyhaven.com/a/aarfontein_night",
+  "download_url": "https://polyhaven.com/a/aarfontein_night",
+  "access": {
+    "model": "free",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "CC0 public domain; no attribution required, unrestricted commercial use."
+  },
+  "procedure": [
+    "Open https://polyhaven.com/a/aarfontein_night.",
+    "Select desired resolution (1K to 24K) and format (EXR or HDR) and click Download."
+  ],
+  "stats": {
+    "count": "1 HDRI",
+    "size": "",
+    "formats": [
+      "EXR",
+      "HDR"
+    ],
+    "cadence": "single release"
+  },
+  "source": {
+    "url": "https://x.com/polyhaven/status/2135676876135752165",
+    "author": "@polyhaven",
+    "published_at": "2026-12-23T10:00:20Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 92,
+    "why": "Unclipped 24K CC0 night-sky HDRI from Poly Haven with authentic airglow and Milky Way lighting, directly usable in any 3D renderer."
+  },
+  "image": {
+    "url": "https://cdn.polyhaven.com/asset_img/thumbs/aarfontein_night.png?width=630&quality=95",
+    "alt": "Aarfontein Night 24K HDRI preview showing Milky Way and horizon airglow over rocky Karoo terrain",
+    "credit": "Poly Haven / Greg Zaal"
+  },
+  "verification": {
+    "checked_at": "2026-12-24T08:38:14Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 486434 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-24T08:38:14Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-24T08:38:14Z",
+  "history": [
+    {
+      "operation_id": "347bb683-1519-40b4-a444-2da7a715c8d9",
+      "action": "submit",
+      "at": "2026-12-24T08:38:14Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "fdeeead955f04a0279c2c94ac97f381d0c3e2b6681b7391ac7173f1a49290fb4",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
