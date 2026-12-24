@@ -50,7 +50,7 @@
   },
   "related_sources": [],
   "verdict": {
-    "score": 9,
+    "score": 90,
     "why": "Apache-2.0 code and weights from Netflix & UC Irvine for full 3D scene re-texturing and relighting, directly useful for 3D look-dev pipelines."
   },
   "image": {
@@ -59,7 +59,7 @@
     "credit": "yuhengliu02 / UC Irvine & Netflix"
   },
   "verification": {
-    "checked_at": "2026-12-24T08:37:59Z",
+    "checked_at": "2026-12-24T08:39:41Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -79,12 +79,12 @@
       "detail": "image/png, 1699368 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-24T08:37:59Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-24T08:37:59Z",
+  "updated_at": "2026-12-24T08:39:41Z",
   "history": [
     {
       "operation_id": "41f2f9f3-482d-4035-91d6-c813b838035d",
@@ -94,6 +94,15 @@
       "payload_sha256": "cd49b0b7ef7cd975e250c94e6d7078cebcdf5c1b26c93031392aa0566bb0ebe0",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "f105acfc-29cd-48f7-ae17-77f2d2fa13e4",
+      "action": "update",
+      "at": "2026-12-24T08:39:41Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "b1d6812114356e4dd222b0fb4b83e248d28c8bf6d15061a31ba6df41d57b90b1",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
