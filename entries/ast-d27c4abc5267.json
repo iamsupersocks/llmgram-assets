@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-d27c4abc5267",
+  "name": "Concat",
+  "summary": "Free, AGPL-3.0 cross-platform video editor (macOS, Windows, Linux, Android) with built-in auto-captions, voice isolation, text-to-speech, background removal, keyframe animations, and MCP support.",
+  "category": "tools",
+  "tags": [
+    "video-editor",
+    "open-source",
+    "agpl-3.0",
+    "voice-isolation",
+    "captions",
+    "keyframes",
+    "mcp"
+  ],
+  "publisher": {
+    "name": "jub0t",
+    "url": "https://github.com/jub0t/Concat"
+  },
+  "resource_url": "https://github.com/jub0t/Concat",
+  "download_url": "https://github.com/jub0t/Concat/releases",
+  "access": {
+    "model": "open-source",
+    "license": "AGPL-3.0",
+    "license_url": "https://github.com/jub0t/Concat/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "AGPL-3.0 copyleft applies to modified/networked source code; exported video creations are free to use commercially."
+  },
+  "procedure": [
+    "Download the latest desktop or Android build from https://github.com/jub0t/Concat/releases.",
+    "Install and run locally; optional MCP server lets AI agents drive edits."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "Android"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/howtopam/status/2135783882826121580",
+    "author": "@howtopam",
+    "published_at": "2026-12-23T17:05:29Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 82,
+    "why": "Full-featured open-source CapCut alternative with local voice isolation, captions, background removal, and MCP automation."
+  },
+  "image": {
+    "url": "https://cdn.jsdelivr.net/gh/jub0t/Concat@main/assets/editor.png",
+    "alt": "Concat open-source video editor timeline and preview interface",
+    "credit": "jub0t"
+  },
+  "verification": {
+    "checked_at": "2026-12-24T08:38:56Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 1756758 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-24T08:38:56Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-24T08:38:56Z",
+  "history": [
+    {
+      "operation_id": "77dbd0e2-10fc-4046-8789-e7770d270788",
+      "action": "submit",
+      "at": "2026-12-24T08:38:56Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "8debf569acb2bfa51f3e96eb6bf6de586578500c92470a97c64d1bdbf18dd535",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
