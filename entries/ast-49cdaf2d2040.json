@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-49cdaf2d2040",
+  "name": "SFX MCP",
+  "summary": "CLI and MCP server generating ~1,600 named WAV game/video sound effects (door kicks, snow footsteps, whooshes, etc.) layered from a 2.6 GB corpus of real CC0 audio recordings.",
+  "category": "audio-sfx",
+  "tags": [
+    "sfx",
+    "audio",
+    "wav",
+    "cc0",
+    "mcp",
+    "cli",
+    "gamedev"
+  ],
+  "publisher": {
+    "name": "Superwheat",
+    "url": "https://github.com/superwheat/sfx-mcp"
+  },
+  "resource_url": "https://github.com/superwheat/sfx-mcp",
+  "download_url": "https://github.com/superwheat/sfx-mcp",
+  "access": {
+    "model": "free",
+    "license": "CC0 (audio recordings); code license unspecified",
+    "license_url": null,
+    "commercial_use": "unknown",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "HELD: README confirms all underlying recordings in samples/ are CC0, but the repository has no LICENSE file or package.json license field for the tool's source code."
+  },
+  "procedure": [
+    "Requires Node 20+. Run: npm install -g --allow-git=root github:superwheat/sfx-mcp",
+    "Run `sfx download` to fetch the 2.6 GB CC0 recording corpus (or let it download on demand).",
+    "Generate WAVs via `sfx generate <sound-name>` or connect as an MCP server (`sfx mcp`)."
+  ],
+  "stats": {
+    "count": "~1,600 named sounds",
+    "size": "2.6 GB recording corpus",
+    "formats": [
+      "WAV"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/Superwheat_/status/2135846503357043121",
+    "author": "@Superwheat_",
+    "published_at": "2026-12-23T21:14:19Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 85,
+    "why": "Very practical CC0-recording-backed WAV SFX generator for games and AI agents; held pending explicit code license on the GitHub repo."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/superwheat/sfx-mcp/main/demo.jpg",
+    "alt": "SFX MCP demo thumbnail comparing generated game sound effects",
+    "credit": "Superwheat"
+  },
+  "verification": {
+    "checked_at": "2026-12-24T08:39:02Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 149467 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-24T08:39:02Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-24T08:39:02Z",
+  "history": [
+    {
+      "operation_id": "d9ba2742-4810-49f5-a74d-f794d0d108fe",
+      "action": "submit",
+      "at": "2026-12-24T08:39:02Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "d02614bceada467391b7da57058fdc8d343d5545e1f57395e85c11f3d24fbeb9",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
