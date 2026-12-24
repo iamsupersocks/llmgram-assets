@@ -60,7 +60,7 @@
     "credit": "Zyphra / Hugging Face"
   },
   "verification": {
-    "checked_at": "2026-12-24T08:38:19Z",
+    "checked_at": "2026-12-24T08:39:46Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -80,12 +80,12 @@
       "detail": "image/png, 356002 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-24T08:38:19Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-24T08:38:19Z",
+  "updated_at": "2026-12-24T08:39:46Z",
   "history": [
     {
       "operation_id": "98d43796-56d4-4de7-a7d6-dda695b8089f",
@@ -95,6 +95,15 @@
       "payload_sha256": "36ecc5b4de16907535cc82572334b9a073f0f629909c96c11cac8be3342e7d82",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "5084d151-2224-448a-a1c9-6f9bfc1b374b",
+      "action": "update",
+      "at": "2026-12-24T08:39:46Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "947e90efe9220e9213044e10b79dbb886f2346f3b9a50d273b62d22bd4e4debc",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
