@@ -1,0 +1,97 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-592f13f8527f",
+  "name": "heroicons-animated (Free MIT Set)",
+  "summary": "Animated Heroicons component library offering 316 free MIT-licensed animated SVG icons on GitHub/npm, with a paid Pro expansion on heroicons-animated.com reaching 2,740 icons across 6 styles.",
+  "category": "icons-ui",
+  "tags": [
+    "icons",
+    "animated-icons",
+    "svg",
+    "heroicons",
+    "react",
+    "mit",
+    "freemium"
+  ],
+  "publisher": {
+    "name": "Aniket Pawar",
+    "url": "https://www.heroicons-animated.com/"
+  },
+  "resource_url": "https://github.com/Aniket-508/heroicons-animated",
+  "download_url": "https://www.heroicons-animated.com/",
+  "access": {
+    "model": "freemium",
+    "license": "MIT (free 316-icon GitHub/npm set)",
+    "license_url": "https://github.com/Aniket-508/heroicons-animated/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 for 316 MIT icons; paid Pro tier for 2,740 icons on heroicons-animated.com",
+    "notes": "The 316 core animated Heroicons are MIT on GitHub/npm; additional v2 styles and icons require Pro."
+  },
+  "procedure": [
+    "Browse or copy icons at https://www.heroicons-animated.com or install the MIT set from https://github.com/Aniket-508/heroicons-animated."
+  ],
+  "stats": {
+    "count": "316 free icons (2,740 total with Pro)",
+    "size": "",
+    "formats": [
+      "React",
+      "SVG"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/alaymanguy/status/2135832396075618612",
+    "author": "@alaymanguy",
+    "published_at": "2026-12-23T20:18:16Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 84,
+    "why": "Clean MIT-licensed animated Heroicons set (316 free on npm/GitHub) ready for web UIs, with optional Pro expansion."
+  },
+  "image": {
+    "url": "https://www.heroicons-animated.com/og.png",
+    "alt": "heroicons-animated preview banner",
+    "credit": "Aniket Pawar / heroicons-animated"
+  },
+  "verification": {
+    "checked_at": "2026-12-24T08:38:35Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": false,
+    "download": {
+      "ok": false,
+      "status": null,
+      "detail": "TimeoutError"
+    },
+    "image_ok": false,
+    "image": {
+      "ok": false,
+      "status": null,
+      "detail": "TimeoutError"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-24T08:38:35Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-24T08:38:35Z",
+  "history": [
+    {
+      "operation_id": "5b4392cb-460d-4213-9caa-53d1e48c6fea",
+      "action": "submit",
+      "at": "2026-12-24T08:38:35Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "8b0c58773a423acfa9b0c649be44b3bc218f65b324ea4482f74aae34a6507ce3",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
