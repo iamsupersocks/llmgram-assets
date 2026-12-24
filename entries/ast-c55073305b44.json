@@ -63,7 +63,7 @@
     "credit": "godwin159"
   },
   "verification": {
-    "checked_at": "2026-12-24T08:38:31Z",
+    "checked_at": "2026-12-24T08:39:58Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -83,12 +83,12 @@
       "detail": "image/png, 69014 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-24T08:38:31Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-24T08:38:31Z",
+  "updated_at": "2026-12-24T08:39:58Z",
   "history": [
     {
       "operation_id": "97f4d7d9-0221-4c6b-b7cc-a79e8a743bec",
@@ -98,6 +98,15 @@
       "payload_sha256": "554d3cef8aa38b91119c4504eba3b7840b14476c4f91b2ee37f3497cc707ae10",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "81187059-259a-430c-89b5-6ba39cce13ad",
+      "action": "update",
+      "at": "2026-12-24T08:39:58Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "e716c15f5974e7229f447d68ae24958e142b1b76fcc34ff4d49e0daec7d164a3",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
