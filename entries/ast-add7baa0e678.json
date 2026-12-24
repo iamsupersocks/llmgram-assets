@@ -1,0 +1,102 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-add7baa0e678",
+  "name": "MeshForge",
+  "summary": "Local, MIT-licensed image-to-3D generator (TripoSR) paired with a Blender-style Three.js browser editor supporting mesh sculpting, UV unwrapping, texture painting, landscape layout, and GLB/glTF/OBJ+MTL import.",
+  "category": "tools",
+  "tags": [
+    "3d",
+    "image-to-3d",
+    "triposr",
+    "threejs",
+    "mesh-editor",
+    "mit",
+    "local",
+    "glb"
+  ],
+  "publisher": {
+    "name": "Bhagath Premdeep (GamesB24)",
+    "url": "https://github.com/GamesB24"
+  },
+  "resource_url": "https://github.com/GamesB24/Eitrion_Meshforge_prototype-1",
+  "download_url": "https://github.com/GamesB24/Eitrion_Meshforge_prototype-1",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/GamesB24/Eitrion_Meshforge_prototype-1/blob/main/LICENSE-MIT.txt",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT-licensed editor and TripoSR local pipeline; optional cloud adapter and AI agent plugin require your own API keys."
+  },
+  "procedure": [
+    "Clone https://github.com/GamesB24/Eitrion_Meshforge_prototype-1.",
+    "Follow the README to start the local FastAPI backend and Three.js browser viewport.",
+    "Drop an image to generate a 3D mesh locally or import GLB/glTF/OBJ+MTL assets to edit."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "GLB",
+      "glTF",
+      "OBJ+MTL",
+      ".mfproj"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/BhagathPrerjrz/status/2135669153461678517",
+    "author": "@BhagathPrerjrz",
+    "published_at": "2026-12-23T09:29:35Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 81,
+    "why": "Clean MIT local image-to-3D + browser mesh/sculpt/UV editor with rigged GLB preview and zero cloud lock-in."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/GamesB24/Eitrion_Meshforge_prototype-1/main/meshforge-proto/docs/img/ui_viewport.png",
+    "alt": "MeshForge browser 3D viewport showing local mesh editing interface",
+    "credit": "Bhagath Premdeep / GamesB24"
+  },
+  "verification": {
+    "checked_at": "2026-12-24T08:38:26Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 219391 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-24T08:38:26Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-24T08:38:26Z",
+  "history": [
+    {
+      "operation_id": "9fb14829-e770-4426-88b7-5ee0c38fc832",
+      "action": "submit",
+      "at": "2026-12-24T08:38:26Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "6a6fcf1e5c71f42d6902af7dffd5c9c09a53fc3e16636edcbbf4ecd6b1d9b044",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
