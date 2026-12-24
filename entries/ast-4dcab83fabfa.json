@@ -59,7 +59,7 @@
     "credit": "Poly Haven / Greg Zaal"
   },
   "verification": {
-    "checked_at": "2026-12-24T08:38:14Z",
+    "checked_at": "2026-12-24T08:39:36Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -79,12 +79,12 @@
       "detail": "image/png, 486434 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-24T08:38:14Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-24T08:38:14Z",
+  "updated_at": "2026-12-24T08:39:36Z",
   "history": [
     {
       "operation_id": "347bb683-1519-40b4-a444-2da7a715c8d9",
@@ -94,6 +94,15 @@
       "payload_sha256": "fdeeead955f04a0279c2c94ac97f381d0c3e2b6681b7391ac7173f1a49290fb4",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "5e90e141-6845-4fd8-885e-b00ec881391e",
+      "action": "update",
+      "at": "2026-12-24T08:39:36Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "59e68a588df31be2fab145a00d7b5ee571c93abbef187e6748f660c94af767be",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
