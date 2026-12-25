@@ -58,7 +58,7 @@
     "credit": "@makersWIS / Bingeljell"
   },
   "verification": {
-    "checked_at": "2026-12-25T08:37:02Z",
+    "checked_at": "2026-12-25T08:37:49Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -78,12 +78,12 @@
       "detail": "image/jpg, 31539 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-25T08:37:02Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-25T08:37:02Z",
+  "updated_at": "2026-12-25T08:37:49Z",
   "history": [
     {
       "operation_id": "7f3f6cd0-c90d-491d-92d3-dbcbc42cc531",
@@ -93,6 +93,15 @@
       "payload_sha256": "e8a95e66357142734a005685e23483a9d0396f6a51b46976525d97dca65c0b6c",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "93277f30-1d0a-4e13-9d52-118e3b9aafbc",
+      "action": "update",
+      "at": "2026-12-25T08:37:49Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "1db28940b62711e1b700871f2e4982f056c19061371fb14e10ce583ed8d43ded",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
