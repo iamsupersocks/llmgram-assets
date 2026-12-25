@@ -59,7 +59,7 @@
     "credit": "@GrhmRst"
   },
   "verification": {
-    "checked_at": "2026-12-25T08:37:10Z",
+    "checked_at": "2026-12-25T08:38:01Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -79,12 +79,12 @@
       "detail": "image/jpg, 63451 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-25T08:37:10Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-25T08:37:10Z",
+  "updated_at": "2026-12-25T08:38:01Z",
   "history": [
     {
       "operation_id": "3052b12e-0862-4484-8574-b0e506183a1e",
@@ -94,6 +94,15 @@
       "payload_sha256": "ed4cf936cd506584a82539ae869873fbd2b0f14a96f4a91730716298b4494aa8",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "425030b4-6cf1-43d6-9372-00c203101fd1",
+      "action": "update",
+      "at": "2026-12-25T08:38:01Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "14cc07860447fb2cffa3421660ca792994e0f01a8bb6f65dd5e4168259164144",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
