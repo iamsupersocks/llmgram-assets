@@ -58,7 +58,7 @@
     "credit": "XATHTAX"
   },
   "verification": {
-    "checked_at": "2026-12-25T08:36:55Z",
+    "checked_at": "2026-12-25T08:37:44Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -78,12 +78,12 @@
       "detail": "image/png, 38073 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-25T08:36:55Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-25T08:36:55Z",
+  "updated_at": "2026-12-25T08:37:44Z",
   "history": [
     {
       "operation_id": "1247bcdf-1231-4c25-9a5d-29f3e84a4486",
@@ -93,6 +93,15 @@
       "payload_sha256": "a061be45ddcd3fa8482250242a4f03926081eadef4d262039955714ba460f081",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "d387b6df-80fb-477a-88ec-f795726c3d4b",
+      "action": "update",
+      "at": "2026-12-25T08:37:44Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "61ca0a299f8d12e4d98d0f5b46ad3f6f793745808a845017f16273e2e7c7ef28",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
