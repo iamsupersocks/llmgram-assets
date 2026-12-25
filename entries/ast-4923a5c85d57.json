@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-4923a5c85d57",
+  "name": "FLUX 04 — 15 Free Pixel Art Effects",
+  "summary": "Pack of 15 animated 64×64 pixel art VFX (24 frames each at 40 FPS) delivered as transparent PNG sprite sheets and ready-to-use Godot 4 scenes.",
+  "category": "images-video",
+  "tags": [
+    "pixel-art",
+    "vfx",
+    "sprites",
+    "godot-4",
+    "2d",
+    "cc0"
+  ],
+  "publisher": {
+    "name": "XATHTAX",
+    "url": "https://xathtax.itch.io/"
+  },
+  "resource_url": "https://xathtax.itch.io/flux04effects",
+  "download_url": "https://xathtax.itch.io/flux04effects",
+  "access": {
+    "model": "free",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "CC0 1.0 Universal, commercial use and modification allowed without attribution. Generative AI assisted with code and procedural pixel art; no AI required at runtime."
+  },
+  "procedure": [
+    "Open https://xathtax.itch.io/flux04effects",
+    "Click Download Now and choose 'No thanks, just take me to the downloads'",
+    "Unzip the pack to access the 15 PNG sprite sheets and Godot 4 scene files"
+  ],
+  "stats": {
+    "count": "15 animated effects (24 frames each, 64×64 px, 40 FPS)",
+    "size": "",
+    "formats": [
+      "PNG",
+      "TSCN (Godot 4)"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/XATHTAX/status/2136350924386029864",
+    "author": "@XATHTAX",
+    "published_at": "2026-12-25T06:38:46Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 78,
+    "why": "Clean, immediately usable CC0 2D VFX pack with both PNG sprite sheets and Godot 4 scenes; AI-assisted creation clearly disclosed."
+  },
+  "image": {
+    "url": "https://img.itch.zone/aW1nLzM0Nzk0MDA2LnBuZw==/original/MFcul2.png",
+    "alt": "FLUX 04 animated pixel art VFX sprite pack preview",
+    "credit": "XATHTAX"
+  },
+  "verification": {
+    "checked_at": "2026-12-25T08:36:55Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 38073 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-25T08:36:55Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-25T08:36:55Z",
+  "history": [
+    {
+      "operation_id": "1247bcdf-1231-4c25-9a5d-29f3e84a4486",
+      "action": "submit",
+      "at": "2026-12-25T08:36:55Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "a061be45ddcd3fa8482250242a4f03926081eadef4d262039955714ba460f081",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
