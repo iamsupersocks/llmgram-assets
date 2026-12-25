@@ -59,7 +59,7 @@
     "credit": "Poly Haven"
   },
   "verification": {
-    "checked_at": "2026-12-25T08:36:55Z",
+    "checked_at": "2026-12-25T08:37:40Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -79,12 +79,12 @@
       "detail": "image/png, 168089 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-25T08:36:55Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-25T08:36:55Z",
+  "updated_at": "2026-12-25T08:37:40Z",
   "history": [
     {
       "operation_id": "bce29a78-0959-4ec2-940a-6e566222ed63",
@@ -94,6 +94,15 @@
       "payload_sha256": "2faad95a2353f29defbd3efe653a74adbc04fce552ad03b647931f1b801a6bc7",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "0bfaf988-55e4-44db-bddd-f8964417d59c",
+      "action": "update",
+      "at": "2026-12-25T08:37:40Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "7baabd87ebb69e358eca806c2dfb988e50bacc914b0b3f3bd7870463476bd7af",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
