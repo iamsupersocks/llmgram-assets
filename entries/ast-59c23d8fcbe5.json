@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-59c23d8fcbe5",
+  "name": "Granularity",
+  "summary": "Open-source GPU particle physics simulator for VFX artists supporting sand, mud, cloth, soft bodies, jelly, glass, and destruction with real-time interaction and Blender export.",
+  "category": "simulation",
+  "tags": [
+    "physics",
+    "simulation",
+    "gpu",
+    "vfx",
+    "blender",
+    "particles",
+    "gpl-3.0"
+  ],
+  "publisher": {
+    "name": "msa206",
+    "url": "https://github.com/msa206"
+  },
+  "resource_url": "https://github.com/msa206/Granularity",
+  "download_url": "https://github.com/msa206/Granularity/releases/tag/v0.2.2",
+  "access": {
+    "model": "open-source",
+    "license": "GPL-3.0-only",
+    "license_url": "https://github.com/msa206/Granularity/blob/main/LICENSING.md",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Software, shaders, and Blender add-on are GPL-3.0-only (copyleft applies to redistributed software modifications). Windows + NVIDIA GPU required."
+  },
+  "procedure": [
+    "Open https://github.com/msa206/Granularity/releases/tag/v0.2.2",
+    "Download Granularity-Windows.zip, Granularity-Blender.zip, and optionally Granularity-Examples.zip",
+    "Verify checksums with SHA256SUMS.txt, run Granularity on Windows with an NVIDIA GPU, and install the Blender add-on to import caches"
+  ],
+  "stats": {
+    "count": "",
+    "size": "~2.8 MB Windows binary + 2.5 MB Blender add-on + 14.8 MB examples",
+    "formats": [
+      "ZIP",
+      "TAR.GZ"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/artificialviews/status/2136379463298683061",
+    "author": "@artificialviews",
+    "published_at": "2026-12-25T08:32:10Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 86,
+    "why": "Standalone open-source GPU multi-material physics solver with prebuilt binaries, SHA256 checksums, examples, and a dedicated Blender add-on."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2136377394915078145/img/r_Gi3eK1SuzQTlFY.jpg",
+    "alt": "Granularity GPU physics simulation demo frame",
+    "credit": "@artificialviews / msa206"
+  },
+  "verification": {
+    "checked_at": "2026-12-25T08:36:58Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 78117 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-25T08:36:58Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-25T08:36:58Z",
+  "history": [
+    {
+      "operation_id": "f80e7555-90df-4ad5-a34b-1eb365086323",
+      "action": "submit",
+      "at": "2026-12-25T08:36:58Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "34a6bbb8e23e88b90d700c4c053309d2e200bc25838cef74e2050a873cb42836",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
