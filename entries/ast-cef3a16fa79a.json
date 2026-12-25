@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-cef3a16fa79a",
+  "name": "Saltwater Skies Vault (81 Beach HDRIs)",
+  "summary": "Collection of 81 South African beach HDRIs unlocked free on Poly Haven, covering sunny, overcast, sunrise, sunset, dusk, and night coastal lighting.",
+  "category": "hdri-environments",
+  "tags": [
+    "hdri",
+    "beach",
+    "coastal",
+    "environment",
+    "cc0",
+    "poly-haven",
+    "lighting"
+  ],
+  "publisher": {
+    "name": "Poly Haven",
+    "url": "https://polyhaven.com/"
+  },
+  "resource_url": "https://polyhaven.com/vaults/beach",
+  "download_url": "https://polyhaven.com/vaults/beach",
+  "access": {
+    "model": "free",
+    "license": "CC0-1.0",
+    "license_url": "https://polyhaven.com/license",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Unlocked via Poly Haven patron milestone (4,250 patrons). No attribution required."
+  },
+  "procedure": [
+    "Open https://polyhaven.com/vaults/beach",
+    "Select any of the 81 coastal HDRIs in the vault",
+    "Choose resolution (1K to 16K+) and format (EXR or HDR) and download directly without an account"
+  ],
+  "stats": {
+    "count": "81 HDRIs",
+    "size": "",
+    "formats": [
+      "EXR",
+      "HDR"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/polyhaven/status/2136376054369374257",
+    "author": "@polyhaven",
+    "published_at": "2026-12-25T08:18:37Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 95,
+    "why": "81 production-grade coastal HDRIs from Poly Haven, all CC0 with direct download and zero signup."
+  },
+  "image": {
+    "url": "https://cdn.polyhaven.com/vaults/beach.png?width=580&quality=95",
+    "alt": "Saltwater Skies Vault coastal HDRI collection preview on Poly Haven",
+    "credit": "Poly Haven"
+  },
+  "verification": {
+    "checked_at": "2026-12-25T08:36:55Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 168089 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-25T08:36:55Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-25T08:36:55Z",
+  "history": [
+    {
+      "operation_id": "bce29a78-0959-4ec2-940a-6e566222ed63",
+      "action": "submit",
+      "at": "2026-12-25T08:36:55Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "2faad95a2353f29defbd3efe653a74adbc04fce552ad03b647931f1b801a6bc7",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
