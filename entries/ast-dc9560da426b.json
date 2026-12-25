@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-dc9560da426b",
+  "name": "it-icons",
+  "summary": "Open-source developer & tech skill icon library (fork of skill-icons) with SVG output, interactive web builder, and framework support including React Native, Preact, and Qwik (v2.3.0).",
+  "category": "icons-ui",
+  "tags": [
+    "icons",
+    "svg",
+    "developer",
+    "react-native",
+    "preact",
+    "qwik",
+    "mit"
+  ],
+  "publisher": {
+    "name": "ouka-lab",
+    "url": "https://github.com/ouka-lab"
+  },
+  "resource_url": "https://github.com/ouka-lab/it-icons",
+  "download_url": "https://github.com/ouka-lab/it-icons/releases/tag/v2.3.0",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/ouka-lab/it-icons/blob/main/LICENSE",
+    "commercial_use": "restricted",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Repository code is MIT, but brand logos remain trademarks of their respective owners and Creative Commons-adapted icons retain their source licenses (see icon-licenses.md)."
+  },
+  "procedure": [
+    "Open https://github.com/ouka-lab/it-icons or the hosted icon builder",
+    "Select icons and theme (light/dark) or install v2.3.0 from GitHub/npm",
+    "Embed the generated SVG URL in READMEs/docs or import icons into your project"
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "SVG"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/ysknsid25/status/2136360281718878669",
+    "author": "@ysknsid25",
+    "published_at": "2026-12-25T07:15:57Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 75,
+    "why": "Actively maintained MIT fork of skill-icons with clear trademark/CC license documentation and fresh v2.3.0 framework icons."
+  },
+  "image": {
+    "url": "https://repository-images.githubusercontent.com/1457743758/a17eaf6e-e7ef-4e5f-a83e-b3abe2e18fe9",
+    "alt": "This is a fork from skill-icons. Showcase your skills on your Github readme or resumé with ease ✨ - ouka-lab/it-icons",
+    "credit": "ouka-lab"
+  },
+  "verification": {
+    "checked_at": "2026-12-25T08:37:06Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 251887 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-25T08:37:06Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-25T08:37:06Z",
+  "history": [
+    {
+      "operation_id": "19098b3a-a89b-4c18-9669-b90a64c2352a",
+      "action": "submit",
+      "at": "2026-12-25T08:37:06Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "5542ee87a5c199c95b6d5ec480b0d898007e8fb4bb37822133fea7300219a78f",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
