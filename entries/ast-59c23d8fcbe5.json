@@ -59,7 +59,7 @@
     "credit": "@artificialviews / msa206"
   },
   "verification": {
-    "checked_at": "2026-12-25T08:36:58Z",
+    "checked_at": "2026-12-25T08:37:44Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -79,12 +79,12 @@
       "detail": "image/jpg, 78117 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-25T08:36:58Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-25T08:36:58Z",
+  "updated_at": "2026-12-25T08:37:44Z",
   "history": [
     {
       "operation_id": "f80e7555-90df-4ad5-a34b-1eb365086323",
@@ -94,6 +94,15 @@
       "payload_sha256": "34a6bbb8e23e88b90d700c4c053309d2e200bc25838cef74e2050a873cb42836",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "aa526c35-7e32-4d74-9356-4f3fd8f8f81d",
+      "action": "update",
+      "at": "2026-12-25T08:37:44Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "ce170a42c495567b9c18ac83a4d555ad8ef9dcaacf1e9710c529f50dc705c8e6",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
