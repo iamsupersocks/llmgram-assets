@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-7f80fe843476",
+  "name": "AssetFurnace (image-to-3dlab)",
+  "summary": "Local open-source text/image-to-3D character pipeline that chains open 3D models (Pixal3D, TRELLIS.2, Hunyuan3D, SF3D), auto-rigs 21 animations, and bakes game-ready GLBs on Apple Silicon or NVIDIA GPUs.",
+  "category": "tools",
+  "tags": [
+    "3d",
+    "auto-rig",
+    "glb",
+    "pipeline",
+    "apple-silicon",
+    "nvidia",
+    "apache-2.0"
+  ],
+  "publisher": {
+    "name": "Bingeljell",
+    "url": "https://github.com/Bingeljell"
+  },
+  "resource_url": "https://github.com/Bingeljell/image-to-3dlab",
+  "download_url": "https://github.com/Bingeljell/image-to-3dlab/releases/tag/v0.8.0",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/Bingeljell/image-to-3dlab/blob/main/LICENSE",
+    "commercial_use": "restricted",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Pipeline code is Apache-2.0, but downstream 3D model weights (e.g. Hunyuan3D, TRELLIS.2, Pixal3D, SF3D) retain their own licenses and commercial terms; AssetFurnace records each asset's license."
+  },
+  "procedure": [
+    "Clone https://github.com/Bingeljell/image-to-3dlab (v0.8.0)",
+    "Run install.sh (macOS/Linux) or install.ps1 (Windows) to set up dependencies",
+    "Run the local pipeline from a prompt or reference image to generate a textured, rigged, animated GLB"
+  ],
+  "stats": {
+    "count": "21 auto-rigged animation moves",
+    "size": "",
+    "formats": [
+      "GLB"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/makersWIS/status/2136376637948100763",
+    "author": "@makersWIS",
+    "published_at": "2026-12-25T08:20:57Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 88,
+    "why": "Mature (1.5k+ stars) local Apache-2.0 pipeline turning prompts/images into rigged, animated game-ready GLBs with per-asset license tracking."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/tweet_video_thumb/HaXvOXmXQAA-RSu.jpg",
+    "alt": "AssetFurnace rigged and animated 3D character pipeline preview",
+    "credit": "@makersWIS / Bingeljell"
+  },
+  "verification": {
+    "checked_at": "2026-12-25T08:37:02Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 31539 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-25T08:37:02Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-25T08:37:02Z",
+  "history": [
+    {
+      "operation_id": "7f3f6cd0-c90d-491d-92d3-dbcbc42cc531",
+      "action": "submit",
+      "at": "2026-12-25T08:37:02Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "e8a95e66357142734a005685e23483a9d0396f6a51b46976525d97dca65c0b6c",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
