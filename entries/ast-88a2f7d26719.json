@@ -1,0 +1,97 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-88a2f7d26719",
+  "name": "Yushala",
+  "summary": "Free Hindustani classical riyaz studio (Android & web) with 112 ragas, 61 taals, dual tanpura, tabla, harmonium, swarmandal, pitch tuner, room reverb, and local WAV recording.",
+  "category": "music",
+  "tags": [
+    "music",
+    "audio",
+    "hindustani",
+    "tanpura",
+    "tabla",
+    "samples",
+    "android"
+  ],
+  "publisher": {
+    "name": "Soumyadeep Sarkar",
+    "url": "https://github.com/soumyadeepsarkar-2004"
+  },
+  "resource_url": "https://github.com/soumyadeepsarkar-2004/Yushala",
+  "download_url": "https://github.com/soumyadeepsarkar-2004/Yushala/releases/tag/v1.3.1",
+  "access": {
+    "model": "free",
+    "license": "Unspecified (claims MIT/CC0 samples)",
+    "license_url": null,
+    "commercial_use": "unknown",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "HELD: Author describes Yushala as open-source with MIT/CC0 acoustic samples, but the GitHub repo currently lacks a root LICENSE file and README license section."
+  },
+  "procedure": [
+    "Open https://yushala.vercel.app for the web app or download Yushala-v1.3.1-release.apk from GitHub Releases"
+  ],
+  "stats": {
+    "count": "112 ragas, 61 taals",
+    "size": "14 MB APK",
+    "formats": [
+      "APK",
+      "WAV"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/yushalastudio/status/2136165692781261230",
+    "author": "@yushalastudio",
+    "published_at": "2026-12-24T18:22:43Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Rich niche acoustic music tool and sample-backed studio, held pending an explicit root LICENSE file confirming code and sample terms."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2136165172238848000/img/rh6FI5xqG2HO2gTl.jpg",
+    "alt": "",
+    "credit": "@yushalastudio"
+  },
+  "verification": {
+    "checked_at": "2026-12-25T08:36:37Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 40844 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-25T08:36:37Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-25T08:36:37Z",
+  "history": [
+    {
+      "operation_id": "391a98bf-a23b-4729-b1c8-5bfaed38a58e",
+      "action": "submit",
+      "at": "2026-12-25T08:36:37Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "15b2146e81c0ea005e6088077038ed500102450de84414e24881f73704d95730",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
