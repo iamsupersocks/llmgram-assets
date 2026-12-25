@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-d322a3368e69",
+  "name": "CRT TV & Monitor Toolkit (Unreal Engine 5)",
+  "summary": "Blueprint-only physical CRT television and monitor system for Unreal Engine 5.8 featuring multi-TV support, animated remote control, native OSD, live CCTV input, dynamic Lumen screen lighting, 4 playable maps, 3 screensavers, and 4 performance tiers.",
+  "category": "tools",
+  "tags": [
+    "unreal-engine",
+    "ue5",
+    "crt",
+    "shader",
+    "blueprint",
+    "lumen",
+    "cc0"
+  ],
+  "publisher": {
+    "name": "Graham Rust (rustygraham)",
+    "url": "https://github.com/rustygraham"
+  },
+  "resource_url": "https://github.com/rustygraham/crt-tv-and-monitor",
+  "download_url": "https://github.com/rustygraham/crt-tv-and-monitor",
+  "access": {
+    "model": "open-source",
+    "license": "CC0-1.0",
+    "license_url": "https://github.com/rustygraham/crt-tv-and-monitor/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "CC0 1.0 Universal verified in repo LICENSE. Requires UE 5.8 (no C++ or third-party plugins); uses Holdout Composite with documented rendering caveats in README."
+  },
+  "procedure": [
+    "Clone or download ZIP from https://github.com/rustygraham/crt-tv-and-monitor",
+    "Open CRT_TV_Material.uproject in Unreal Engine 5.8",
+    "Migrate the Blueprint and material assets into your project following Docs/User Guide"
+  ],
+  "stats": {
+    "count": "4 playable maps, 3 screensavers, 4 quality tiers",
+    "size": "",
+    "formats": [
+      "UPROJECT",
+      "UASSET"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/GrhmRst/status/2136217217385587194",
+    "author": "@GrhmRst",
+    "published_at": "2026-12-24T21:47:28Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 84,
+    "why": "Complete, well-documented CC0 Blueprint-only UE5.8 CRT TV/monitor toolkit with dynamic Lumen light casting and zero plugin dependencies."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/HaVHRbtWwAA7us4.jpg",
+    "alt": "CRT TV & Monitor Toolkit in Unreal Engine 5 with dynamic Lumen lighting",
+    "credit": "@GrhmRst"
+  },
+  "verification": {
+    "checked_at": "2026-12-25T08:37:10Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 63451 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-25T08:37:10Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-25T08:37:10Z",
+  "history": [
+    {
+      "operation_id": "3052b12e-0862-4484-8574-b0e506183a1e",
+      "action": "submit",
+      "at": "2026-12-25T08:37:10Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "ed4cf936cd506584a82539ae869873fbd2b0f14a96f4a91730716298b4494aa8",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
