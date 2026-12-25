@@ -1,0 +1,101 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-82e2518e209e",
+  "name": "Camera Regions (Blender Add-on)",
+  "summary": "Blender 5.2+ add-on (v1.3.1) that places multiple aspect-ratio crop frames (16:9, 9:16, 1:1, 20 presets) inside one camera, rendering only the covered area once and saving pixel-exact crops to separate folders.",
+  "category": "tools",
+  "tags": [
+    "blender",
+    "addon",
+    "camera",
+    "rendering",
+    "cycles",
+    "eevee",
+    "gpl-3.0"
+  ],
+  "publisher": {
+    "name": "Marchups",
+    "url": "https://marchups.gumroad.com/"
+  },
+  "resource_url": "https://marchups.gumroad.com/l/camera-regions",
+  "download_url": "https://marchups.gumroad.com/l/camera-regions",
+  "access": {
+    "model": "free-with-signup",
+    "license": "GPL-3.0-or-later",
+    "license_url": "https://marchups.gumroad.com/l/camera-regions",
+    "commercial_use": "yes",
+    "signup_required": true,
+    "price": "$0+ (pay what you want)",
+    "notes": "GPL-3.0-or-later stated on the Gumroad product page. Requires Blender 5.2 or newer and an email address at Gumroad $0 checkout."
+  },
+  "procedure": [
+    "Open https://marchups.gumroad.com/l/camera-regions",
+    "Enter $0 (or a tip) in the Gumroad pay-what-you-want checkout and download the ZIP (29.9 KB)",
+    "Install the ZIP add-on in Blender 5.2+ (Cycles or EEVEE) and place crop presets in the camera view"
+  ],
+  "stats": {
+    "count": "20 aspect-ratio presets",
+    "size": "29.9 KB",
+    "formats": [
+      "ZIP",
+      "PNG",
+      "TIFF",
+      "OpenEXR"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/KojimaHelium/status/2136173483084411388",
+    "author": "@KojimaHelium",
+    "published_at": "2026-12-24T18:53:41Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 83,
+    "why": "Practical single-pass multi-aspect render add-on for Blender 5.2+ supporting Multi-Layer EXR, Cryptomatte, Cycles, and EEVEE under GPL-3.0-or-later."
+  },
+  "image": {
+    "url": "https://public-files.gumroad.com/ovo8bttxaxe11lauzxe0ln869o3e",
+    "alt": "Camera Regions Blender add-on multi-aspect crop frames preview",
+    "credit": "Marchups / @KojimaHelium"
+  },
+  "verification": {
+    "checked_at": "2026-12-25T08:37:09Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 333434 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-25T08:37:09Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-25T08:37:09Z",
+  "history": [
+    {
+      "operation_id": "233d0c3c-7515-42a9-ac08-b7954efeb4fd",
+      "action": "submit",
+      "at": "2026-12-25T08:37:09Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "893c6718c07d9e7e89cf448bba30083bea10bc6af37af970129c990bb7a259e9",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
