@@ -48,7 +48,7 @@
   },
   "related_sources": [],
   "verdict": {
-    "score": 7,
+    "score": 70,
     "why": "Rich niche acoustic music tool and sample-backed studio, held pending an explicit root LICENSE file confirming code and sample terms."
   },
   "image": {
@@ -57,7 +57,7 @@
     "credit": "@yushalastudio"
   },
   "verification": {
-    "checked_at": "2026-12-25T08:36:37Z",
+    "checked_at": "2026-12-25T08:36:51Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -82,7 +82,7 @@
   "flags": [],
   "added_at": "2026-12-25T08:36:37Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-25T08:36:37Z",
+  "updated_at": "2026-12-25T08:36:51Z",
   "history": [
     {
       "operation_id": "391a98bf-a23b-4729-b1c8-5bfaed38a58e",
@@ -91,6 +91,15 @@
       "actor": "oauth:Cursor",
       "payload_sha256": "15b2146e81c0ea005e6088077038ed500102450de84414e24881f73704d95730",
       "result": "created",
+      "status": "candidate"
+    },
+    {
+      "operation_id": "8bc034aa-d0cd-47b9-8704-fb9db45b9d07",
+      "action": "update",
+      "at": "2026-12-25T08:36:51Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "698231450953abb71871f0cac71c352cc0e459bd3a4f74de804b477474b9782c",
+      "result": "updated",
       "status": "candidate"
     }
   ]
