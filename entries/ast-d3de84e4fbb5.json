@@ -1,0 +1,97 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-d3de84e4fbb5",
+  "name": "MakeASound",
+  "summary": "MIT-licensed C++20 library for platform-agnostic audio devices, MIDI, and audio plugin development. Backed by miniaudio across Core Audio, WASAPI, ALSA, PulseAudio, JACK, and AAudio, now with GPU-powered FFT visualizers for audio plugins.",
+  "category": "tools",
+  "tags": [
+    "cpp",
+    "audio",
+    "midi",
+    "dsp",
+    "audio-plugins",
+    "fft",
+    "library"
+  ],
+  "publisher": {
+    "name": "Eyal Amir",
+    "url": "https://github.com/eyalamirmusic"
+  },
+  "resource_url": "https://github.com/eyalamirmusic/makeasound",
+  "download_url": "https://github.com/eyalamirmusic/makeasound",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/eyalamirmusic/makeasound/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT license verified in root LICENSE file; C++20 source library."
+  },
+  "procedure": [
+    "Open https://github.com/eyalamirmusic/makeasound.",
+    "Clone or add the repository as a CMake dependency in your C++20 audio/plugin project."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "C++20 source library"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/EyalAmirMusic/status/2136542080336015450",
+    "author": "@EyalAmirMusic",
+    "published_at": "2026-12-25T19:18:21Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Permissive MIT C++20 audio/MIDI/plugin foundation with cross-platform device recovery and GPU FFT visualizer support."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2136541661266358272/img/0SlEXD7IWgmiI5Az.jpg",
+    "alt": "MakeASound C++20 audio plugin GPU FFT visualizer preview",
+    "credit": "@EyalAmirMusic"
+  },
+  "verification": {
+    "checked_at": "2026-12-26T08:30:32Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 113078 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-26T08:30:32Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-26T08:30:32Z",
+  "history": [
+    {
+      "operation_id": "8eee6b8a-61d4-4442-a95c-d15cf2fdfc66",
+      "action": "submit",
+      "at": "2026-12-26T08:30:32Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "8b797bd3e0b3ed8746261be9cb9f50baf7d7c3a6a8b55066b77c1ea4dc1ffc10",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
