@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-f382c96143a7",
+  "name": "Open Maker",
+  "summary": "AGPL-3.0 open-source local AI text-to-CAD studio for 3D printing on Mac and PC. Connects to your existing AI coding assistant to write parametric CAD models and export printable STL, 3MF, and STEP files.",
+  "category": "tools",
+  "tags": [
+    "cad",
+    "3d-printing",
+    "stl",
+    "3mf",
+    "step",
+    "parametric",
+    "ai-tools"
+  ],
+  "publisher": {
+    "name": "Afterlight Engineering",
+    "url": "https://github.com/afterlight-engineering"
+  },
+  "resource_url": "https://github.com/afterlight-engineering/open-maker",
+  "download_url": "https://github.com/afterlight-engineering/open-maker",
+  "access": {
+    "model": "open-source",
+    "license": "AGPL-3.0",
+    "license_url": "https://github.com/afterlight-engineering/open-maker/blob/main/LICENSE",
+    "commercial_use": "restricted",
+    "signup_required": false,
+    "price": "$0 (bring your own AI assistant/API key)",
+    "notes": "AGPL-3.0 license verified in root LICENSE file (copyleft applies to modified network services); beta release."
+  },
+  "procedure": [
+    "Open https://github.com/afterlight-engineering/open-maker (or https://open-maker.app/).",
+    "Install or clone on macOS or Windows/Linux and connect your AI assistant.",
+    "Generate parametric designs and export to STL, 3MF, or STEP."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "STL",
+      "3MF",
+      "STEP"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/hsianghui/status/2136701909746766021",
+    "author": "@hsianghui",
+    "published_at": "2026-12-26T05:53:27Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Clean local open-source parametric text-to-CAD pipeline exporting real engineering formats (STEP, 3MF, STL) for 3D printing."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/afterlight-engineering/open-maker/HEAD/docs/brand/banner-day.webp",
+    "alt": "Open Maker parametric 3D-printed CAD models showcase",
+    "credit": "Afterlight Engineering"
+  },
+  "verification": {
+    "checked_at": "2026-12-26T08:30:24Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/webp, 70266 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-26T08:30:24Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-26T08:30:24Z",
+  "history": [
+    {
+      "operation_id": "21fb55a0-0b24-4abd-9f5e-d535ee8ccea4",
+      "action": "submit",
+      "at": "2026-12-26T08:30:24Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "546da4077086b9a59202803b73d1f7637e0e87ce4041053c07f294258c3b80da",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
