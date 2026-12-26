@@ -60,7 +60,7 @@
     "credit": "DanimanX Studio"
   },
   "verification": {
-    "checked_at": "2026-12-26T08:30:07Z",
+    "checked_at": "2026-12-26T08:30:58Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -80,12 +80,12 @@
       "detail": "image/png, 781110 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-26T08:30:07Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-26T08:30:07Z",
+  "updated_at": "2026-12-26T08:30:58Z",
   "history": [
     {
       "operation_id": "eacd7761-629b-4d13-9544-03febdc45310",
@@ -95,6 +95,15 @@
       "payload_sha256": "3870d12448ca7aee47a113d027655486146f84b1bfa48b5a102462fd67197ebe",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "785d3cc4-d7b0-4b4d-9837-73806b9f3e5c",
+      "action": "update",
+      "at": "2026-12-26T08:30:58Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "6a0244acc5d44596ac23b6998142de8910599ce81fbbbf9d3f80b273f6b61441",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
