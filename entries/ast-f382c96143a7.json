@@ -60,7 +60,7 @@
     "credit": "Afterlight Engineering"
   },
   "verification": {
-    "checked_at": "2026-12-26T08:30:24Z",
+    "checked_at": "2026-12-26T08:31:06Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -80,12 +80,12 @@
       "detail": "image/webp, 70266 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-26T08:30:24Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-26T08:30:24Z",
+  "updated_at": "2026-12-26T08:31:06Z",
   "history": [
     {
       "operation_id": "21fb55a0-0b24-4abd-9f5e-d535ee8ccea4",
@@ -95,6 +95,15 @@
       "payload_sha256": "546da4077086b9a59202803b73d1f7637e0e87ce4041053c07f294258c3b80da",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "99354010-d80d-4061-8bbd-ee8d07ec2870",
+      "action": "update",
+      "at": "2026-12-26T08:31:06Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "0af1a3f22a14bb1f00f878c76920742ef26a190209df69bb7e475992c83e4b57",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
