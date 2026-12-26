@@ -58,7 +58,7 @@
     "credit": "Pandhu Wibowo"
   },
   "verification": {
-    "checked_at": "2026-12-26T08:30:07Z",
+    "checked_at": "2026-12-26T08:30:58Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -78,12 +78,12 @@
       "detail": "image/png, 1398284 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-26T08:30:07Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-26T08:30:07Z",
+  "updated_at": "2026-12-26T08:30:58Z",
   "history": [
     {
       "operation_id": "c8bcbc23-ee51-4fe9-a4ce-9537393cc0a7",
@@ -93,6 +93,15 @@
       "payload_sha256": "61b26efa9a3c113a6886b12b00ee5c59af0d596dc8b2404fbc4b259072623061",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "cc8c202c-3699-4647-abf4-7587169f6173",
+      "action": "update",
+      "at": "2026-12-26T08:30:58Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "38431af73ee9351d407861528655a888b5bec111f6fcd5ba4b819a6d4f0a3c66",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
