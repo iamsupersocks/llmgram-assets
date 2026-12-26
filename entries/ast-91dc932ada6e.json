@@ -1,0 +1,97 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-91dc932ada6e",
+  "name": "Fragor DAW",
+  "summary": "Apache-2.0 lightweight browser-based and collaborative DAW built for creating game music and sound effects, solo or live in the same project with up to seven collaborators. Includes a channel rack, piano roll, automation, effects, patterns, and playlist.",
+  "category": "tools",
+  "tags": [
+    "daw",
+    "audio",
+    "sfx",
+    "game-audio",
+    "music",
+    "browser",
+    "collaborative"
+  ],
+  "publisher": {
+    "name": "ArtFacility",
+    "url": "https://github.com/ArtFacility"
+  },
+  "resource_url": "https://github.com/ArtFacility/Fragor-DAW",
+  "download_url": "https://github.com/ArtFacility/Fragor-DAW",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/ArtFacility/Fragor-DAW/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Apache-2.0 license verified in root LICENSE file; self-hostable browser DAW with multiplayer sessions."
+  },
+  "procedure": [
+    "Open https://github.com/ArtFacility/Fragor-DAW.",
+    "Clone the repository and follow the README instructions to run locally or self-host for multiplayer sessions."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "Web app (source)"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/ArtFacility/status/2136607528213454996",
+    "author": "@ArtFacility",
+    "published_at": "2026-12-25T23:38:25Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Rare Apache-2.0 browser DAW with real-time multiplayer tailored for indie game SFX and music production."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/ArtFacility/Fragor-DAW/HEAD/assets/screenshots/playlist-game-preview.png",
+    "alt": "Fragor DAW playlist and game preview interface",
+    "credit": "ArtFacility"
+  },
+  "verification": {
+    "checked_at": "2026-12-26T08:30:24Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 249547 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-26T08:30:24Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-26T08:30:24Z",
+  "history": [
+    {
+      "operation_id": "e179cb12-b30b-4b40-adb9-5d22fdc6c0c6",
+      "action": "submit",
+      "at": "2026-12-26T08:30:24Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "3e057abe4dc3e9094cdbb2494260a7b5cb0cee9f4c1b6b580c827b5004839038",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
