@@ -57,7 +57,7 @@
     "credit": "ArtFacility"
   },
   "verification": {
-    "checked_at": "2026-12-26T08:30:24Z",
+    "checked_at": "2026-12-26T08:31:06Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -77,12 +77,12 @@
       "detail": "image/png, 249547 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-26T08:30:24Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-26T08:30:24Z",
+  "updated_at": "2026-12-26T08:31:06Z",
   "history": [
     {
       "operation_id": "e179cb12-b30b-4b40-adb9-5d22fdc6c0c6",
@@ -92,6 +92,15 @@
       "payload_sha256": "3e057abe4dc3e9094cdbb2494260a7b5cb0cee9f4c1b6b580c827b5004839038",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "0bf5b5fa-dc39-4fe1-b199-ec193abf35da",
+      "action": "update",
+      "at": "2026-12-26T08:31:06Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "8a8dd8c8349296c66e95d51c350144a0ce60ed63266278e830e8c7df8d146dcb",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
