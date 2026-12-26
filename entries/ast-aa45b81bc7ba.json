@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-aa45b81bc7ba",
+  "name": "Simple Bevel (Blender Add-on)",
+  "summary": "Open-source Blender 3.6–5.3 add-on that adds bevels by shader for baking normal maps without modifying mesh geometry. Supports per-edge width, bevel groups inside one object, flat edges on zero-thickness sheets, and one-click 16-bit TIFF normal baking in Cycles and Eevee.",
+  "category": "tools",
+  "tags": [
+    "blender",
+    "addon",
+    "normal-map",
+    "bevel",
+    "shader",
+    "baking",
+    "3d"
+  ],
+  "publisher": {
+    "name": "Iurii Kruglov",
+    "url": "https://github.com/IuriiKruglov"
+  },
+  "resource_url": "https://github.com/IuriiKruglov/SimpleBevel",
+  "download_url": "https://github.com/IuriiKruglov/SimpleBevel",
+  "access": {
+    "model": "open-source",
+    "license": "GPL-3.0",
+    "license_url": "https://github.com/IuriiKruglov/SimpleBevel/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 (also mirrored free on Gumroad)",
+    "notes": "GPL-3.0 open-source license verified in root LICENSE file; Blender 3.6 to 5.3, Cycles and Eevee."
+  },
+  "procedure": [
+    "Open https://github.com/IuriiKruglov/SimpleBevel (or the Gumroad mirror https://tricky3d.gumroad.com/l/SimpleBevel).",
+    "Download the add-on archive from the repository.",
+    "Install it in Blender (3.6–5.3) via Preferences → Add-ons → Install from Disk."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "Blender Add-on",
+      "16-bit TIFF"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/KruglovID/status/2136495904614162780",
+    "author": "@KruglovID",
+    "published_at": "2026-12-25T16:14:52Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 9,
+    "why": "Solves real production limitations of Blender's built-in Bevel shader for normal-map baking, with GPL-3.0 source and broad Blender 3.6–5.3 support."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/HaZbq88aQAEiEsR.jpg",
+    "alt": "Simple Bevel Blender add-on shader bevel normal map baking comparison",
+    "credit": "@KruglovID"
+  },
+  "verification": {
+    "checked_at": "2026-12-26T08:30:46Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 46678 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-26T08:30:46Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-26T08:30:46Z",
+  "history": [
+    {
+      "operation_id": "5c3983c0-9c08-41a9-97e9-6b13b8850851",
+      "action": "submit",
+      "at": "2026-12-26T08:30:46Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "fcddf5af28bfa99c11a4d1029f89c638f1691186b35ec6cecc3ec4e6a24990eb",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
