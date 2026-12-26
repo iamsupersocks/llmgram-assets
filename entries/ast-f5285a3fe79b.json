@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-f5285a3fe79b",
+  "name": "Asia 3D Assets",
+  "summary": "CC-BY-4.0 game-ready GLB 3D asset pack depicting everyday life in Indonesia and Southeast Asia: 11 Indonesian landmarks, motorbike taxis (ojol), buses, angkot, becak, rigged characters in traditional and work attire, swappable Asian faces/hairstyles, food stalls, a walkable shopping mall, and tropical street props.",
+  "category": "3d-models",
+  "tags": [
+    "3d-models",
+    "glb",
+    "indonesia",
+    "asia",
+    "characters",
+    "vehicles",
+    "architecture",
+    "cc-by-4.0"
+  ],
+  "publisher": {
+    "name": "Pandhu Wibowo",
+    "url": "https://github.com/PandhuWibowo"
+  },
+  "resource_url": "https://github.com/PandhuWibowo/asia-3d-assets",
+  "download_url": "https://github.com/PandhuWibowo/asia-3d-assets",
+  "access": {
+    "model": "open-source",
+    "license": "CC-BY-4.0",
+    "license_url": "https://github.com/PandhuWibowo/asia-3d-assets/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "CC-BY-4.0 (Attribution 4.0 International) verified in root LICENSE file; commercial use allowed with attribution."
+  },
+  "procedure": [
+    "Open https://github.com/PandhuWibowo/asia-3d-assets and browse CATALOG.md.",
+    "Clone the repository or download individual GLB asset files directly from GitHub."
+  ],
+  "stats": {
+    "count": "11 landmarks + vehicles, rigged characters, buildings, street props",
+    "size": "",
+    "formats": [
+      "GLB"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/Shuilks/status/2136728414761705675",
+    "author": "@Shuilks",
+    "published_at": "2026-12-26T07:38:47Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Rare, cohesive CC-BY-4.0 GLB library covering Southeast Asian / Indonesian street environments, vehicles, and rigged characters."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/PandhuWibowo/asia-3d-assets/HEAD/docs/village.png",
+    "alt": "Asia 3D Assets Indonesian village street scene preview",
+    "credit": "Pandhu Wibowo"
+  },
+  "verification": {
+    "checked_at": "2026-12-26T08:30:07Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 1398284 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-26T08:30:07Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-26T08:30:07Z",
+  "history": [
+    {
+      "operation_id": "c8bcbc23-ee51-4fe9-a4ce-9537393cc0a7",
+      "action": "submit",
+      "at": "2026-12-26T08:30:07Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "61b26efa9a3c113a6886b12b00ee5c59af0d596dc8b2404fbc4b259072623061",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
