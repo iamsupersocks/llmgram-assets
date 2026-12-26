@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-32f966d1941f",
+  "name": "Replicant Edge v2.0",
+  "summary": "MIT-licensed cyberpunk semi-modular percussion synthesizer plugin (VST3, AU, Standalone) for macOS, Windows, and Linux. Features dual 10-octave Tri/Sqr VCOs with 2x oversampling, VCO FM and hard sync, a 24dB ZDF ladder filter, a 24-point patch bay, an 8-step sequencer, and a preset archive.",
+  "category": "tools",
+  "tags": [
+    "vst3",
+    "au",
+    "synth",
+    "audio-plugin",
+    "percussion",
+    "modular",
+    "open-source"
+  ],
+  "publisher": {
+    "name": "DanimanX Studio",
+    "url": "https://github.com/DanimanX"
+  },
+  "resource_url": "https://github.com/DanimanX/ReplicantEdgy",
+  "download_url": "https://github.com/DanimanX/ReplicantEdgy/releases/tag/v2.0.0",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/DanimanX/ReplicantEdgy/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT license verified in root LICENSE file; prebuilt v2.0.0 binaries for Linux, macOS Universal, and Windows x64."
+  },
+  "procedure": [
+    "Open https://github.com/DanimanX/ReplicantEdgy/releases/tag/v2.0.0.",
+    "Download the zip for macOS Universal, Windows x64, or Linux x86_64.",
+    "Copy the VST3/AU plugin to your system plugin folder or run the standalone binary."
+  ],
+  "stats": {
+    "count": "",
+    "size": "3.4 MB (Win) / 8.5 MB (Linux) / 18.9 MB (macOS Universal)",
+    "formats": [
+      "VST3",
+      "AU",
+      "Standalone"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/DanimanX/status/2136586026940280921",
+    "author": "@DanimanX",
+    "published_at": "2026-12-25T22:12:59Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Complete cross-platform MIT percussion synth with prebuilt v2.0.0 VST3/AU/Standalone binaries and full DSP source code."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/DanimanX/ReplicantEdgy/HEAD/assets/replicantedgy_poster.png",
+    "alt": "Replicant Edge semi-modular cyberpunk percussion synthesizer UI",
+    "credit": "DanimanX Studio"
+  },
+  "verification": {
+    "checked_at": "2026-12-26T08:30:07Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 781110 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-26T08:30:07Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-26T08:30:07Z",
+  "history": [
+    {
+      "operation_id": "eacd7761-629b-4d13-9544-03febdc45310",
+      "action": "submit",
+      "at": "2026-12-26T08:30:07Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "3870d12448ca7aee47a113d027655486146f84b1bfa48b5a102462fd67197ebe",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
