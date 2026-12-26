@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-8987e4a1bde2",
+  "name": "TRELLIS.2 Turbo",
+  "summary": "MIT-licensed few-step distilled image-to-3D weights by Voyager built on Microsoft TRELLIS.2-4B. Generates textured GLB 3D meshes up to 4.5x faster (median 7.2s on H100), shipping both bf16 (10.3 GB) and int8 (5.3 GB) weights with a ComfyUI fast export workflow.",
+  "category": "models-weights",
+  "tags": [
+    "3d",
+    "image-to-3d",
+    "glb",
+    "mesh",
+    "trellis2",
+    "comfyui",
+    "open-weights"
+  ],
+  "publisher": {
+    "name": "Voyager",
+    "url": "https://huggingface.co/voyager-so"
+  },
+  "resource_url": "https://huggingface.co/voyager-so/TRELLIS.2-Turbo",
+  "download_url": "https://huggingface.co/voyager-so/TRELLIS.2-Turbo/tree/main",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://huggingface.co/voyager-so/TRELLIS.2-Turbo",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 (ungated MIT weights)",
+    "notes": "MIT license declared in Hugging Face model card metadata; ungated download; paired ComfyUI nodes at https://github.com/voyager-so/comfyui-voyager-trellis."
+  },
+  "procedure": [
+    "Open https://huggingface.co/voyager-so/TRELLIS.2-Turbo/tree/main.",
+    "Download the bf16 (10.3 GB) or int8 (5.3 GB) weights without signup.",
+    "Optionally install the ComfyUI pack from https://github.com/voyager-so/comfyui-voyager-trellis for fast GLB export."
+  ],
+  "stats": {
+    "count": "32 files (bf16 + int8 checkpoints)",
+    "size": "10.3 GB (bf16) / 5.3 GB (int8)",
+    "formats": [
+      "safetensors",
+      "GLB output"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/NotInYourFeed/status/2136575211839344692",
+    "author": "@NotInYourFeed",
+    "published_at": "2026-12-25T21:30:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 9,
+    "why": "Major speed-up for open-weights image-to-3D generation under permissive MIT license with quantized int8 weights and ComfyUI integration."
+  },
+  "image": {
+    "url": "https://huggingface.co/voyager-so/TRELLIS.2-Turbo/resolve/main/assets/gallery_4x4.jpg",
+    "alt": "TRELLIS.2 Turbo 4x4 gallery of input photos and generated textured GLB 3D meshes",
+    "credit": "Voyager"
+  },
+  "verification": {
+    "checked_at": "2026-12-26T08:30:07Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 729635 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-26T08:30:07Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-26T08:30:07Z",
+  "history": [
+    {
+      "operation_id": "37b3773f-b852-44dd-bb11-5a0bad5f881d",
+      "action": "submit",
+      "at": "2026-12-26T08:30:07Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "f2b5050bfc609711aef97042104c86e7b40274e1a6ab0b807b58e254d4b95d0d",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
