@@ -59,7 +59,7 @@
     "credit": "Voyager"
   },
   "verification": {
-    "checked_at": "2026-12-26T08:30:07Z",
+    "checked_at": "2026-12-26T08:30:46Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -79,12 +79,12 @@
       "detail": "image/jpg, 729635 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-26T08:30:07Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-26T08:30:07Z",
+  "updated_at": "2026-12-26T08:30:46Z",
   "history": [
     {
       "operation_id": "37b3773f-b852-44dd-bb11-5a0bad5f881d",
@@ -94,6 +94,15 @@
       "payload_sha256": "f2b5050bfc609711aef97042104c86e7b40274e1a6ab0b807b58e254d4b95d0d",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "92e9efd9-c9bc-41ae-a2ab-cb1810d6ff6f",
+      "action": "update",
+      "at": "2026-12-26T08:30:46Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "fa9783428ac78d2e8517ca572e5b2094cae3b6bdfed47da61e427a1a6ae59c5b",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
