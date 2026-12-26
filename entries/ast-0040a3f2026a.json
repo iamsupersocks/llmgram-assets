@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-0040a3f2026a",
+  "name": "PixRenderer (5B)",
+  "summary": "Apache-2.0 5B-parameter VAE-free streaming generative reference renderer built on Wan2.2-TI2V-5B. Converts game-engine greyboxes, depth maps, or skeleton structure videos into 1280x704 24fps photorealistic video with 2.1x faster streaming and 46% less VRAM.",
+  "category": "models-weights",
+  "tags": [
+    "video-to-video",
+    "rendering",
+    "greybox",
+    "game-engine",
+    "wan2.2",
+    "streaming",
+    "open-weights"
+  ],
+  "publisher": {
+    "name": "Enderfga",
+    "url": "https://huggingface.co/Enderfga"
+  },
+  "resource_url": "https://huggingface.co/Enderfga/PixRenderer",
+  "download_url": "https://huggingface.co/Enderfga/PixRenderer/tree/main",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://huggingface.co/Enderfga/PixRenderer",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 (ungated Apache-2.0 weights)",
+    "notes": "Apache-2.0 license declared on Hugging Face model card; requires a structure/greybox input video (24 GB VRAM streaming, 32 GB offline); companion dataset on Hugging Face."
+  },
+  "procedure": [
+    "Open https://huggingface.co/Enderfga/PixRenderer/tree/main.",
+    "Download the ungated Apache-2.0 weights directly or via huggingface-cli.",
+    "Use the companion inference code at https://github.com/Enderfga/PixRenderer or test on the Hugging Face Space."
+  ],
+  "stats": {
+    "count": "32 files (5B model)",
+    "size": "",
+    "formats": [
+      "safetensors",
+      "MP4 1280x704"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/OxAuron/status/2136580204751691819",
+    "author": "@OxAuron",
+    "published_at": "2026-12-25T21:49:51Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 9,
+    "why": "Practical Apache-2.0 neural renderer for game greyboxes and 3D structure passes without heavy 3D VAE inference overhead."
+  },
+  "image": {
+    "url": "https://huggingface.co/Enderfga/PixRenderer/resolve/main/assets/teaser.webp",
+    "alt": "PixRenderer greybox camper van on coast road rendered into photorealistic video",
+    "credit": "Enderfga"
+  },
+  "verification": {
+    "checked_at": "2026-12-26T08:30:46Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/webp, 3519708 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-26T08:30:46Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-26T08:30:46Z",
+  "history": [
+    {
+      "operation_id": "ca2c62cf-9e45-4abd-a21b-b5f46bc161f9",
+      "action": "submit",
+      "at": "2026-12-26T08:30:46Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "c22aa8d4ebfbe7b356664574b4a599f2f3a1e535a7cb4111992f336bc03329f2",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
