@@ -59,7 +59,7 @@
     "credit": "@KruglovID"
   },
   "verification": {
-    "checked_at": "2026-12-26T08:30:46Z",
+    "checked_at": "2026-12-26T08:31:20Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -79,12 +79,12 @@
       "detail": "image/jpg, 46678 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-26T08:30:46Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-26T08:30:46Z",
+  "updated_at": "2026-12-26T08:31:20Z",
   "history": [
     {
       "operation_id": "5c3983c0-9c08-41a9-97e9-6b13b8850851",
@@ -94,6 +94,15 @@
       "payload_sha256": "fcddf5af28bfa99c11a4d1029f89c638f1691186b35ec6cecc3ec4e6a24990eb",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "6e4d904e-9c6e-4601-a093-881f647f551c",
+      "action": "update",
+      "at": "2026-12-26T08:31:20Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "e2a718de7fad3dea5fb46bd3f22fd425700acc2b8df2aeacee3a999509148519",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
