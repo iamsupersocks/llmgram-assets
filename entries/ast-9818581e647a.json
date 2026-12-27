@@ -58,7 +58,7 @@
     "credit": "GitHub / Kagamins"
   },
   "verification": {
-    "checked_at": "2026-12-27T08:39:22Z",
+    "checked_at": "2026-12-27T08:40:17Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -78,12 +78,12 @@
       "detail": "image/png, 37594 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-27T08:39:22Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-27T08:39:22Z",
+  "updated_at": "2026-12-27T08:40:17Z",
   "history": [
     {
       "operation_id": "bb5b72b5-e72e-49b9-b936-0559810a198b",
@@ -93,6 +93,15 @@
       "payload_sha256": "ea66e0933633ca1cd90553bc122a5eefaf313aa42c049be790f0a141aa717ae1",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "bcdcd112-a612-43e9-b3f8-d6985622f3db",
+      "action": "update",
+      "at": "2026-12-27T08:40:17Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "52b5c086e91860089f9896b9e57beda8f9cc7b6ad8a4f85353288ecfab560fb0",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
