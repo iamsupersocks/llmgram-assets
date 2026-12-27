@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-eb7ce5e786e6",
+  "name": "hlslshot",
+  "summary": "Headless Windows renderer that takes meshes, textures, custom HLSL shaders and a text scene description, then writes PNG images, frame sequences or sprite sheets without opening a game engine.",
+  "category": "tools",
+  "tags": [
+    "hlsl",
+    "shaders",
+    "rendering",
+    "sprites",
+    "windows"
+  ],
+  "publisher": {
+    "name": "edwinzhu68-ops",
+    "url": "https://github.com/edwinzhu68-ops"
+  },
+  "resource_url": "https://github.com/edwinzhu68-ops/hlslshot",
+  "download_url": "https://github.com/edwinzhu68-ops/hlslshot/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/edwinzhu68-ops/hlslshot/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT; retain the copyright notice. Windows only. Building requires Visual Studio 2022 or its Build Tools, which have their own licensing terms."
+  },
+  "procedure": [
+    "Clone or download https://github.com/edwinzhu68-ops/hlslshot on 64-bit Windows.",
+    "Install Visual Studio 2022 or Build Tools with the Desktop development with C++ workload.",
+    "Run build.cmd, then render a scene with build\\hlslshot.exe examples\\diorama\\scene.txt -o out\\diorama.png."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "C++",
+      "HLSL",
+      "PNG"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/PurpleMansionHQ/status/2136849433681674243",
+    "author": "@PurpleMansionHQ",
+    "published_at": "2026-12-26T15:39:40Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Simple scriptable way to preview shaders and generate sprite sheets; limited to Windows and must be built from source."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/edwinzhu68-ops/hlslshot/main/docs/diorama.png",
+    "alt": "Windmill landscape diorama rendered with hlslshot",
+    "credit": "edwinzhu68-ops"
+  },
+  "verification": {
+    "checked_at": "2026-12-27T08:39:12Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 1355561 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-27T08:39:12Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-27T08:39:12Z",
+  "history": [
+    {
+      "operation_id": "f35d214f-8d7a-4686-af21-f07bcccaa652",
+      "action": "submit",
+      "at": "2026-12-27T08:39:12Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "292ea42ebe42bfb221e202aafb4c95aabec8b7dad9b7c137e10415a88de5f306",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
