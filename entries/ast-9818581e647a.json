@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-9818581e647a",
+  "name": "polygonal-anime-modeling",
+  "summary": "Agent skill containing written methods and more than 200 scripts for turning a character turnaround into a rigged, cel-shaded anime model in Blender and exporting it to Godot 4.",
+  "category": "tools",
+  "tags": [
+    "blender",
+    "godot",
+    "anime",
+    "characters",
+    "rigging"
+  ],
+  "publisher": {
+    "name": "Kagamins",
+    "url": "https://github.com/Kagamins"
+  },
+  "resource_url": "https://github.com/Kagamins/polygonal-anime-modeling",
+  "download_url": "https://github.com/Kagamins/polygonal-anime-modeling/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/Kagamins/polygonal-anime-modeling/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT covers text and scripts; retain the copyright notice. No character models are included. Gallery characters and pictures belong to their owner and may not be reused. Scripts are templates that need adaptation."
+  },
+  "procedure": [
+    "Clone https://github.com/Kagamins/polygonal-anime-modeling into ~/.claude/skills/polygonal-anime-modeling or another agent's skills folder.",
+    "Install dependencies with pip install -r requirements.txt; requires Blender 4.2+, Python 3.11+ and Godot 4.x.",
+    "Start with SKILL.md and adapt the scripts to your character."
+  ],
+  "stats": {
+    "count": "200+ scripts",
+    "size": "",
+    "formats": [
+      "Markdown",
+      "Python",
+      "GLB"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/2lkl/status/2136925231318958257",
+    "author": "@2lkl",
+    "published_at": "2026-12-26T20:40:51Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Detailed, tested character-modeling workflow for Blender and Godot; scripts are templates and no finished models are included."
+  },
+  "image": {
+    "url": "https://opengraph.githubassets.com/a0ace024ef8c1367a9b8622776720c099e59e7ba43ff14323bed01794462aa5c/Kagamins/polygonal-anime-modeling",
+    "alt": "GitHub preview card for the polygonal-anime-modeling repository",
+    "credit": "GitHub / Kagamins"
+  },
+  "verification": {
+    "checked_at": "2026-12-27T08:39:22Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 37594 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-27T08:39:22Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-27T08:39:22Z",
+  "history": [
+    {
+      "operation_id": "bb5b72b5-e72e-49b9-b936-0559810a198b",
+      "action": "submit",
+      "at": "2026-12-27T08:39:22Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "ea66e0933633ca1cd90553bc122a5eefaf313aa42c049be790f0a141aa717ae1",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
