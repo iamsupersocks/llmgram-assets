@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-ed9f9b1d60a8",
+  "name": "NVIDIA nanolize (Nano Code2Video)",
+  "summary": "NVIDIA research preview for turning a written brief into an editable Blender film. A standalone skill lets one coding agent write scene, camera and sound code; a larger harness coordinates multiple agents to build and render scenes on a Slurm cluster.",
+  "category": "tools",
+  "tags": [
+    "nvidia",
+    "blender",
+    "video",
+    "agents",
+    "3d"
+  ],
+  "publisher": {
+    "name": "NVIDIA Research",
+    "url": "https://github.com/NVlabs"
+  },
+  "resource_url": "https://github.com/NVlabs/nanolize",
+  "download_url": "https://github.com/NVlabs/nanolize/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/NVlabs/nanolize/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 download; model sessions and GPU compute are separate costs",
+    "notes": "Apache-2.0; bundled third-party assets retain the terms in the harness NOTICE file. Research preview. The full harness example requires four CUDA GPUs and paid model sessions; a CPU test pipeline is available."
+  },
+  "procedure": [
+    "Clone or download https://github.com/NVlabs/nanolize.",
+    "For a single agent, copy the nano-code2video skill into the agent's skills directory.",
+    "For the multi-agent harness, follow nano-code2video/harness and start with its CPU test pipeline."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "Python",
+      "Blender",
+      "Markdown"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/ajaytoronto1/status/2136824664336798027",
+    "author": "@ajaytoronto1",
+    "published_at": "2026-12-26T14:01:14Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Produces editable Blender scenes rather than fixed video, but large multi-agent productions are computationally expensive."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/HaeGp7vWoAAyF2P.jpg",
+    "alt": "NVIDIA nano-code2video announcement image showing a rendered rally car and Blender workflow panels",
+    "credit": "NVIDIA, via @ajaytoronto1"
+  },
+  "verification": {
+    "checked_at": "2026-12-27T08:39:17Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 89617 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-27T08:39:17Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-27T08:39:17Z",
+  "history": [
+    {
+      "operation_id": "e682d39e-c74e-441f-869b-13e9706f419f",
+      "action": "submit",
+      "at": "2026-12-27T08:39:17Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "2c0c109df4503cd2a3a471d60a9793372deba943a856cbcfadc33655d059e457",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
