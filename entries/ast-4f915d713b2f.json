@@ -58,7 +58,7 @@
     "credit": "GitHub / facebookincubator"
   },
   "verification": {
-    "checked_at": "2026-12-27T08:38:56Z",
+    "checked_at": "2026-12-27T08:39:46Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -78,12 +78,12 @@
       "detail": "image/png, 59341 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-27T08:38:56Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-27T08:38:56Z",
+  "updated_at": "2026-12-27T08:39:46Z",
   "history": [
     {
       "operation_id": "fb48be4b-465d-4e0b-8191-d865836ebd4d",
@@ -93,6 +93,15 @@
       "payload_sha256": "f263475a8ab5c45fd2c7c6755c1bfd45555709d6726304f83b6340dfbf920c3e",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "99580b5d-1d73-43c2-8265-f8ea1c74fe31",
+      "action": "update",
+      "at": "2026-12-27T08:39:46Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "3b030b9234517ef6a7e6020054a58ecc9734c397327eba34fbfa53479978b81a",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
