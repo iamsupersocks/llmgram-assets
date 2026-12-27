@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-f7d1e62559c6",
+  "name": "Organ Lab",
+  "summary": "Interactive three.js project with 30 procedural 3D human anatomy models, generated from code without GLB files or image textures. Switch between vinyl, clinical and clay rendering and export stills or sequences for education and motion graphics.",
+  "category": "3d-models",
+  "tags": [
+    "3d",
+    "anatomy",
+    "three.js",
+    "procedural",
+    "education"
+  ],
+  "publisher": {
+    "name": "Ryan Bi",
+    "url": "https://github.com/ryanbihai"
+  },
+  "resource_url": "https://github.com/ryanbihai/organ-lab",
+  "download_url": "https://github.com/ryanbihai/organ-lab/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "MIT and CC-BY-4.0",
+    "license_url": "https://github.com/ryanbihai/organ-lab/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Code is MIT. 3D model definitions, anchors, documentation and rendered images are CC BY 4.0; credit Organ Lab (a link to the repository is sufficient). Models are procedural; the project contains no GLB files."
+  },
+  "procedure": [
+    "Try the live demo at https://ryanbihai.github.io/organ-lab/.",
+    "Clone or download https://github.com/ryanbihai/organ-lab; Node 20+ and a WebGL2 browser are required.",
+    "Run npm install, npm run prebake (recommended), then npm run dev."
+  ],
+  "stats": {
+    "count": "30 models (26 macro organs + 4 micro-anatomy carriers)",
+    "size": "",
+    "formats": [
+      "JavaScript",
+      "three.js",
+      "binary geometry",
+      "PNG"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/ryan_bi/status/2137053371303690649",
+    "author": "@ryan_bi",
+    "published_at": "2026-12-27T05:10:02Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Distinctive procedural anatomy set with permissive licenses and export scripts for educational visuals."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/ryanbihai/organ-lab/main/docs/assets/banner.jpg",
+    "alt": "Row of stylized 3D anatomy models including a brain, heart, lungs, liver and skin",
+    "credit": "Organ Lab"
+  },
+  "verification": {
+    "checked_at": "2026-12-27T08:39:01Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 124184 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-27T08:39:01Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-27T08:39:01Z",
+  "history": [
+    {
+      "operation_id": "0dc83474-1bb8-4962-bd2e-45c139db3b2e",
+      "action": "submit",
+      "at": "2026-12-27T08:39:01Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "bb68c4bd5fb4dc69242bcb74d851d42d426c2a51ea3d50bc6f2f7f2291990ca6",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
