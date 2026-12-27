@@ -58,7 +58,7 @@
     "credit": "edwinzhu68-ops"
   },
   "verification": {
-    "checked_at": "2026-12-27T08:39:12Z",
+    "checked_at": "2026-12-27T08:40:05Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -78,12 +78,12 @@
       "detail": "image/png, 1355561 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-27T08:39:12Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-27T08:39:12Z",
+  "updated_at": "2026-12-27T08:40:05Z",
   "history": [
     {
       "operation_id": "f35d214f-8d7a-4686-af21-f07bcccaa652",
@@ -93,6 +93,15 @@
       "payload_sha256": "292ea42ebe42bfb221e202aafb4c95aabec8b7dad9b7c137e10415a88de5f306",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "f2a6840a-649b-4525-85f6-34e62b760d1d",
+      "action": "update",
+      "at": "2026-12-27T08:40:05Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "3de4bdeac6d943967f66d7a8a81fff98eeb919262d7d2204ff3dcca59c600f8b",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
