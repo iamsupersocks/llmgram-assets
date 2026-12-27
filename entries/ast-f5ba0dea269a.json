@@ -1,0 +1,104 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-f5ba0dea269a",
+  "name": "Kerno",
+  "summary": "Open-source parametric 3D CAD application that runs locally in the browser, with Fusion 360-style controls. Supports exact B-rep modeling, 3D-printing tools, multi-format export and a live MCP server for controlling the viewport with agents.",
+  "category": "tools",
+  "tags": [
+    "cad",
+    "3d",
+    "parametric",
+    "3d-printing",
+    "mcp"
+  ],
+  "publisher": {
+    "name": "jessegyger",
+    "url": "https://github.com/jessegyger"
+  },
+  "resource_url": "https://github.com/jessegyger/kerno",
+  "download_url": "https://github.com/jessegyger/kerno/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/jessegyger/kerno/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Apache-2.0; third-party components retain their own licenses. Browser version needs no account. Active development: multi-document assemblies and 2D technical drawings are not built yet."
+  },
+  "procedure": [
+    "Open https://mycad.space to use Kerno in the browser without installing or creating an account.",
+    "To self-host, clone or download https://github.com/jessegyger/kerno.",
+    "Use the included macOS or Windows launcher, or install with Node.js 22+ and pnpm as described in the README."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "STEP",
+      "STL",
+      "3MF",
+      "IGES",
+      "OBJ",
+      "GLB",
+      "USD",
+      "DXF",
+      "SVG"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/hsianghui/status/2136809728693178610",
+    "author": "@hsianghui",
+    "published_at": "2026-12-26T13:01:53Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Full parametric CAD in the browser without an account, with broad export support; still under active development."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/jessegyger/kerno/main/public/brand/kerno-wordmark-render.jpg",
+    "alt": "Three-dimensional rendering of the Kerno wordmark",
+    "credit": "Kerno"
+  },
+  "verification": {
+    "checked_at": "2026-12-27T08:39:06Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 339795 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-27T08:39:06Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-27T08:39:06Z",
+  "history": [
+    {
+      "operation_id": "2c92df86-1e6c-4e6d-92a5-62bcd4cce95e",
+      "action": "submit",
+      "at": "2026-12-27T08:39:06Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "fea3444f2e577adbc0e4ebfdb81f4716048f4d0b06147af3a1468a5a9d6c8422",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
