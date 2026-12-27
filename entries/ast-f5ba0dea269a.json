@@ -64,7 +64,7 @@
     "credit": "Kerno"
   },
   "verification": {
-    "checked_at": "2026-12-27T08:39:06Z",
+    "checked_at": "2026-12-27T08:39:59Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -84,12 +84,12 @@
       "detail": "image/jpg, 339795 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-27T08:39:06Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-27T08:39:06Z",
+  "updated_at": "2026-12-27T08:39:59Z",
   "history": [
     {
       "operation_id": "2c92df86-1e6c-4e6d-92a5-62bcd4cce95e",
@@ -99,6 +99,15 @@
       "payload_sha256": "fea3444f2e577adbc0e4ebfdb81f4716048f4d0b06147af3a1468a5a9d6c8422",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "971fdbe8-e9f2-48b8-9ff7-3aba1cffffb8",
+      "action": "update",
+      "at": "2026-12-27T08:39:59Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "66e4ee934d48edc3ac98e5aa603e3e14f4bc626ffda5d29b227e674fdf8ca2b6",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
