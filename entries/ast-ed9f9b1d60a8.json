@@ -58,7 +58,7 @@
     "credit": "NVIDIA, via @ajaytoronto1"
   },
   "verification": {
-    "checked_at": "2026-12-27T08:39:17Z",
+    "checked_at": "2026-12-27T08:40:11Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -78,12 +78,12 @@
       "detail": "image/jpg, 89617 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-27T08:39:17Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-27T08:39:17Z",
+  "updated_at": "2026-12-27T08:40:11Z",
   "history": [
     {
       "operation_id": "e682d39e-c74e-441f-869b-13e9706f419f",
@@ -93,6 +93,15 @@
       "payload_sha256": "2c0c109df4503cd2a3a471d60a9793372deba943a856cbcfadc33655d059e457",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "66b71aaf-e2cc-4088-8921-b685a279f591",
+      "action": "update",
+      "at": "2026-12-27T08:40:11Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "dbf551696482cd3b77f6af33d6167cf1c3362a437c94baba3f3ce261454d6f3e",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
