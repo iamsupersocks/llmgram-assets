@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-4f915d713b2f",
+  "name": "Meta Open Sound",
+  "summary": "Free multi-sampled instrument recordings and sound effects from Meta's Creative Audio team: piano, nylon and steel guitar, electric bass, and 289 game and VR sound effects, usable in games, apps and DAWs.",
+  "category": "audio-sfx",
+  "tags": [
+    "audio",
+    "samples",
+    "instruments",
+    "sound-effects",
+    "cc0"
+  ],
+  "publisher": {
+    "name": "Meta Creative Audio",
+    "url": "https://github.com/facebookincubator"
+  },
+  "resource_url": "https://github.com/facebookincubator/Meta-open-sound",
+  "download_url": "https://github.com/facebookincubator/Meta-open-sound/releases",
+  "access": {
+    "model": "free",
+    "license": "CC0-1.0 and CC-BY-4.0",
+    "license_url": "https://github.com/facebookincubator/Meta-open-sound/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Instruments and most repository content are CC0 1.0. Oculus Audio Pack is CC BY 4.0 and requires the credit given in its ATTRIBUTION.md. All collections allow commercial use, modification and redistribution."
+  },
+  "procedure": [
+    "Open the Meta Open Sound releases page on GitHub.",
+    "Download the WAV or OGG ZIP for the desired collection.",
+    "Load an instrument's SFZ map into a sampler, or import the audio files directly; credit Meta when using Oculus Audio Pack."
+  ],
+  "stats": {
+    "count": "1,231 instrument samples and 289 sound effects",
+    "size": "",
+    "formats": [
+      "WAV",
+      "OGG",
+      "SFZ"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/stillundefinedx/status/2136746023280390293",
+    "author": "@stillundefinedx",
+    "published_at": "2026-12-26T08:48:45Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Production-quality recorded instruments and game sound effects with clear commercial licenses and no signup."
+  },
+  "image": {
+    "url": "https://opengraph.githubassets.com/09b5b8dd084d1170b6aa220b437a95c036d57ccd9f1283b76675bcddea457f70/facebookincubator/Meta-open-sound",
+    "alt": "GitHub preview card for Meta Open Sound, describing its free instrument samples and sound effects",
+    "credit": "GitHub / facebookincubator"
+  },
+  "verification": {
+    "checked_at": "2026-12-27T08:38:56Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 59341 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-27T08:38:56Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-27T08:38:56Z",
+  "history": [
+    {
+      "operation_id": "fb48be4b-465d-4e0b-8191-d865836ebd4d",
+      "action": "submit",
+      "at": "2026-12-27T08:38:56Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "f263475a8ab5c45fd2c7c6755c1bfd45555709d6726304f83b6340dfbf920c3e",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
