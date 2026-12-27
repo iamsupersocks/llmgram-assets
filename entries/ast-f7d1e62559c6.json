@@ -59,7 +59,7 @@
     "credit": "Organ Lab"
   },
   "verification": {
-    "checked_at": "2026-12-27T08:39:01Z",
+    "checked_at": "2026-12-27T08:39:52Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -79,12 +79,12 @@
       "detail": "image/jpg, 124184 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-27T08:39:01Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-27T08:39:01Z",
+  "updated_at": "2026-12-27T08:39:52Z",
   "history": [
     {
       "operation_id": "0dc83474-1bb8-4962-bd2e-45c139db3b2e",
@@ -94,6 +94,15 @@
       "payload_sha256": "bb68c4bd5fb4dc69242bcb74d851d42d426c2a51ea3d50bc6f2f7f2291990ca6",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "52d9de7e-26a4-42af-8f30-9c6b22ff1eb2",
+      "action": "update",
+      "at": "2026-12-27T08:39:52Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "a612a2d3404ae7119108ce5ed3236538b42cdc5999ef2745012154b34e680d4e",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
