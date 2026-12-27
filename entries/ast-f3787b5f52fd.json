@@ -1,0 +1,106 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-f3787b5f52fd",
+  "name": "LLScenes",
+  "summary": "Dataset of 2,000 editable Blender scenes that coding agents modeled from real-world scans: 1,000 indoor scenes from ScanNet++ and 1,000 outdoor scenes from DL3DV. Each scene keeps editable geometry, materials, lighting and the original camera path, for research on 3D reconstruction and scene editing.",
+  "category": "datasets",
+  "tags": [
+    "3d",
+    "blender",
+    "scenes",
+    "dataset",
+    "research"
+  ],
+  "publisher": {
+    "name": "LLLab",
+    "url": "https://lllab.org/"
+  },
+  "resource_url": "https://huggingface.co/datasets/lllab/LLScenes",
+  "download_url": "https://huggingface.co/datasets/lllab/LLScenes/tree/main",
+  "access": {
+    "model": "research-only",
+    "license": "LLLab Research License 1.0",
+    "license_url": "https://huggingface.co/datasets/lllab/LLScenes/blob/main/LICENSE",
+    "commercial_use": "no",
+    "signup_required": true,
+    "price": "$0 for noncommercial research",
+    "notes": "Gated on Hugging Face (automatic approval after requesting access). Noncommercial research only; commercial use of the materials, modifications or outputs requires prior written permission. Redistribution requires the full license and credit to LLLab."
+  },
+  "procedure": [
+    "Sign in to Hugging Face and request access at the top of the LLScenes dataset page.",
+    "Once approved, open Files and versions and use the path field in scenes.jsonl to locate a scene.",
+    "Download the scene folder and open scene.blend in Blender, or use model.glb."
+  ],
+  "stats": {
+    "count": "2,000 scenes (1,000 indoor, 1,000 outdoor)",
+    "size": "~276 GB",
+    "formats": [
+      "BLEND",
+      "GLB",
+      "JSON",
+      "MP4"
+    ],
+    "cadence": "Publishers plan regular updates"
+  },
+  "source": {
+    "url": "https://x.com/HuggingPapers/status/2136856433631051781",
+    "author": "@HuggingPapers",
+    "published_at": "2026-12-26T16:07:29Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/HuggingPapers/status/2136856443743547623",
+      "author": "@HuggingPapers",
+      "published_at": "2026-12-26T16:07:31Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 8,
+    "why": "Large, fully editable 3D scene dataset with camera data; useful for research, but restricted to noncommercial use and gated."
+  },
+  "image": {
+    "url": "https://llscenes-preview-emikj9gq.dreamycrumb10.chatgpt.site/images/llscenes.jpg?v=bee463df07d7",
+    "alt": "Collage of editable indoor and outdoor LLScenes scenes rendered in Blender",
+    "credit": "LLLab"
+  },
+  "verification": {
+    "checked_at": "2026-12-27T08:38:47Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 2774896 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-27T08:38:47Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-27T08:38:47Z",
+  "history": [
+    {
+      "operation_id": "61aff037-0730-4de1-9cdb-c63d27ec95ca",
+      "action": "submit",
+      "at": "2026-12-27T08:38:47Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "3af0b9ee286b31de4183c55dd2e337ac9254d87c30850cd608e518960c95511f",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
