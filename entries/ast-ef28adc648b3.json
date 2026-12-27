@@ -1,0 +1,102 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-ef28adc648b3",
+  "name": "SwiftWAM",
+  "summary": "Compact 0.63B world-action model for robot control, trained from scratch on frozen visual features and language instruction embeddings. Checkpoints are provided for RoboTwin 2.0 and LIBERO.",
+  "category": "models-weights",
+  "tags": [
+    "robotics",
+    "world-model",
+    "simulation",
+    "weights"
+  ],
+  "publisher": {
+    "name": "DAGroup, Peking University",
+    "url": "https://github.com/DAGroup-PKU"
+  },
+  "resource_url": "https://huggingface.co/Laplx/SwiftWAM",
+  "download_url": "https://huggingface.co/Laplx/SwiftWAM/tree/main",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://huggingface.co/Laplx/SwiftWAM/blob/main/README.md",
+    "commercial_use": "restricted",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Model card declares MIT. LIBERO checkpoints are also subject to the DINOv3 License and load the gated facebook/dinov3-vits16-pretrain-lvd1689m encoder. DINOv2 (used by RoboTwin) and Flan-T5-Large are Apache-2.0. Requires a CUDA GPU."
+  },
+  "procedure": [
+    "Install the SwiftWAM code from https://github.com/DAGroup-PKU/SwiftWAM.",
+    "Download the libero/ or robotwin/ checkpoints with huggingface_hub snapshot_download from Laplx/SwiftWAM.",
+    "Load the checkpoints with swiftwam.policy.Policy on a CUDA device, as shown in the model card."
+  ],
+  "stats": {
+    "count": "0.63B parameters",
+    "size": "~5.4 GB",
+    "formats": [
+      "PyTorch"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/HuggingPapers/status/2137038124303687973",
+    "author": "@HuggingPapers",
+    "published_at": "2026-12-27T04:09:27Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/HuggingPapers/status/2137038134533595586",
+      "author": "@HuggingPapers",
+      "published_at": "2026-12-27T04:09:30Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 8,
+    "why": "Small open robotics model with published benchmark results; LIBERO variant carries additional DINOv3 terms."
+  },
+  "image": {
+    "url": "https://dagroup-pku.github.io/SwiftWAM/assets/teaser_swiftwam.png",
+    "alt": "SwiftWAM robot cleanup sequence, model overview and benchmark results",
+    "credit": "SwiftWAM authors"
+  },
+  "verification": {
+    "checked_at": "2026-12-27T08:39:28Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 1479291 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-27T08:39:28Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-27T08:39:28Z",
+  "history": [
+    {
+      "operation_id": "6d3020d8-c18d-4cac-bfd7-7782847fda6c",
+      "action": "submit",
+      "at": "2026-12-27T08:39:28Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "f163f045b124746653d10ece010dbc2c0e5daebf7f9d19ccdecab10a357d9842",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
