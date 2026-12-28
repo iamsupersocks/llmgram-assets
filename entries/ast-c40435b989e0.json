@@ -1,0 +1,93 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-c40435b989e0",
+  "name": "OpenAI Live SDK for ESP32 (openai-live-esp32)",
+  "summary": "Experimental Apache-2.0 SDK from OpenAI to run real-time voice assistants on ESP32-S3 boards with the OpenAI Live API: a portable C protocol library plus an ESP-IDF WebRTC/Opus adapter, with device examples for Waveshare ESP32-S3-Touch-AMOLED-1.8 V2 and 1.75, M5Stack CoreS3 LITE, a screenless Sonatino headset and M5Stack StackChan with camera/servos. Optional camera input.",
+  "category": "tools",
+  "tags": [
+    "voice",
+    "esp32",
+    "realtime",
+    "webrtc",
+    "opus",
+    "hardware",
+    "openai"
+  ],
+  "publisher": {
+    "name": "OpenAI",
+    "url": "https://github.com/openai"
+  },
+  "resource_url": "https://github.com/openai/openai-live-esp32",
+  "download_url": null,
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/openai/openai-live-esp32/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": true,
+    "price": "SDK $0; OpenAI Live API usage billed per OpenAI pricing",
+    "notes": "Experimental, not officially supported by OpenAI, no stability guarantees. Needs an OpenAI API key and a supported ESP32-S3 board."
+  },
+  "procedure": [
+    "Clone https://github.com/openai/openai-live-esp32",
+    "Pick a device example (Waveshare AMOLED 1.8 V2 / 1.75, M5Stack CoreS3 LITE, Sonatino, StackChan)",
+    "Build and flash with ESP-IDF, then configure Wi-Fi and an OpenAI API key"
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "C",
+      "ESP-IDF"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/aehyok/status/2136645195802546525",
+    "author": "@aehyok",
+    "published_at": "2026-12-26T02:08:06Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Official OpenAI code, Apache-2.0, concrete hardware targets; experimental and the API usage is paid."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2136626903486488576/img/krLwOLPbVvFMOcMX.jpg",
+    "alt": "",
+    "credit": "@aehyok"
+  },
+  "verification": {
+    "checked_at": "2026-12-28T08:37:42Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 60289 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-28T08:37:42Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-28T08:37:42Z",
+  "history": [
+    {
+      "operation_id": "11acaed3-ad9e-442c-a504-6efa342a5715",
+      "action": "submit",
+      "at": "2026-12-28T08:37:42Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "dac3b8d823f61cba9a2cbdc418fab3c5e7bb08208a7e15a25ec23b53b70a823f",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
