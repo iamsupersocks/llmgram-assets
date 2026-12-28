@@ -1,0 +1,107 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-07e16753ffa4",
+  "name": "Bloodshot (code-first film studio)",
+  "summary": "Open-source film studio from Anomaly (the OpenCode team) where a whole film is written as code in the Blood language: 3D modeling and procedural PBR textures/HDR environments, hardware path tracing, simulation, 2D motion graphics, compositing, editing and sound mixing in one codebase. Each film compiles to a ~5 MB native binary with deterministic per-frame rendering, so frames can be previewed or split across machines. Early 0.1.0, no backward compatibility before 1.0.",
+  "category": "tools",
+  "tags": [
+    "film",
+    "3d",
+    "path-tracing",
+    "motion-graphics",
+    "code",
+    "blood",
+    "gltf"
+  ],
+  "publisher": {
+    "name": "Anomaly",
+    "url": "https://github.com/anomalyco"
+  },
+  "resource_url": "https://github.com/anomalyco/bloodshot",
+  "download_url": "https://anoma.ly/release/bloodshot/cli/stable.json",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/anomalyco/bloodshot/blob/master/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Early 0.1.0, targets Blood 0.0.23; standalone CLI builds for macOS arm64 and Linux x86_64."
+  },
+  "procedure": [
+    "Run the install script: curl -fsSL https://anoma.ly/release/bloodshot/cli/stable/install | sh (verifies signature, installs to ~/.local/bin)",
+    "Or download a CLI build from Anomaly Releases",
+    "Follow docs 'Make a film' (skills/bloodshot/references/first-film.md) to write and render a first film"
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "glTF",
+      "GLB",
+      "native binary"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/jstboris/status/2137107043441942713",
+    "author": "@jstboris",
+    "published_at": "2026-12-27T08:43:19Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/RoundtableSpace/status/2137447205791203433",
+      "author": "@RoundtableSpace",
+      "published_at": "2026-12-28T07:15:00Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 7,
+    "why": "MIT, free, one codebase covering 3D, path tracing, motion and sound; very early (0.1.0) and tied to the new Blood language."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/amplify_video_thumb/2137106998072053760/img/zUQa9YYY0BMOAdim.jpg",
+    "alt": "",
+    "credit": "@jstboris"
+  },
+  "verification": {
+    "checked_at": "2026-12-28T08:37:34Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 82494 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-28T08:37:34Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-28T08:37:34Z",
+  "history": [
+    {
+      "operation_id": "52abd88c-32b1-4d59-92e5-0c28410e9416",
+      "action": "submit",
+      "at": "2026-12-28T08:37:34Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "e0ef584024936225ca274ca64b31f10eb845a4edb562c33b8b8b935266017cae",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
