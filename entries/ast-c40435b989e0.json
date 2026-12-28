@@ -55,11 +55,11 @@
   },
   "image": {
     "url": "https://pbs.twimg.com/amplify_video_thumb/2136626903486488576/img/krLwOLPbVvFMOcMX.jpg",
-    "alt": "",
+    "alt": "Round ESP32-S3 AMOLED board running the OpenAI Live voice app",
     "credit": "@aehyok"
   },
   "verification": {
-    "checked_at": "2026-12-28T08:37:42Z",
+    "checked_at": "2026-12-28T08:38:28Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -73,12 +73,12 @@
       "detail": "image/jpg, 60289 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-28T08:37:42Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-28T08:37:42Z",
+  "updated_at": "2026-12-28T08:38:28Z",
   "history": [
     {
       "operation_id": "11acaed3-ad9e-442c-a504-6efa342a5715",
@@ -88,6 +88,15 @@
       "payload_sha256": "dac3b8d823f61cba9a2cbdc418fab3c5e7bb08208a7e15a25ec23b53b70a823f",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "e1d66dd2-db0c-4992-a41a-f48127c07f18",
+      "action": "update",
+      "at": "2026-12-28T08:38:28Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "4036fa69dfbc6407706e61436385282895aa1af1de74be41473145c683540701",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
