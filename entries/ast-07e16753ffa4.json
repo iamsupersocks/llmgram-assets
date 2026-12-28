@@ -34,7 +34,7 @@
     "Follow docs 'Make a film' (skills/bloodshot/references/first-film.md) to write and render a first film"
   ],
   "stats": {
-    "count": "",
+    "count": "~5k GitHub stars, 249 forks (Dec 28, 2026)",
     "size": "",
     "formats": [
       "glTF",
@@ -62,12 +62,12 @@
     "why": "MIT, free, one codebase covering 3D, path tracing, motion and sound; very early (0.1.0) and tied to the new Blood language."
   },
   "image": {
-    "url": "https://pbs.twimg.com/amplify_video_thumb/2137106998072053760/img/zUQa9YYY0BMOAdim.jpg",
-    "alt": "",
-    "credit": "@jstboris"
+    "url": "https://opengraph.githubassets.com/1/anomalyco/bloodshot",
+    "alt": "GitHub card for anomalyco/bloodshot: a code-first film studio written in Blood",
+    "credit": "GitHub / Anomaly"
   },
   "verification": {
-    "checked_at": "2026-12-28T08:37:34Z",
+    "checked_at": "2026-12-28T08:38:23Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -84,15 +84,15 @@
     "image": {
       "ok": true,
       "status": 200,
-      "detail": "image/jpg, 82494 bytes"
+      "detail": "image/png, 46324 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-28T08:37:34Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-28T08:37:34Z",
+  "updated_at": "2026-12-28T08:38:23Z",
   "history": [
     {
       "operation_id": "52abd88c-32b1-4d59-92e5-0c28410e9416",
@@ -102,6 +102,15 @@
       "payload_sha256": "e0ef584024936225ca274ca64b31f10eb845a4edb562c33b8b8b935266017cae",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "c8468668-af50-4634-8e8d-3a7741e6378f",
+      "action": "update",
+      "at": "2026-12-28T08:38:23Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "5806a4d234194c3c868198fbded8329054e738d2ffc78a5eaf957dc1f9698c3f",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
