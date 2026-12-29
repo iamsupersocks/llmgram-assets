@@ -64,7 +64,7 @@
     "credit": "TREK contributors"
   },
   "verification": {
-    "checked_at": "2026-12-29T08:32:33Z",
+    "checked_at": "2026-12-29T08:33:19Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -84,12 +84,12 @@
       "detail": "image/webp, 410370 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-29T08:32:33Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-29T08:32:33Z",
+  "updated_at": "2026-12-29T08:33:19Z",
   "history": [
     {
       "operation_id": "fca825fc-f9c9-45e5-87eb-0cc762fdc324",
@@ -99,6 +99,15 @@
       "payload_sha256": "f7edc38f72c82e30f73a4281d751378822ebac5cb1e3ed5f4cf58e33228dd8cb",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "9f83ec77-d0e7-40b8-a7fd-7f9e8e7eca11",
+      "action": "update",
+      "at": "2026-12-29T08:33:19Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "92f52b8448c3d8a2a3c51561c76056e7401c876ca1ebbf17eadbaf2822eb9057",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
