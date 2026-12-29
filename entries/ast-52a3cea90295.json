@@ -61,7 +61,7 @@
     "credit": "mysteropodes"
   },
   "verification": {
-    "checked_at": "2026-12-29T08:32:51Z",
+    "checked_at": "2026-12-29T08:33:31Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -81,12 +81,12 @@
       "detail": "image/webp, 4484846 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-29T08:32:51Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-29T08:32:51Z",
+  "updated_at": "2026-12-29T08:33:31Z",
   "history": [
     {
       "operation_id": "04aad879-1ede-402f-ae72-e838c2b98922",
@@ -96,6 +96,15 @@
       "payload_sha256": "e5065f5cf5de07d24796ad3aca65c276c3e2e29607961055ebb0b82adffb983b",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "4046727e-6bc1-4b5c-b690-dc11d912acc0",
+      "action": "update",
+      "at": "2026-12-29T08:33:31Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "2c87c000257e15734a1770b97772efe271f813f39a08b2de93861047623eebde",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
