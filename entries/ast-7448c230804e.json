@@ -1,0 +1,104 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-7448c230804e",
+  "name": "TREK",
+  "summary": "Self-hosted collaborative travel planner with interactive maps, day-by-day itineraries, booking and shared-cost tracking, packing lists and journals. Available on the web, on mobile and offline.",
+  "category": "tools",
+  "tags": [
+    "travel",
+    "self-hosted",
+    "planning",
+    "collaboration"
+  ],
+  "publisher": {
+    "name": "liketrek",
+    "url": "https://github.com/liketrek"
+  },
+  "resource_url": "https://github.com/liketrek/TREK",
+  "download_url": "https://github.com/liketrek/TREK/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "AGPL-3.0",
+    "license_url": "https://github.com/liketrek/TREK/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 to self-host; server hosting costs are separate",
+    "notes": "Free to self-host for personal or internal company use. Modifications offered to third parties as a network service must be released under the AGPL."
+  },
+  "procedure": [
+    "Open the TREK GitHub repository and follow the Get started section.",
+    "Run the published container image with a persistent data volume, or download the source.",
+    "Open the local instance and sign in with the admin account created on first boot."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "Docker",
+      "Node.js",
+      "SQLite"
+    ],
+    "cadence": "Latest release v5.3.1 (2026-12-27)"
+  },
+  "source": {
+    "url": "https://x.com/CamilleRoux/status/2137443439318855970",
+    "author": "@CamilleRoux",
+    "published_at": "2026-12-28T07:00:02Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/CamilleRoux/status/2137443477201825855",
+      "author": "@CamilleRoux",
+      "published_at": "2026-12-28T07:00:11Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 7,
+    "why": "Established self-hosted application with a clear AGPL-3.0 license, many features and active releases."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/liketrek/TREK/main/docs/screenshots/showcase-desktop-1.webp",
+    "alt": "TREK desktop interface for planning trips",
+    "credit": "TREK contributors"
+  },
+  "verification": {
+    "checked_at": "2026-12-29T08:32:33Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/webp, 410370 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-29T08:32:33Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-29T08:32:33Z",
+  "history": [
+    {
+      "operation_id": "fca825fc-f9c9-45e5-87eb-0cc762fdc324",
+      "action": "submit",
+      "at": "2026-12-29T08:32:33Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "f7edc38f72c82e30f73a4281d751378822ebac5cb1e3ed5f4cf58e33228dd8cb",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
