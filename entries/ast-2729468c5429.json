@@ -58,7 +58,7 @@
     "credit": "@ActuallyIsaak"
   },
   "verification": {
-    "checked_at": "2026-12-29T08:33:11Z",
+    "checked_at": "2026-12-29T08:33:53Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -78,12 +78,12 @@
       "detail": "image/jpg, 135112 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-29T08:33:11Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-29T08:33:11Z",
+  "updated_at": "2026-12-29T08:33:53Z",
   "history": [
     {
       "operation_id": "d8267148-10e9-421d-adab-8d9744fdcea8",
@@ -93,6 +93,15 @@
       "payload_sha256": "b51974d6ae2ac005c8b1cbfa53eb58f9328dd3446002b829bbd4870201052cf9",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "c4ec076f-d336-40cf-8525-cccc8a074893",
+      "action": "update",
+      "at": "2026-12-29T08:33:53Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "db6ce53fb1cd108efad42abf05ab91dad30e4c9795c816a655bf056a807d99fb",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
