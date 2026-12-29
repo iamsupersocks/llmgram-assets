@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-1207a57cec1c",
+  "name": "Asuka Create Procedural Body",
+  "summary": "Adjustable rigged female 3D base body with 16 body-proportion controls and poseable joints. Can be edited in a browser or in Blender 5.3; the head, hair and clothing are not included.",
+  "category": "3d-models",
+  "tags": [
+    "character",
+    "base-mesh",
+    "blender",
+    "procedural",
+    "cc0"
+  ],
+  "publisher": {
+    "name": "Asuka Create",
+    "url": "https://asuka-create.com/"
+  },
+  "resource_url": "https://asuka-create.com/body/",
+  "download_url": "https://asuka-create.com/body/body-cc0.zip?v=822642bd",
+  "access": {
+    "model": "free",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "The body and editor may be modified, used commercially, redistributed or resold without attribution. Interface is in Japanese."
+  },
+  "procedure": [
+    "Open the Asuka Create body page and use the free ZIP download.",
+    "Extract the ZIP and open editor.html in a WebGL 2 browser, or open Body.blend in Blender 5.3.",
+    "Adjust body proportions and pose, then export GLB or OBJ from the browser editor."
+  ],
+  "stats": {
+    "count": "16 body controls; 5,460 triangles",
+    "size": "1.3 MB ZIP",
+    "formats": [
+      "HTML",
+      "Blender",
+      "GLB",
+      "OBJ",
+      "JSON"
+    ],
+    "cadence": "v1.1"
+  },
+  "source": {
+    "url": "https://x.com/asuka__create/status/2137671700728918449",
+    "author": "@asuka__create",
+    "published_at": "2026-12-28T22:07:04Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Lightweight, adjustable and rigged base mesh with offline editor and unrestricted CC0 terms."
+  },
+  "image": {
+    "url": "https://asuka-create.com/body/og-2.png",
+    "alt": "Running 3D base body beside pose adjustment sliders",
+    "credit": "Asuka Create"
+  },
+  "verification": {
+    "checked_at": "2026-12-29T08:33:06Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 137093 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-29T08:33:06Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-29T08:33:06Z",
+  "history": [
+    {
+      "operation_id": "c3f3e0e9-7e41-4e6b-967c-ae5a29ba3e5e",
+      "action": "submit",
+      "at": "2026-12-29T08:33:06Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "b6116cbc7428b320da5aeb4867fcc99b4c101b4bd00084ff093b6265c01156db",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
