@@ -55,12 +55,12 @@
     "why": "Broad cross-platform coverage and a free, clearly licensed download; requires extensive device permissions to share screens and input."
   },
   "image": {
-    "url": "https://pbs.twimg.com/media/HamXY47XMAA7qFm.png",
-    "alt": "TwinDesk GitHub README showing the app logo and download buttons",
-    "credit": "@byteonai"
+    "url": "https://raw.githubusercontent.com/InukaAsith/TwinDesk/main/.github/assets/v35-hero-desks.jpg",
+    "alt": "TwinDesk connecting a Windows computer, tablet, Android phone and iPhone",
+    "credit": "TwinDesk / InukaAsith"
   },
   "verification": {
-    "checked_at": "2026-12-29T08:32:40Z",
+    "checked_at": "2026-12-29T08:33:25Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -77,15 +77,15 @@
     "image": {
       "ok": true,
       "status": 200,
-      "detail": "image/png, 94198 bytes"
+      "detail": "image/jpg, 179598 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-29T08:32:40Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-29T08:32:40Z",
+  "updated_at": "2026-12-29T08:33:25Z",
   "history": [
     {
       "operation_id": "2ce0878f-c366-43b7-83f1-5f20fb9035cf",
@@ -95,6 +95,15 @@
       "payload_sha256": "05b330b7828fcd40d3d29e0005307e16d4621ba4126ad0ae1469b56a58cea455",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "ef9ffb2a-ecb0-46f9-aeda-d89b90ee1541",
+      "action": "update",
+      "at": "2026-12-29T08:33:25Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "bc8b9dd72e2ff6521190f60650085c99c7186e2ab66f168dfd3850029c114c95",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
