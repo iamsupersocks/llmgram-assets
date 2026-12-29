@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-2729468c5429",
+  "name": "JOSIE Live 0 Duplex 180H",
+  "summary": "About 180 hours of synthetic English full-duplex conversations between users and a voice assistant. Each speaker is on a separate channel, with word-level timings and logs of interruptions, quiet requests and tool calls.",
+  "category": "datasets",
+  "tags": [
+    "speech",
+    "full-duplex",
+    "voice-assistant",
+    "synthetic",
+    "non-commercial"
+  ],
+  "publisher": {
+    "name": "JOSIE Labs",
+    "url": "https://huggingface.co/josie-labs"
+  },
+  "resource_url": "https://huggingface.co/datasets/josie-labs/JOSIE-Live-0-Duplex-180H",
+  "download_url": "https://huggingface.co/datasets/josie-labs/JOSIE-Live-0-Duplex-180H/tree/main",
+  "access": {
+    "model": "research-only",
+    "license": "CC-BY-NC-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "commercial_use": "no",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Non-commercial use with attribution only. Text and both voices are synthetic. Not gated on Hugging Face."
+  },
+  "procedure": [
+    "Open the dataset page on Hugging Face.",
+    "Download all files with huggingface_hub snapshot_download, or fetch individual WAV and JSON recordings from the Files tab.",
+    "Use the recordings directory as training data."
+  ],
+  "stats": {
+    "count": "3,650 recordings; 179.4 hours",
+    "size": "62.5 GB",
+    "formats": [
+      "WAV",
+      "JSON",
+      "JSONL"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/ActuallyIsaak/status/2137538862486270302",
+    "author": "@ActuallyIsaak",
+    "published_at": "2026-12-28T13:19:13Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Large, detailed dataset for training and testing turn-taking and interruptions in voice assistants; synthetic and restricted to non-commercial use."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/HaoP6vSXEAEfMbi.jpg",
+    "alt": "Hugging Face dataset viewer showing JOSIE Live conversation recordings",
+    "credit": "@ActuallyIsaak"
+  },
+  "verification": {
+    "checked_at": "2026-12-29T08:33:11Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 135112 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-29T08:33:11Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-29T08:33:11Z",
+  "history": [
+    {
+      "operation_id": "d8267148-10e9-421d-adab-8d9744fdcea8",
+      "action": "submit",
+      "at": "2026-12-29T08:33:11Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "b51974d6ae2ac005c8b1cbfa53eb58f9328dd3446002b829bbd4870201052cf9",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
