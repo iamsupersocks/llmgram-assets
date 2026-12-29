@@ -1,0 +1,105 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-dc9fcd796af7",
+  "name": "Shipyard",
+  "summary": "Mac app and command-line tool that lets developers or coding agents test, archive and upload iOS apps to TestFlight. Each run works on a clean copy of the pushed branch and reports which step failed.",
+  "category": "tools",
+  "tags": [
+    "ios",
+    "testflight",
+    "macos",
+    "agents",
+    "deployment"
+  ],
+  "publisher": {
+    "name": "Dan Romero",
+    "url": "https://github.com/danromero"
+  },
+  "resource_url": "https://github.com/danromero/shipyard",
+  "download_url": "https://github.com/danromero/shipyard/releases/latest",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/danromero/shipyard/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0; shipping builds requires a paid Apple Developer account",
+    "notes": "Held on 2026-12-29: repository created on 2026-12-28, less than 3 days old. Requires macOS 15 or later, Xcode and a paid Apple Developer account."
+  },
+  "procedure": [
+    "Download Shipyard.dmg from GitHub releases and move it to Applications, or clone the repository and run ./install.sh.",
+    "Complete the one-time Apple Developer setup described in the README.",
+    "Open a git-backed iOS app project and press Ship, or run shipyard ship."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "DMG",
+      "Swift",
+      "CLI"
+    ],
+    "cadence": "v0.2.0 (2026-12-28)"
+  },
+  "source": {
+    "url": "https://x.com/dwr/status/2137366402462065039",
+    "author": "@dwr",
+    "published_at": "2026-12-28T01:53:55Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/dwr/status/2137366908731293924",
+      "author": "@dwr",
+      "published_at": "2026-12-28T01:55:56Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 6,
+    "why": "Useful focused automation for TestFlight under MIT, but the repository was created on 2026-12-28."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/danromero/shipyard/main/docs/shipyard.png",
+    "alt": "Shipyard showing a sample app build ready to ship",
+    "credit": "Dan Romero"
+  },
+  "verification": {
+    "checked_at": "2026-12-29T08:32:46Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 439107 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-29T08:32:46Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-29T08:32:46Z",
+  "history": [
+    {
+      "operation_id": "fb90fef6-e082-4136-a1c9-ce17e93d25ef",
+      "action": "submit",
+      "at": "2026-12-29T08:32:46Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "b8ab30c5c1eb3435766520797e2f149d99c1ce5503bb6ef0c2e693324494767b",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
