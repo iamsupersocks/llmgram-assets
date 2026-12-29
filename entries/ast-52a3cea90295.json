@@ -1,0 +1,101 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-52a3cea90295",
+  "name": "Nemo Kit for Blender",
+  "summary": "Blender extension for motion design with a layer timeline, nested compositions, masks, keyframes, JavaScript expressions, effects and 2D drawing. Blender 3D scenes can play directly inside a composition.",
+  "category": "tools",
+  "tags": [
+    "blender",
+    "motion-design",
+    "animation",
+    "2d"
+  ],
+  "publisher": {
+    "name": "mysteropodes",
+    "url": "https://github.com/mysteropodes"
+  },
+  "resource_url": "https://github.com/mysteropodes/nemo-for-blender",
+  "download_url": "https://github.com/mysteropodes/nemo-for-blender/releases/latest",
+  "access": {
+    "model": "open-source",
+    "license": "GPL-3.0-or-later",
+    "license_url": "https://github.com/mysteropodes/nemo-for-blender/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Paid work is allowed and creations remain yours. Distributed modified versions of the extension must share source under the same license. Requires Blender 5.2 or later."
+  },
+  "procedure": [
+    "Install Blender 5.2 or later on an Apple silicon Mac, Windows or 64-bit Linux.",
+    "Download the Nemo Kit extension ZIP for your platform from GitHub releases.",
+    "Install the ZIP as a Blender extension following the project's installation guide, then open the Motion tab."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "Blender extension",
+      "MP4",
+      "ProRes",
+      "PNG",
+      "GIF",
+      "SVG",
+      "Rive"
+    ],
+    "cadence": "v0.8.7 (2026-12-28)"
+  },
+  "source": {
+    "url": "https://x.com/Machinedelusion/status/2137635445567795479",
+    "author": "@Machinedelusion",
+    "published_at": "2026-12-28T19:43:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Broad motion-design feature set built on native Blender animation, with explicit commercial permission and export formats."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/mysteropodes/nemo-for-blender/main/docs/media/teaser.webp",
+    "alt": "Teaser image for Nemo Kit motion design in Blender",
+    "credit": "mysteropodes"
+  },
+  "verification": {
+    "checked_at": "2026-12-29T08:32:51Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/webp, 4484846 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-29T08:32:51Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-29T08:32:51Z",
+  "history": [
+    {
+      "operation_id": "04aad879-1ede-402f-ae72-e838c2b98922",
+      "action": "submit",
+      "at": "2026-12-29T08:32:51Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "e5065f5cf5de07d24796ad3aca65c276c3e2e29607961055ebb0b82adffb983b",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
