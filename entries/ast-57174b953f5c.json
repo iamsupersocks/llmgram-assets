@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-57174b953f5c",
+  "name": "SiroinoSotai",
+  "summary": "Free CC0 humanoid base character designed for building VRChat avatars and clothing, also usable in games, video and illustration. Includes separate PC and mobile meshes and 93 shape keys.",
+  "category": "3d-models",
+  "tags": [
+    "character",
+    "avatar",
+    "vrchat",
+    "blender",
+    "cc0",
+    "humanoid"
+  ],
+  "publisher": {
+    "name": "Siroino Works",
+    "url": "https://siroinoworks.booth.pm/"
+  },
+  "resource_url": "https://booth.pm/ja/items/8268676",
+  "download_url": "https://booth.pm/ja/items/8268676",
+  "access": {
+    "model": "free-with-signup",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "commercial_use": "yes",
+    "signup_required": true,
+    "price": "¥0",
+    "notes": "Free download requires signing in to BOOTH. CC0 covers the FBX files, Blender file, textures and Unity settings. Excludes the SiroinoSotai logo and third-party dependencies such as VRChat SDK and lilToon. Do not imply official endorsement."
+  },
+  "procedure": [
+    "Open the SiroinoSotai item page on BOOTH.",
+    "Click the free download button and sign in to BOOTH to get SiroinoSotai_1.0.zip.",
+    "Open the Blender file or import the PC or mobile FBX into Unity or another 3D application."
+  ],
+  "stats": {
+    "count": "2 meshes: PC 16,704 triangles, mobile 3,500 triangles; 93 shape keys",
+    "size": "193 MB ZIP",
+    "formats": [
+      "FBX",
+      "Blender",
+      "UnityPackage",
+      "textures"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/kagetica/status/2137556208194363453",
+    "author": "@kagetica",
+    "published_at": "2026-12-28T14:28:08Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Complete rigged humanoid base with mobile and PC variants and an explicit CC0 license."
+  },
+  "image": {
+    "url": "https://booth.pximg.net/72b7f6ef-9050-482b-9fec-177d12c0ad71/i/8268676/fcb7a5af-8ee6-4149-9f74-63d101618d37_base_resized.jpg",
+    "alt": "SiroinoSotai base character preview",
+    "credit": "Siroino Works"
+  },
+  "verification": {
+    "checked_at": "2026-12-29T08:32:57Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 82335 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-29T08:32:57Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-29T08:32:57Z",
+  "history": [
+    {
+      "operation_id": "ecaec543-ccf2-43ba-a301-d1befbc46c53",
+      "action": "submit",
+      "at": "2026-12-29T08:32:57Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "f4d5dddade6f9b795bea14d76c0920c42d51df50d5cff38f59b85e180936b191",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
