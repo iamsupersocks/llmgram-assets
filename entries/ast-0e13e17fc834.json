@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-0e13e17fc834",
+  "name": "TwinDesk",
+  "summary": "Connects Mac, Windows and Linux computers with Android and iOS devices so they share one mouse and keyboard, screens, files, clipboard and notifications. Works without an account or cloud service.",
+  "category": "tools",
+  "tags": [
+    "cross-device",
+    "remote-desktop",
+    "clipboard",
+    "productivity"
+  ],
+  "publisher": {
+    "name": "InukaAsith",
+    "url": "https://github.com/InukaAsith"
+  },
+  "resource_url": "https://github.com/InukaAsith/TwinDesk",
+  "download_url": "https://github.com/InukaAsith/TwinDesk/releases/latest",
+  "access": {
+    "model": "open-source",
+    "license": "GPL-3.0",
+    "license_url": "https://github.com/InukaAsith/TwinDesk/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0, including TwinDesk Pro",
+    "notes": "Distributed modified versions must remain under GPL-3.0. Third-party components have their own licenses."
+  },
+  "procedure": [
+    "Download the installer for each device from the GitHub releases page.",
+    "Install and open TwinDesk on the devices.",
+    "Pair nearby devices by code or QR code and choose what each device shares."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "macOS",
+      "Windows",
+      "Linux",
+      "Android",
+      "iOS",
+      "Web"
+    ],
+    "cadence": "Latest release v3.6.3 (2026-12-28)"
+  },
+  "source": {
+    "url": "https://x.com/byteonai/status/2137408055973142664",
+    "author": "@byteonai",
+    "published_at": "2026-12-28T04:39:26Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Broad cross-platform coverage and a free, clearly licensed download; requires extensive device permissions to share screens and input."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/HamXY47XMAA7qFm.png",
+    "alt": "TwinDesk GitHub README showing the app logo and download buttons",
+    "credit": "@byteonai"
+  },
+  "verification": {
+    "checked_at": "2026-12-29T08:32:40Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 94198 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-29T08:32:40Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-29T08:32:40Z",
+  "history": [
+    {
+      "operation_id": "2ce0878f-c366-43b7-83f1-5f20fb9035cf",
+      "action": "submit",
+      "at": "2026-12-29T08:32:40Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "05b330b7828fcd40d3d29e0005307e16d4621ba4126ad0ae1469b56a58cea455",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
