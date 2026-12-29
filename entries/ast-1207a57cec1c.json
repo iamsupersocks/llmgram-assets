@@ -60,7 +60,7 @@
     "credit": "Asuka Create"
   },
   "verification": {
-    "checked_at": "2026-12-29T08:33:06Z",
+    "checked_at": "2026-12-29T08:33:48Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -80,12 +80,12 @@
       "detail": "image/png, 137093 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-29T08:33:06Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-29T08:33:06Z",
+  "updated_at": "2026-12-29T08:33:48Z",
   "history": [
     {
       "operation_id": "c3f3e0e9-7e41-4e6b-967c-ae5a29ba3e5e",
@@ -95,6 +95,15 @@
       "payload_sha256": "b6116cbc7428b320da5aeb4867fcc99b4c101b4bd00084ff093b6265c01156db",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "c4ad4f73-aecb-4012-b1f6-46e3ac74e92a",
+      "action": "update",
+      "at": "2026-12-29T08:33:48Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "f30ca4920297d22469194bb66ebb1ad43b910ee44df746a63e1cf33c11ca6ed0",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
