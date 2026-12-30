@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-839e72c6ba44",
+  "name": "Freefall",
+  "summary": "Desktop voice and screen agent that carries out spoken requests by interacting with applications. Works with cloud model providers or local models through Ollama.",
+  "category": "tools",
+  "tags": [
+    "agents",
+    "voice",
+    "desktop",
+    "automation"
+  ],
+  "publisher": {
+    "name": "walidboulanouar",
+    "url": "https://github.com/walidboulanouar"
+  },
+  "resource_url": "https://github.com/walidboulanouar/freefall",
+  "download_url": "https://github.com/walidboulanouar/freefall/releases/tag/v0.5.0",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/walidboulanouar/freefall/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 for the app; cloud model APIs are billed separately by their providers",
+    "notes": "MIT; retain the copyright and license notice. Offline demo and local Ollama models need no API key. The macOS build supports Apple silicon only."
+  },
+  "procedure": [
+    "Download the macOS, Windows or Linux build from the GitHub release.",
+    "Grant the requested screen recording, accessibility and input permissions.",
+    "Choose a local Ollama model or add a cloud model provider key."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "macOS DMG",
+      "Windows MSI",
+      "Linux AppImage",
+      "Python"
+    ],
+    "cadence": "Latest release v0.5.0 (2026-12-30)"
+  },
+  "source": {
+    "url": "https://x.com/howdanielsee/status/2138144064088510646",
+    "author": "@howdanielsee",
+    "published_at": "2026-12-30T05:24:04Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Free MIT-licensed desktop agent with packaged builds and local model support; a young project created on 2026-12-15."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/walidboulanouar/freefall/main/assets/freefall-app-confirm-light.png",
+    "alt": "Freefall asking for confirmation before clicking a search button",
+    "credit": "Freefall contributors"
+  },
+  "verification": {
+    "checked_at": "2026-12-30T08:32:41Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 380391 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-30T08:32:41Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-30T08:32:41Z",
+  "history": [
+    {
+      "operation_id": "bfb86126-f2d5-436b-baed-4312b4964505",
+      "action": "submit",
+      "at": "2026-12-30T08:32:41Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "d5abf618de486b35d7864856a496d0e91ad02cea4cbfa1b4dee8c95f4a2bbbae",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
