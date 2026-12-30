@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-2d3f9abd6146",
+  "name": "Genie Sim",
+  "summary": "AgiBot's robotics simulation platform for collecting data, training and evaluating robots. Includes robot simulation, teleoperation, ROS 2 integration and benchmark tasks built around Isaac Sim and other physics backends.",
+  "category": "simulation",
+  "tags": [
+    "robotics",
+    "simulation",
+    "ros-2",
+    "isaac-sim",
+    "benchmark"
+  ],
+  "publisher": {
+    "name": "AgiBot",
+    "url": "https://github.com/AgibotTech"
+  },
+  "resource_url": "https://github.com/AgibotTech/genie_sim",
+  "download_url": "https://github.com/AgibotTech/genie_sim/releases/tag/v3.6.0",
+  "access": {
+    "model": "open-source",
+    "license": "MPL-2.0 and component-specific licenses",
+    "license_url": "https://github.com/AgibotTech/genie_sim/blob/main/LICENSE",
+    "commercial_use": "unknown",
+    "signup_required": false,
+    "price": "$0 to download; requires suitable computing hardware and third-party simulation software",
+    "notes": "source/geniesim and source/data_collection are MPL-2.0. source/scene_reconstruction contains code under multiple licenses; check each component's license before commercial use."
+  },
+  "procedure": [
+    "Clone https://github.com/AgibotTech/genie_sim or download the release archive.",
+    "Install the CLI with `pip install -e source/geniesim_cli/`.",
+    "Build and start the simulation containers following the Quick start section."
+  ],
+  "stats": {
+    "count": "1,997 GitHub stars",
+    "size": "",
+    "formats": [
+      "Python",
+      "Docker",
+      "ROS 2"
+    ],
+    "cadence": "Latest release v3.6.0 (2026-11-16)"
+  },
+  "source": {
+    "url": "https://x.com/gitrepos/status/2138153379083772129",
+    "author": "@gitrepos",
+    "published_at": "2026-12-30T06:01:05Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Established robotics simulation platform with downloadable releases; licensing differs between components."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/AgibotTech/genie_sim/main/docs/video_preview.jpg",
+    "alt": "Real and simulated AgiBot humanoid robots compared side by side",
+    "credit": "AgiBot"
+  },
+  "verification": {
+    "checked_at": "2026-12-30T08:32:30Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 308747 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-30T08:32:30Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-30T08:32:30Z",
+  "history": [
+    {
+      "operation_id": "f8f29d95-9dc3-440d-a01c-966f12e4069d",
+      "action": "submit",
+      "at": "2026-12-30T08:32:30Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "6a1cf0e922dda46cdae88d2545f8ca34df1b34fc35c042b6b911e3b71f04a59e",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
