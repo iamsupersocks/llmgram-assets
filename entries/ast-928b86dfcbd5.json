@@ -58,7 +58,7 @@
     "credit": "TwinCrate"
   },
   "verification": {
-    "checked_at": "2026-12-30T08:32:25Z",
+    "checked_at": "2026-12-30T08:33:12Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -78,12 +78,12 @@
       "detail": "image/jpg, 51437 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-30T08:32:25Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-30T08:32:25Z",
+  "updated_at": "2026-12-30T08:33:12Z",
   "history": [
     {
       "operation_id": "44f26d22-53f3-4f18-aea7-54fe61f42b94",
@@ -93,6 +93,15 @@
       "payload_sha256": "77ee2e5d9fe09bf7e19dd51f9a1432a1e19dbe15d80062a68a5b357949bcc982",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "931388a2-2dd4-4169-b86c-0a0c8b8aea2b",
+      "action": "update",
+      "at": "2026-12-30T08:33:12Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "7a698f8dc4720818f4c19d91831cc1cd401475d1993a81a8813d3c7a6c3a896d",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
