@@ -58,7 +58,7 @@
     "credit": "Freefall contributors"
   },
   "verification": {
-    "checked_at": "2026-12-30T08:32:41Z",
+    "checked_at": "2026-12-30T08:33:29Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -78,12 +78,12 @@
       "detail": "image/png, 380391 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-30T08:32:41Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-30T08:32:41Z",
+  "updated_at": "2026-12-30T08:33:29Z",
   "history": [
     {
       "operation_id": "bfb86126-f2d5-436b-baed-4312b4964505",
@@ -93,6 +93,15 @@
       "payload_sha256": "d5abf618de486b35d7864856a496d0e91ad02cea4cbfa1b4dee8c95f4a2bbbae",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "0645cd91-1bc4-46d6-aca5-123be827b6b0",
+      "action": "update",
+      "at": "2026-12-30T08:33:29Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "a6a202cc9970a66bbfbeba9a15678e9c5ba1a42bd08d6c1dc0da66b95242361e",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
