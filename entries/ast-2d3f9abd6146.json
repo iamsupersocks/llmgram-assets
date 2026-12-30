@@ -21,10 +21,10 @@
     "model": "open-source",
     "license": "MPL-2.0 and component-specific licenses",
     "license_url": "https://github.com/AgibotTech/genie_sim/blob/main/LICENSE",
-    "commercial_use": "unknown",
+    "commercial_use": "restricted",
     "signup_required": false,
     "price": "$0 to download; requires suitable computing hardware and third-party simulation software",
-    "notes": "source/geniesim and source/data_collection are MPL-2.0. source/scene_reconstruction contains code under multiple licenses; check each component's license before commercial use."
+    "notes": "Core modules source/geniesim_* and source/data_collection are MPL-2.0 unless otherwise specified. The scene_reconstruction module includes components under separate licenses, including GPL v2 (CloudCompare), an NVIDIA license (Difix3D) and PGSR; check those components before commercial use."
   },
   "procedure": [
     "Clone https://github.com/AgibotTech/genie_sim or download the release archive.",
@@ -58,7 +58,7 @@
     "credit": "AgiBot"
   },
   "verification": {
-    "checked_at": "2026-12-30T08:32:30Z",
+    "checked_at": "2026-12-30T08:33:17Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -78,12 +78,12 @@
       "detail": "image/jpg, 308747 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-30T08:32:30Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-30T08:32:30Z",
+  "updated_at": "2026-12-30T08:33:17Z",
   "history": [
     {
       "operation_id": "f8f29d95-9dc3-440d-a01c-966f12e4069d",
@@ -93,6 +93,15 @@
       "payload_sha256": "6a1cf0e922dda46cdae88d2545f8ca34df1b34fc35c042b6b911e3b71f04a59e",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "477cead9-647c-4075-8fcd-a9e0a4eb1320",
+      "action": "update",
+      "at": "2026-12-30T08:33:17Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "5a5211dc4bb41a1779784de4b46b294fc0f4aaff8f558b746b85c7cfc84dcdd4",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
