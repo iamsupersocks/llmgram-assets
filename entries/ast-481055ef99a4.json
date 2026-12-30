@@ -55,7 +55,7 @@
     "credit": "Motion Canvas contributors"
   },
   "verification": {
-    "checked_at": "2026-12-30T08:32:35Z",
+    "checked_at": "2026-12-30T08:33:23Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -75,12 +75,12 @@
       "detail": "image/png, 28564 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-30T08:32:35Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-30T08:32:35Z",
+  "updated_at": "2026-12-30T08:33:23Z",
   "history": [
     {
       "operation_id": "6fda0237-b5dd-4c2d-9e44-e483cbdcd1c9",
@@ -90,6 +90,15 @@
       "payload_sha256": "fd325c26e25111afaae6be3997bf6c87c77005d818cc8320d116e776f709477a",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "eb9b3451-cd7f-4fba-885c-3bc3459eb06b",
+      "action": "update",
+      "at": "2026-12-30T08:33:23Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "40d5187a87b0b112400c9edf172d928ccdc9d9d4f4d7579bbad8ccfeb0dd6042",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
