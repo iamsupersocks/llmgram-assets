@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-928b86dfcbd5",
+  "name": "TwinCrate",
+  "summary": "Lightweight 3D models of factory and warehouse equipment, including conveyors, racks, forklifts, robots and machine tools. Models are scaled in metres and come in three levels of detail for layouts and visualization.",
+  "category": "3d-models",
+  "tags": [
+    "factory",
+    "warehouse",
+    "digital-twin",
+    "glb",
+    "3d"
+  ],
+  "publisher": {
+    "name": "TwinCrate",
+    "url": "https://twincrate.com/"
+  },
+  "resource_url": "https://twincrate.com/",
+  "download_url": "https://huggingface.co/datasets/Twincrate/factory-warehouse-3d-models",
+  "access": {
+    "model": "free",
+    "license": "CC-BY-4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Credit TwinCrate when using the models. Licenses already granted remain valid; future products, such as moving versions, may be paid. Dimensions are generic design choices, and speed, capacity and physics data are not included."
+  },
+  "procedure": [
+    "Open TwinCrate and choose a model, or open the full dataset on Hugging Face.",
+    "Download an individual model or load the dataset with `load_dataset(\"Twincrate/factory-warehouse-3d-models\", split=\"train\")`.",
+    "Use the separate JaamSim versions when importing into JaamSim."
+  ],
+  "stats": {
+    "count": "1,503 models; 1,183 designs",
+    "size": "",
+    "formats": [
+      "GLB",
+      "JSON",
+      "JaamSim"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/twin_crate/status/2137861309341581389",
+    "author": "@twin_crate",
+    "published_at": "2026-12-29T10:40:30Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Large, consistently licensed collection of industrial 3D models, downloadable without signup and usable commercially with attribution."
+  },
+  "image": {
+    "url": "https://twincrate.com/static/line.jpg",
+    "alt": "3D model of a conveyor belt carrying a cardboard box",
+    "credit": "TwinCrate"
+  },
+  "verification": {
+    "checked_at": "2026-12-30T08:32:25Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 51437 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-30T08:32:25Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-30T08:32:25Z",
+  "history": [
+    {
+      "operation_id": "44f26d22-53f3-4f18-aea7-54fe61f42b94",
+      "action": "submit",
+      "at": "2026-12-30T08:32:25Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "77ee2e5d9fe09bf7e19dd51f9a1432a1e19dbe15d80062a68a5b357949bcc982",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
