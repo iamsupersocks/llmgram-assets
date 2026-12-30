@@ -1,0 +1,95 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-481055ef99a4",
+  "name": "Motion Canvas",
+  "summary": "TypeScript library and visual editor for creating vector animations synchronized with voice-overs. Animations are programmed with generators and previewed in real time, making it suitable for explanatory videos.",
+  "category": "tools",
+  "tags": [
+    "animation",
+    "video",
+    "typescript",
+    "vector-graphics"
+  ],
+  "publisher": {
+    "name": "motion-canvas",
+    "url": "https://github.com/motion-canvas"
+  },
+  "resource_url": "https://github.com/motion-canvas/motion-canvas",
+  "download_url": "https://github.com/motion-canvas/motion-canvas/releases/tag/v3.17.2",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/motion-canvas/motion-canvas/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT; retain the copyright and license notice when redistributing."
+  },
+  "procedure": [
+    "Install Node.js and follow the Motion Canvas quickstart at https://motion-canvas.io/docs/quickstart.",
+    "Write animations in TypeScript and preview them in the editor.",
+    "Alternatively clone the repository and run `npm install` and `npx lerna run build` to work on Motion Canvas itself."
+  ],
+  "stats": {
+    "count": "21,821 GitHub stars",
+    "size": "",
+    "formats": [
+      "TypeScript"
+    ],
+    "cadence": "Latest GitHub release v3.17.2 (2024-12-14); repository last pushed 2026-07-02"
+  },
+  "source": {
+    "url": "https://x.com/gitrepos/status/2137881715271950800",
+    "author": "@gitrepos",
+    "published_at": "2026-12-29T12:01:35Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Widely used MIT-licensed animation tool, though its latest tagged GitHub release dates from December 2024."
+  },
+  "image": {
+    "url": "https://repository-images.githubusercontent.com/520955562/cc460c06-142c-4559-bd70-5ed5a5a797e3",
+    "alt": "Motion Canvas logo and name",
+    "credit": "Motion Canvas contributors"
+  },
+  "verification": {
+    "checked_at": "2026-12-30T08:32:35Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 28564 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-30T08:32:35Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-30T08:32:35Z",
+  "history": [
+    {
+      "operation_id": "6fda0237-b5dd-4c2d-9e44-e483cbdcd1c9",
+      "action": "submit",
+      "at": "2026-12-30T08:32:35Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "fd325c26e25111afaae6be3997bf6c87c77005d818cc8320d116e776f709477a",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
