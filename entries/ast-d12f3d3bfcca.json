@@ -1,0 +1,103 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-d12f3d3bfcca",
+  "name": "TinyASR",
+  "summary": "Telegram's offline speech recognition models and runtime for phones, desktops and browsers. Covers 75 languages and script variants with compressed language packs of about 30–38 MiB, supporting live transcription and a second, more accurate pass.",
+  "category": "models-weights",
+  "tags": [
+    "speech-to-text",
+    "offline",
+    "multilingual",
+    "telegram"
+  ],
+  "publisher": {
+    "name": "Telegram",
+    "url": "https://huggingface.co/TelegramMessenger"
+  },
+  "resource_url": "https://huggingface.co/TelegramMessenger/TinyASR",
+  "download_url": "https://huggingface.co/TelegramMessenger/TinyASR/tree/main",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://huggingface.co/TelegramMessenger/TinyASR/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Apache 2.0 covers the quantized models and float32 checkpoints; retain the license and notices when redistributing. Bundled Silero VAD is MIT."
+  },
+  "procedure": [
+    "Open the Hugging Face model page and choose a language pack.",
+    "Download a pack, for example `hf download TelegramMessenger/TinyASR models/en-ru-uk.tzf.gz --local-dir .`.",
+    "Use the Rust library from https://github.com/dkaraush/tinyasr, or try the linked browser demo."
+  ],
+  "stats": {
+    "count": "38 ASR language packs, 75 languages and script variants",
+    "size": "About 30–38 MiB per compressed language pack",
+    "formats": [
+      "tzf.gz",
+      "safetensors"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/durov/status/2137949554876313742",
+    "author": "@durov",
+    "published_at": "2026-12-29T16:31:09Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/vishalsingh2972/status/2137958531982885012",
+      "author": "@vishalsingh2972",
+      "published_at": "2026-12-29T17:06:50Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 9,
+    "why": "Official Telegram release with a clear Apache 2.0 license, ungated downloads and small offline models for many languages."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/HauFySabcAETofF.jpg",
+    "alt": "Chart comparing speech recognition models including TinyASR",
+    "credit": "Pavel Durov / @durov"
+  },
+  "verification": {
+    "checked_at": "2026-12-30T08:32:17Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 69708 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-30T08:32:17Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-30T08:32:17Z",
+  "history": [
+    {
+      "operation_id": "3e784a7b-208e-476e-a253-bd429ccbcb28",
+      "action": "submit",
+      "at": "2026-12-30T08:32:17Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "dcd9c7b195a43f2394aeac587479fd6d46b7c5cb97d557ab12aef4697a38696c",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
