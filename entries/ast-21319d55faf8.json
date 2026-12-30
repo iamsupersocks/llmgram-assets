@@ -1,0 +1,97 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-21319d55faf8",
+  "name": "OpenDesign",
+  "summary": "Local-first workspace for creating prototypes, websites, presentations, images and videos with AI agents. Connects to coding agents or model providers through the user's own keys, or to local models.",
+  "category": "tools",
+  "tags": [
+    "design",
+    "prototyping",
+    "agents",
+    "local-first"
+  ],
+  "publisher": {
+    "name": "nexu-io",
+    "url": "https://github.com/nexu-io"
+  },
+  "resource_url": "https://github.com/nexu-io/open-design",
+  "download_url": "https://github.com/nexu-io/open-design/releases/tag/open-design-v0.27.4",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/nexu-io/open-design/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 to run locally; model provider usage and optional OpenDesign Cloud plans are separate",
+    "notes": "Apache 2.0; retain license and notices. Some bundled templates keep their original licenses."
+  },
+  "procedure": [
+    "Download the macOS or Windows desktop app from the GitHub release; Linux users can run from source.",
+    "Connect a coding agent CLI, a model provider key, or a local service such as Ollama.",
+    "Start a prototype, presentation or other design project."
+  ],
+  "stats": {
+    "count": "114,076 GitHub stars",
+    "size": "",
+    "formats": [
+      "macOS",
+      "Windows",
+      "TypeScript"
+    ],
+    "cadence": "Latest release open-design-v0.27.4 (2026-12-09)"
+  },
+  "source": {
+    "url": "https://x.com/hello_orbifield/status/2138129324100538839",
+    "author": "@hello_orbifield",
+    "published_at": "2026-12-30T04:25:30Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Popular, actively released local design workspace under Apache 2.0, with packaged desktop apps."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/nexu-io/open-design/main/docs/screenshots/product-tour/home-workspace-2026-09-30-220844.png",
+    "alt": "OpenDesign home workspace for starting a prototype",
+    "credit": "nexu-io"
+  },
+  "verification": {
+    "checked_at": "2026-12-30T08:32:47Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 488909 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-30T08:32:47Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-30T08:32:47Z",
+  "history": [
+    {
+      "operation_id": "9e2d11ee-e9c1-4998-aa46-5d843e946a60",
+      "action": "submit",
+      "at": "2026-12-30T08:32:47Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "17fa01888a2b1e8435865746696b97a792aaf5a2e32f51594dba414eecd66ebc",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
