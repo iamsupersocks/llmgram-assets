@@ -57,7 +57,7 @@
     "credit": "nexu-io"
   },
   "verification": {
-    "checked_at": "2026-12-30T08:32:47Z",
+    "checked_at": "2026-12-30T08:33:35Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -77,12 +77,12 @@
       "detail": "image/png, 488909 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-30T08:32:47Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-30T08:32:47Z",
+  "updated_at": "2026-12-30T08:33:35Z",
   "history": [
     {
       "operation_id": "9e2d11ee-e9c1-4998-aa46-5d843e946a60",
@@ -92,6 +92,15 @@
       "payload_sha256": "17fa01888a2b1e8435865746696b97a792aaf5a2e32f51594dba414eecd66ebc",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "9ea47c52-2f07-4bc6-af1f-3179a5b6c656",
+      "action": "update",
+      "at": "2026-12-30T08:33:35Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "54611faafdef15281b3cf160df7910b88a3c6217b70e1412dc3853c52e7b6e94",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
