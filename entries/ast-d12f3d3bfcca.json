@@ -63,7 +63,7 @@
     "credit": "Pavel Durov / @durov"
   },
   "verification": {
-    "checked_at": "2026-12-30T08:32:17Z",
+    "checked_at": "2026-12-30T08:33:06Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -83,12 +83,12 @@
       "detail": "image/jpg, 69708 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-30T08:32:17Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-30T08:32:17Z",
+  "updated_at": "2026-12-30T08:33:06Z",
   "history": [
     {
       "operation_id": "3e784a7b-208e-476e-a253-bd429ccbcb28",
@@ -98,6 +98,15 @@
       "payload_sha256": "dcd9c7b195a43f2394aeac587479fd6d46b7c5cb97d557ab12aef4697a38696c",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "cd4db041-1f72-450a-a27f-49946323ac87",
+      "action": "update",
+      "at": "2026-12-30T08:33:06Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "2052b82ecc64c98edb1a694292361eb7a26cc2c633a9c7d1c9b931d9644c5efa",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
