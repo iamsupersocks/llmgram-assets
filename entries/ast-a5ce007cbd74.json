@@ -56,7 +56,7 @@
     "credit": "Unitree Robotics"
   },
   "verification": {
-    "checked_at": "2026-12-31T08:37:53Z",
+    "checked_at": "2026-12-31T08:38:52Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -76,12 +76,12 @@
       "detail": "image/webp, 1965548 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-31T08:37:53Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-31T08:37:53Z",
+  "updated_at": "2026-12-31T08:38:52Z",
   "history": [
     {
       "operation_id": "75ceac0b-4300-4e2c-a72b-0a91744763ec",
@@ -91,6 +91,15 @@
       "payload_sha256": "8c89d35073090160095159bcea64399e815d5cdfc83ce5d52d324ef4c50e6f90",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "4b3e6fc7-7e7c-42ec-acdc-afd3c7e487a9",
+      "action": "update",
+      "at": "2026-12-31T08:38:52Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "a016cc770cb621d57f56828571f404e336767a6f716b28b45533960cacd2482f",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
