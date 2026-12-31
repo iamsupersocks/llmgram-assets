@@ -58,7 +58,7 @@
     "credit": "SuperCI"
   },
   "verification": {
-    "checked_at": "2026-12-31T08:37:39Z",
+    "checked_at": "2026-12-31T08:38:35Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -78,12 +78,12 @@
       "detail": "image/webp, 90234 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-31T08:37:39Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-31T08:37:39Z",
+  "updated_at": "2026-12-31T08:38:35Z",
   "history": [
     {
       "operation_id": "c39ce041-654d-4ca6-bd21-1ffe78e8e453",
@@ -93,6 +93,15 @@
       "payload_sha256": "dffb11969689e66a70cb5254e02d01e75e87799e0f9afcae3f1665e9ea9d2690",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "c631e4af-df66-48f7-a96c-3a217f191e8b",
+      "action": "update",
+      "at": "2026-12-31T08:38:35Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "85b7266a4f36fa751f67801b87a2fe683d81a46614c204a9a2e165804dafbe5e",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
