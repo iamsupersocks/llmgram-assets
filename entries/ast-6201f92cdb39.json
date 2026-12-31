@@ -63,7 +63,7 @@
     "credit": "@CharmerChenmeng"
   },
   "verification": {
-    "checked_at": "2026-12-31T08:37:53Z",
+    "checked_at": "2026-12-31T08:38:47Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -83,12 +83,12 @@
       "detail": "image/jpg, 197869 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-31T08:37:53Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-31T08:37:53Z",
+  "updated_at": "2026-12-31T08:38:47Z",
   "history": [
     {
       "operation_id": "d7f4b6da-7f36-43ac-a5e5-5e49a80ac8fb",
@@ -98,6 +98,15 @@
       "payload_sha256": "fc84018fd51c44e7f7c660e42aa3a0d2d957c4bedf8dab5b8167d1cbb488f5fc",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "dab383be-e5f9-45ab-8d5f-3691dcc247a5",
+      "action": "update",
+      "at": "2026-12-31T08:38:47Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "66d03f219ecab61f40e4a10902883c541db6f635936cec2c652987330e86024e",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
