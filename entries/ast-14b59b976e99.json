@@ -1,0 +1,95 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-14b59b976e99",
+  "name": "50 Free Game Sound Effects (LINDAK)",
+  "summary": "Pack of 50 game sound effects (44.1 kHz, 16-bit mono WAV) in ten categories, including UI clicks, collectibles, explosions, magic and retro arcade sounds. Usable in commercial projects without attribution.",
+  "category": "audio-sfx",
+  "tags": [
+    "sfx",
+    "game-audio",
+    "wav"
+  ],
+  "publisher": {
+    "name": "LINDAK",
+    "url": "https://lindakgames.itch.io/"
+  },
+  "resource_url": "https://lindakgames.itch.io/50-free-game-sound-effects",
+  "download_url": "https://lindakgames.itch.io/50-free-game-sound-effects",
+  "access": {
+    "model": "free",
+    "license": "LINDAK royalty-free license",
+    "license_url": "https://lindakgames.itch.io/50-free-game-sound-effects",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0; a separate larger collection of 2,100 sound effects is offered",
+    "notes": "Personal and commercial use in unlimited projects; no credit required. Standalone redistribution and resale are prohibited. Full terms are in the included Licence.txt. Publisher discloses AI assistance."
+  },
+  "procedure": [
+    "Open the itch.io page and use Download to get LINDAK-50-Free-Game-SFX.zip.",
+    "Extract the ZIP and browse the ten categorized folders.",
+    "Drag the WAV files into a game engine or audio editor, following the included Licence.txt."
+  ],
+  "stats": {
+    "count": "50 sound effects in 10 categories",
+    "size": "1.7 MB; 44.1 kHz audio",
+    "formats": [
+      "WAV 16-bit mono",
+      "ZIP"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/KSathyamoo28114/status/2138237130296160614",
+    "author": "@KSathyamoo28114",
+    "published_at": "2026-12-30T11:33:53Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Free direct download with explicit commercial-use terms on the publisher page; standalone redistribution is not allowed."
+  },
+  "image": {
+    "url": "https://img.itch.zone/aW1nLzM1NDE5NjQzLnBuZw==/original/XKRCjQ.png",
+    "alt": "Cover of LINDAK's 50 Free Game Sound Effects pack",
+    "credit": "LINDAK"
+  },
+  "verification": {
+    "checked_at": "2026-12-31T08:38:23Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 1552412 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-31T08:38:23Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-31T08:38:23Z",
+  "history": [
+    {
+      "operation_id": "85c138ef-d23c-4d83-8f7b-190812a6786d",
+      "action": "submit",
+      "at": "2026-12-31T08:38:23Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "9cd960b84183e9ba35337cfc8e41a38c81435307f637d09c9abe1e0fbcf4ed5d",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
