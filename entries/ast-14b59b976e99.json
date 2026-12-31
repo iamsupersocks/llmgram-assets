@@ -55,7 +55,7 @@
     "credit": "LINDAK"
   },
   "verification": {
-    "checked_at": "2026-12-31T08:38:23Z",
+    "checked_at": "2026-12-31T08:38:53Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -75,12 +75,12 @@
       "detail": "image/png, 1552412 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-31T08:38:23Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-31T08:38:23Z",
+  "updated_at": "2026-12-31T08:38:53Z",
   "history": [
     {
       "operation_id": "85c138ef-d23c-4d83-8f7b-190812a6786d",
@@ -90,6 +90,15 @@
       "payload_sha256": "9cd960b84183e9ba35337cfc8e41a38c81435307f637d09c9abe1e0fbcf4ed5d",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "78d9862d-f207-4293-9a3d-a82a0b591247",
+      "action": "update",
+      "at": "2026-12-31T08:38:53Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "80a6f9059ba63b8a5fd5f9747fb2f5016b929d5e967418648229899ab8d7d3ca",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
