@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-13cba24de0a7",
+  "name": "Bleed",
+  "summary": "Browser-based design tool combining layout, photo editing, live shaders and code on one canvas shared by people and agents. Files stay on the user's computer.",
+  "category": "tools",
+  "tags": [
+    "design",
+    "mcp",
+    "photo-editing",
+    "agents"
+  ],
+  "publisher": {
+    "name": "Anomaly",
+    "url": "https://github.com/anomalyco"
+  },
+  "resource_url": "https://github.com/anomalyco/bleed",
+  "download_url": "https://github.com/anomalyco/bleed/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/anomalyco/bleed/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Held on 2026-12-31: repository created on 2026-12-29, less than 3 days old. Free, no account. Bundled icons, fonts and other components retain their own licenses."
+  },
+  "procedure": [
+    "Open https://bleed.build/app to edit in the browser without an account.",
+    "Or clone https://github.com/anomalyco/bleed; alpha desktop builds are linked from the README.",
+    "Save work in browser storage, a folder, or a .bleed file."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      ".bleed",
+      "PSD",
+      "Figma",
+      "CSS",
+      "React",
+      "SwiftUI"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/bilalahmad_72/status/2138241187194785892",
+    "author": "@bilalahmad_72",
+    "published_at": "2026-12-30T11:50:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Broad free design tool under MIT with local files, but the repository was created on 2026-12-29."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/anomalyco/bleed/HEAD/web/public/img/shot-design.webp",
+    "alt": "Bleed editor in Design mode with a six-card grid selected",
+    "credit": "Anomaly"
+  },
+  "verification": {
+    "checked_at": "2026-12-31T08:38:02Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/webp, 163552 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-31T08:38:02Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-31T08:38:02Z",
+  "history": [
+    {
+      "operation_id": "822956e8-d2ce-4b70-a9eb-cf5f6811e781",
+      "action": "submit",
+      "at": "2026-12-31T08:38:02Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "e4304e5d9cdee51d6fffea2f91128cc64626b18ab1848ae4b4ba229bfbd52d22",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
