@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-b723e4557dd0",
+  "name": "SuperCI",
+  "summary": "Self-hosted CI router that sends GitHub Actions and GitLab CI jobs to the first available runner among your own machines, cloud spot instances and hosted CI providers.",
+  "category": "tools",
+  "tags": [
+    "ci",
+    "github-actions",
+    "gitlab",
+    "runners"
+  ],
+  "publisher": {
+    "name": "SuperCI",
+    "url": "https://github.com/supercorp-ai"
+  },
+  "resource_url": "https://github.com/supercorp-ai/superci",
+  "download_url": "https://github.com/supercorp-ai/superci/releases/latest",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/supercorp-ai/superci/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 for SuperCI; cloud runners billed by the provider",
+    "notes": "MIT; retain the copyright and license notice when redistributing. No SuperCI account required. Deployment needs access to a provider such as AWS, Cloudflare or Modal; paid cloud compute and any card requirements depend on that provider."
+  },
+  "procedure": [
+    "Run `npx @superci/cli dashboard` to open the local dashboard.",
+    "Sign in to AWS, Cloudflare or Modal and deploy the control plane.",
+    "Connect GitHub or GitLab and add the allowed runners in priority order.",
+    "Set `runs-on: superci` in a GitHub workflow, or use `tags: [superci]` in GitLab."
+  ],
+  "stats": {
+    "count": "44+ runner destinations",
+    "size": "",
+    "formats": [
+      "Rust",
+      "CLI",
+      "Desktop app"
+    ],
+    "cadence": "v0.33.1 (2026-12-31)"
+  },
+  "source": {
+    "url": "https://x.com/jaywcjlove/status/2138211008183439389",
+    "author": "@jaywcjlove",
+    "published_at": "2026-12-30T09:50:05Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "MIT-licensed CI routing with public release binaries; users pay only for the compute they consume."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/supercorp-ai/superci/main/.github/readme/dashboard-light.webp",
+    "alt": "SuperCI dashboard for routing CI jobs",
+    "credit": "SuperCI"
+  },
+  "verification": {
+    "checked_at": "2026-12-31T08:37:39Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/webp, 90234 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-31T08:37:39Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-31T08:37:39Z",
+  "history": [
+    {
+      "operation_id": "c39ce041-654d-4ca6-bd21-1ffe78e8e453",
+      "action": "submit",
+      "at": "2026-12-31T08:37:39Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "dffb11969689e66a70cb5254e02d01e75e87799e0f9afcae3f1665e9ea9d2690",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
