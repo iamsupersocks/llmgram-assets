@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-eb3c1d0940eb",
+  "name": "Mesh Editor",
+  "summary": "3D modeling studio for creating, editing, sculpting, retopologizing and optimizing 3D assets. Runs client-side in a browser, as a desktop app, or as an embeddable web component, with optional bring-your-own AI.",
+  "category": "tools",
+  "tags": [
+    "3d",
+    "modeling",
+    "babylon.js",
+    "sculpting"
+  ],
+  "publisher": {
+    "name": "peer2p",
+    "url": "https://github.com/peer2p"
+  },
+  "resource_url": "https://github.com/peer2p/mesheditor",
+  "download_url": "https://github.com/peer2p/mesheditor/releases/latest",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/peer2p/mesheditor/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Permits commercial use, modification and distribution; retain copyright notice, attribution and license text. Optional AI features use your own AI provider."
+  },
+  "procedure": [
+    "Use it online at https://peer2p.github.io/mesheditor/ without downloading anything.",
+    "Or download the desktop installer for macOS, Windows or Linux from GitHub releases.",
+    "Import GLB, GLTF, OBJ, STL or PLY files and export the edited model."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "GLB",
+      "GLTF",
+      "OBJ",
+      "STL",
+      "PLY"
+    ],
+    "cadence": "v1.21.0"
+  },
+  "source": {
+    "url": "https://x.com/kulturschokolad/status/2138546013132485022",
+    "author": "@kulturschokolad",
+    "published_at": "2026-12-31T08:01:16Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Permissive Apache 2.0 license, client-side web app and desktop builds covering a broad 3D editing workflow."
+  },
+  "image": {
+    "url": "https://repository-images.githubusercontent.com/1437077557/509104e0-7043-4f7c-9e69-985318b0f6c2",
+    "alt": "Mesh Editor 3D modeling studio preview",
+    "credit": "peer2p"
+  },
+  "verification": {
+    "checked_at": "2026-12-31T08:37:39Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 472241 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-31T08:37:39Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-31T08:37:39Z",
+  "history": [
+    {
+      "operation_id": "45dfa4e7-4b95-4277-8d11-ff4bd8441094",
+      "action": "submit",
+      "at": "2026-12-31T08:37:39Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "cd463a00caafdfe31a0db153235eca8f383befe6ddac6896a1dce2f074e251cd",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
