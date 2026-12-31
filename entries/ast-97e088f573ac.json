@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-97e088f573ac",
+  "name": "Spool",
+  "summary": "Rust middleware for AI agent swarm research. Define a task in Python and compare peer-to-peer, hierarchical, debate, recursive and committee communication protocols configured in YAML.",
+  "category": "tools",
+  "tags": [
+    "ai-agents",
+    "swarm",
+    "rust",
+    "research"
+  ],
+  "publisher": {
+    "name": "matt-quant-heads-io",
+    "url": "https://github.com/matt-quant-heads-io"
+  },
+  "resource_url": "https://github.com/matt-quant-heads-io/spool",
+  "download_url": "https://github.com/matt-quant-heads-io/spool/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/matt-quant-heads-io/spool/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Held on 2026-12-31: repository created on 2026-12-29, less than 3 days old. MIT; retain the copyright and license notice when redistributing. Offline example needs no GPU or API key; real model runs may incur compute or API costs."
+  },
+  "procedure": [
+    "On Linux with Python 3.12+, stable Rust and a C compiler, clone https://github.com/matt-quant-heads-io/spool.",
+    "Create a virtual environment, install requirements.txt and run `cargo build --locked`.",
+    "Run `python -m examples.incident --offline`; this first example needs no GPU or API key.",
+    "Connect OpenCode, Pi, Hermes or OpenClaw over MCP if desired."
+  ],
+  "stats": {
+    "count": "5 communication protocols",
+    "size": "",
+    "formats": [
+      "Rust",
+      "Python",
+      "YAML",
+      "MCP"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/MatthewSiper/status/2138102359720906985",
+    "author": "@MatthewSiper",
+    "published_at": "2026-12-30T02:38:21Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 6,
+    "why": "Useful MIT-licensed research tool, but the repository was created on 2026-12-29."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/matt-quant-heads-io/spool/HEAD/docs/chat.png",
+    "alt": "Spool Chat with an NVIDIA earnings question and five communication protocols",
+    "credit": "matt-quant-heads-io"
+  },
+  "verification": {
+    "checked_at": "2026-12-31T08:38:02Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 160004 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-31T08:38:02Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-31T08:38:02Z",
+  "history": [
+    {
+      "operation_id": "415a4a04-c8f6-4cf7-bd06-813785881cef",
+      "action": "submit",
+      "at": "2026-12-31T08:38:02Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "2dfa87907a9062ddd60b75cbee24a89e6c675373b531b624ebe59b3f530ef8d0",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
