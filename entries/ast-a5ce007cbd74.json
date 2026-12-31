@@ -1,0 +1,96 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-a5ce007cbd74",
+  "name": "Unitree Dex5s Pen Spin",
+  "summary": "Reinforcement-learning simulation and deployment code for pen spinning with the 22-joint Unitree Dex5s hand. Includes a pretrained checkpoint and evaluation tools for Isaac Lab and Newton.",
+  "category": "simulation",
+  "tags": [
+    "robotics",
+    "unitree",
+    "isaac-lab",
+    "reinforcement-learning"
+  ],
+  "publisher": {
+    "name": "Unitree Robotics",
+    "url": "https://github.com/unitreerobotics"
+  },
+  "resource_url": "https://github.com/unitreerobotics/unitree_dex5s_pen_spin",
+  "download_url": "https://github.com/unitreerobotics/unitree_dex5s_pen_spin/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "BSD-3-Clause",
+    "license_url": "https://github.com/unitreerobotics/unitree_dex5s_pen_spin/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "BSD-3-Clause; retain copyright and license notices when redistributing. Third-party components retain their original licenses (docs/license). Requires Linux and an NVIDIA GPU."
+  },
+  "procedure": [
+    "Clone https://github.com/unitreerobotics/unitree_dex5s_pen_spin on Linux with an NVIDIA GPU.",
+    "Install the pinned Isaac Lab revision and Python 3.12 dependencies as described in the README.",
+    "Run `CUDA_VISIBLE_DEVICES=0 PYTHONPATH=src python play.py --checkpoint checkpoints/ref_model.pt --reference` and open http://127.0.0.1:8080."
+  ],
+  "stats": {
+    "count": "10 motions",
+    "size": "",
+    "formats": [
+      "Python",
+      "PT checkpoint"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/AtomsAndAI/status/2138338418933322147",
+    "author": "@AtomsAndAI",
+    "published_at": "2026-12-30T18:16:22Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Official robotics release with included checkpoint and BSD-3-Clause code license; requires an NVIDIA GPU."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/unitreerobotics/unitree_dex5s_pen_spin/HEAD/docs/sim.webp",
+    "alt": "Simulated Unitree Dex5s hand spinning a pen",
+    "credit": "Unitree Robotics"
+  },
+  "verification": {
+    "checked_at": "2026-12-31T08:37:53Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/webp, 1965548 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-31T08:37:53Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-31T08:37:53Z",
+  "history": [
+    {
+      "operation_id": "75ceac0b-4300-4e2c-a72b-0a91744763ec",
+      "action": "submit",
+      "at": "2026-12-31T08:37:53Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "8c89d35073090160095159bcea64399e815d5cdfc83ce5d52d324ef4c50e6f90",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
