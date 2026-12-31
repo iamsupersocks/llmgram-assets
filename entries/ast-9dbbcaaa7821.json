@@ -1,0 +1,97 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-9dbbcaaa7821",
+  "name": "Kandinsky3D",
+  "summary": "Image-to-3D pipeline that generates a triangle mesh from an image, then creates albedo and metallic-roughness PBR textures and exports a textured GLB.",
+  "category": "models-weights",
+  "tags": [
+    "image-to-3d",
+    "pbr",
+    "kandinsky",
+    "diffusion"
+  ],
+  "publisher": {
+    "name": "ai-forever",
+    "url": "https://github.com/ai-forever"
+  },
+  "resource_url": "https://github.com/ai-forever/Kandinsky3D",
+  "download_url": "https://huggingface.co/ai-forever/Kandinsky3D-geo",
+  "access": {
+    "model": "free-with-signup",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/ai-forever/Kandinsky3D/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": true,
+    "price": "$0",
+    "notes": "Held on 2026-12-31: repository created on 2026-12-29, less than 3 days old. Code and Kandinsky3D geometry and texture weights are Apache 2.0. The gated DINOv3 dependency requires a Hugging Face account; external dependencies retain their own licenses."
+  },
+  "procedure": [
+    "Clone https://github.com/ai-forever/Kandinsky3D on a machine with an NVIDIA GPU (compute capability 8.0 or newer).",
+    "Install the dependencies using the README setup instructions.",
+    "Request access to the gated facebook/dinov3-vith16plus-pretrain-lvd1689m model and run `hf auth login`.",
+    "Generate geometry with ai-forever/Kandinsky3D-geo, then texture it with ai-forever/Kandinsky3D-tex."
+  ],
+  "stats": {
+    "count": "2 models (geometry and texture)",
+    "size": "",
+    "formats": [
+      "GLB",
+      "Python"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/AiThoughtson/status/2138279012904337560",
+    "author": "@AiThoughtson",
+    "published_at": "2026-12-30T14:20:18Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Complete image-to-textured-mesh pipeline under permissive licenses, but the repository was created on 2026-12-29."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/ai-forever/Kandinsky3D/HEAD/assets/Kandinsky-3D-GitHub-README.webp",
+    "alt": "Kandinsky3D image-to-3D generation preview",
+    "credit": "ai-forever"
+  },
+  "verification": {
+    "checked_at": "2026-12-31T08:38:02Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/webp, 368260 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-31T08:38:02Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-31T08:38:02Z",
+  "history": [
+    {
+      "operation_id": "a03cfbb6-93cb-4d4c-a48c-569d8d53d2ee",
+      "action": "submit",
+      "at": "2026-12-31T08:38:02Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "4b54160699699733d7604ee2c7bee78b16ad40a7bd0e834a24c711938047472c",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
