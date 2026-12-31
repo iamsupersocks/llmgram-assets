@@ -56,7 +56,7 @@
     "credit": "SeregonWar"
   },
   "verification": {
-    "checked_at": "2026-12-31T08:37:39Z",
+    "checked_at": "2026-12-31T08:38:34Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -76,12 +76,12 @@
       "detail": "image/png, 57633 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-31T08:37:39Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-31T08:37:39Z",
+  "updated_at": "2026-12-31T08:38:34Z",
   "history": [
     {
       "operation_id": "8a9135f1-e766-47e6-8ebe-3978c13c4e3e",
@@ -91,6 +91,15 @@
       "payload_sha256": "dc0ce64d1f438d51a4713f4f573de035353d89e8e8e57251478f4f6bae0499ce",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "e041c20c-f92a-4ac7-9955-34cfa4501c04",
+      "action": "update",
+      "at": "2026-12-31T08:38:34Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "398a34d16d14ac2706a1d76a64f984e94daecf8b4e472f254c52cd2c3384db46",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
