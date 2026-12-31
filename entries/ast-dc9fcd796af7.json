@@ -24,7 +24,7 @@
     "commercial_use": "yes",
     "signup_required": false,
     "price": "$0; shipping builds requires a paid Apple Developer account",
-    "notes": "Held on 2026-12-29: repository created on 2026-12-28, less than 3 days old. Requires macOS 15 or later, Xcode and a paid Apple Developer account."
+    "notes": "MIT; retain the copyright and license notice when redistributing. Requires macOS 15 or later, Xcode and a paid Apple Developer account."
   },
   "procedure": [
     "Download Shipyard.dmg from GitHub releases and move it to Applications, or clone the repository and run ./install.sh.",
@@ -56,8 +56,8 @@
     }
   ],
   "verdict": {
-    "score": 6,
-    "why": "Useful focused automation for TestFlight under MIT, but the repository was created on 2026-12-28."
+    "score": 7,
+    "why": "Useful focused automation for TestFlight under MIT; repository created on 2026-12-28 and now more than 3 days old."
   },
   "image": {
     "url": "https://raw.githubusercontent.com/danromero/shipyard/main/docs/shipyard.png",
@@ -65,7 +65,7 @@
     "credit": "Dan Romero"
   },
   "verification": {
-    "checked_at": "2026-12-29T08:32:46Z",
+    "checked_at": "2026-12-31T08:39:00Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -85,12 +85,12 @@
       "detail": "image/png, 439107 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-29T08:32:46Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-29T08:32:46Z",
+  "updated_at": "2026-12-31T08:39:00Z",
   "history": [
     {
       "operation_id": "fb90fef6-e082-4136-a1c9-ce17e93d25ef",
@@ -100,6 +100,15 @@
       "payload_sha256": "b8ab30c5c1eb3435766520797e2f149d99c1ce5503bb6ef0c2e693324494767b",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "6aca7e25-cdbb-4950-993f-57995346ddb2",
+      "action": "update",
+      "at": "2026-12-31T08:39:00Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "b816d212c4e339cab749d176467a1b2063abd1fc0d2c0eba5ea27dfb8f7cb6aa",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
