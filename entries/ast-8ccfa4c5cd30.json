@@ -1,0 +1,96 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-8ccfa4c5cd30",
+  "name": "FastCi",
+  "summary": "Standalone CI/CD execution engine written in C17 and assembly. Uses dependency scheduling and local and remote content-addressable caching to speed up builds within existing pipelines.",
+  "category": "tools",
+  "tags": [
+    "ci",
+    "build-cache",
+    "c",
+    "compiler"
+  ],
+  "publisher": {
+    "name": "SeregonWar",
+    "url": "https://github.com/seregonwar"
+  },
+  "resource_url": "https://github.com/seregonwar/FastCi",
+  "download_url": "https://github.com/seregonwar/FastCi/releases/latest",
+  "access": {
+    "model": "open-source",
+    "license": "GPL-3.0-only",
+    "license_url": "https://github.com/seregonwar/FastCi/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "GPL-3.0-only: commercial use is allowed; distributing modified versions requires corresponding source under GPL-3.0. Pre-v1.0 software; publisher says not ready for production."
+  },
+  "procedure": [
+    "Download the archive for Linux, macOS or Windows from GitHub releases and verify it against SHA256SUMS.txt.",
+    "Add `seregonwar/FastCi@v0.5.0` to a GitHub Actions workflow, or clone with `git clone --recursive https://github.com/seregonwar/FastCi.git` to build from source."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "tar.gz",
+      "ZIP",
+      "GitHub Action"
+    ],
+    "cadence": "v0.5.0 (2026-12-30)"
+  },
+  "source": {
+    "url": "https://x.com/SeregonWar/status/2137952716819513855",
+    "author": "@SeregonWar",
+    "published_at": "2026-12-29T16:43:43Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 6,
+    "why": "Clear GPL-3.0 license and downloadable binaries, but the publisher marks it pre-v1.0 and not ready for production."
+  },
+  "image": {
+    "url": "https://repository-images.githubusercontent.com/1477778790/e12ea75f-aee0-48cc-bfa7-5feabde65707",
+    "alt": "FastCi repository preview",
+    "credit": "SeregonWar"
+  },
+  "verification": {
+    "checked_at": "2026-12-31T08:37:39Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 57633 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-31T08:37:39Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-31T08:37:39Z",
+  "history": [
+    {
+      "operation_id": "8a9135f1-e766-47e6-8ebe-3978c13c4e3e",
+      "action": "submit",
+      "at": "2026-12-31T08:37:39Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "dc0ce64d1f438d51a4713f4f573de035353d89e8e8e57251478f4f6bae0499ce",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
