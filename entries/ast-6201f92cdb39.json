@@ -1,0 +1,103 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-6201f92cdb39",
+  "name": "OpenAssets by OpenVFX",
+  "summary": "Searchable library of CC0 game assets: transparent sprites, icons, GLB 3D models, backgrounds, textures, skyboxes, music loops and sound effects, with multilingual search and CLI downloads.",
+  "category": "images-video",
+  "tags": [
+    "cc0",
+    "game-assets",
+    "sprites",
+    "3d",
+    "audio"
+  ],
+  "publisher": {
+    "name": "OpenVFX / Ant Games",
+    "url": "https://openvfx.ai/"
+  },
+  "resource_url": "https://openvfx.ai/assets/",
+  "download_url": "https://openvfx.ai/assets/",
+  "access": {
+    "model": "free",
+    "license": "CC0-1.0",
+    "license_url": "https://openvfx.ai/licensing/",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "OpenAssets media files are CC0 with no attribution required. The separate OpenVFX effects library uses zlib; website content has its own license, and the publisher's licensing page notes a licensing ambiguity for its separate parametric models under /models/."
+  },
+  "procedure": [
+    "Open https://openvfx.ai/assets/ and search or filter by category.",
+    "Select an asset and click Download file; no login is required.",
+    "Agents and scripts can use the MCP server or the CLI in https://github.com/open-era/OpenAssets."
+  ],
+  "stats": {
+    "count": "207,879 files in 3,246 packs",
+    "size": "",
+    "formats": [
+      "PNG",
+      "GLB",
+      "HDR",
+      "JPG",
+      "MP3",
+      "WAV",
+      "WEBP",
+      "CUBE"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/CharmerChenmeng/status/2138519772702933248",
+    "author": "@CharmerChenmeng",
+    "published_at": "2026-12-31T06:17:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Very large CC0 collection with direct downloads and no login; separate site components have clearly documented licenses."
+  },
+  "image": {
+    "url": "https://pbs.twimg.com/media/Ha2CjMEbsAAj6FC.jpg",
+    "alt": "OpenAssets gallery of transparent characters, 3D models, fantasy backgrounds and sound effects",
+    "credit": "@CharmerChenmeng"
+  },
+  "verification": {
+    "checked_at": "2026-12-31T08:37:53Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 197869 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2026-12-31T08:37:53Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2026-12-31T08:37:53Z",
+  "history": [
+    {
+      "operation_id": "d7f4b6da-7f36-43ac-a5e5-5e49a80ac8fb",
+      "action": "submit",
+      "at": "2026-12-31T08:37:53Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "fc84018fd51c44e7f7c660e42aa3a0d2d957c4bedf8dab5b8167d1cbb488f5fc",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
