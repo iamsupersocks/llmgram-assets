@@ -1,0 +1,99 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-d343966107da",
+  "name": "RaySynapse",
+  "summary": "C++23 real-time renderer for games supporting Direct3D 12, WebGPU and Vulkan. The same code and Slang shaders can build a Windows game and a browser version, with Blender as the level editor.",
+  "category": "tools",
+  "tags": [
+    "renderer",
+    "cpp",
+    "webgpu",
+    "blender"
+  ],
+  "publisher": {
+    "name": "georgevibing",
+    "url": "https://github.com/georgevibing"
+  },
+  "resource_url": "https://github.com/georgevibing/raysynapse",
+  "download_url": "https://github.com/georgevibing/raysynapse/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/georgevibing/raysynapse/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT; retain the copyright and license notice when redistributing. Third-party components are listed in NOTICES.md."
+  },
+  "procedure": [
+    "Install Git and Node.js 24, plus Visual Studio 2022 or newer with Desktop development with C++ on Windows.",
+    "Clone https://github.com/georgevibing/raysynapse and run ./dev new ../my-game.",
+    "Enter the new directory and run ./dev; add --web for the browser or run ./dev package to package the game."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "C++",
+      "Slang",
+      "WebGPU",
+      "Direct3D 12",
+      "Vulkan"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/georgevibing/status/2138896412851016167",
+    "author": "@georgevibing",
+    "published_at": "2027-01-01T07:13:38Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "MIT-licensed cross-platform game renderer with Blender integration and a documented starter project."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/georgevibing/raysynapse/main/docs/media/choir.webp",
+    "alt": "The Drowned Choir rendered in real time with RaySynapse",
+    "credit": "georgevibing"
+  },
+  "verification": {
+    "checked_at": "2027-01-01T08:34:24Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/webp, 197248 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2027-01-01T08:34:24Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2027-01-01T08:34:24Z",
+  "history": [
+    {
+      "operation_id": "31ce5f26-56d8-4c0c-8da4-9d3a96aee5a7",
+      "action": "submit",
+      "at": "2027-01-01T08:34:24Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "1a845f595ad920fdbba5e537a9b3ac13f99fa5563492f4b8c480bd786ad7d40c",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
