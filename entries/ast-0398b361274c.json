@@ -52,12 +52,12 @@
     "why": "Substantial library of reusable procedural game effects under MIT, each available as a self-contained file."
   },
   "image": {
-    "url": "https://raw.githubusercontent.com/00vchannel/00GameDevs-VFX-Library/main/assets/hero-montage.gif",
-    "alt": "Montage of 00GameDevs procedural visual effects",
+    "url": "https://00gamedevs.com/social-vfx-grid-v4.jpg",
+    "alt": "Grid of procedural 3D visual effects from 00GameDevs",
     "credit": "00GameDevs"
   },
   "verification": {
-    "checked_at": "2027-01-01T08:34:23Z",
+    "checked_at": "2027-01-01T08:35:26Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -70,11 +70,11 @@
       "status": 200,
       "detail": "reachable"
     },
-    "image_ok": false,
+    "image_ok": true,
     "image": {
-      "ok": false,
+      "ok": true,
       "status": 200,
-      "detail": "too large"
+      "detail": "image/jpg, 187468 bytes"
     }
   },
   "hold": true,
@@ -82,7 +82,7 @@
   "flags": [],
   "added_at": "2027-01-01T08:34:23Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2027-01-01T08:34:23Z",
+  "updated_at": "2027-01-01T08:35:26Z",
   "history": [
     {
       "operation_id": "cf3df417-ef46-4849-b513-e8dfe649e188",
@@ -91,6 +91,15 @@
       "actor": "oauth:Cursor",
       "payload_sha256": "e77c225032bf8d53f0b7c3aa9fcfc8982a8d5d7a8a9df15d07a811ee83b8b8bc",
       "result": "created",
+      "status": "candidate"
+    },
+    {
+      "operation_id": "0f64f313-7da7-46e4-84c7-10e95495a0c7",
+      "action": "update",
+      "at": "2027-01-01T08:35:26Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "509a890f0949051fdbcf9da5177dd6702210f446161d66bd67805487fa58c9eb",
+      "result": "updated",
       "status": "candidate"
     }
   ]
