@@ -54,7 +54,7 @@
     "credit": "Joe Thompson"
   },
   "verification": {
-    "checked_at": "2027-01-01T08:34:12Z",
+    "checked_at": "2027-01-01T08:34:48Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -74,12 +74,12 @@
       "detail": "image/png, 7882 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2027-01-01T08:34:12Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2027-01-01T08:34:12Z",
+  "updated_at": "2027-01-01T08:34:48Z",
   "history": [
     {
       "operation_id": "fbd71b25-27f5-47ba-a112-02b20b3a3b23",
@@ -89,6 +89,15 @@
       "payload_sha256": "8c2e0e0732c80dfc49a8ce2cd453e0a0fc53cd40a320e876311c49c95c4e47f4",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "7c74a71d-98a6-4af9-b276-ea6cf42979bd",
+      "action": "update",
+      "at": "2027-01-01T08:34:48Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "9e39d1382b1a9bb293d53980c979f132f3cd5713f9f667d99a937b880e8094c4",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
