@@ -1,0 +1,94 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-ba33f6b9c09d",
+  "name": "Stoop",
+  "summary": "Free pixel font by Joe Thompson, inspired by the front steps of Philadelphia rowhouses. Its 222 characters sit on a 22-pixel grid and render sharply at multiples of 22px.",
+  "category": "fonts",
+  "tags": [
+    "pixel-font",
+    "display-font",
+    "webfont"
+  ],
+  "publisher": {
+    "name": "Joe Thompson",
+    "url": "https://stoopfont.com/"
+  },
+  "resource_url": "https://stoopfont.com/",
+  "download_url": "https://stoopfont.com/stoop-1.0.zip",
+  "access": {
+    "model": "free",
+    "license": "OFL-1.1",
+    "license_url": "https://stoopfont.com/",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "SIL Open Font License. Free for any use, including websites, games and merchandise. Do not sell the font by itself; include the license when redistributing and share modified versions under the same license."
+  },
+  "procedure": [
+    "Open https://stoopfont.com and download the Stoop ZIP.",
+    "Install Stoop-Regular.ttf, or use Stoop-Regular.woff2 with @font-face on a website."
+  ],
+  "stats": {
+    "count": "222 characters",
+    "size": "15 KB",
+    "formats": [
+      "TTF",
+      "WOFF2"
+    ],
+    "cadence": "1.0, one weight"
+  },
+  "source": {
+    "url": "https://x.com/joethomp_/status/2138799194722746590",
+    "author": "@joethomp_",
+    "published_at": "2027-01-01T00:47:19Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Distinctive pixel font with a clear commercial-friendly open license and a small direct download."
+  },
+  "image": {
+    "url": "https://stoopfont.com/share.png",
+    "alt": "Stoop pixel font specimen",
+    "credit": "Joe Thompson"
+  },
+  "verification": {
+    "checked_at": "2027-01-01T08:34:12Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 7882 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2027-01-01T08:34:12Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2027-01-01T08:34:12Z",
+  "history": [
+    {
+      "operation_id": "fbd71b25-27f5-47ba-a112-02b20b3a3b23",
+      "action": "submit",
+      "at": "2027-01-01T08:34:12Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "8c2e0e0732c80dfc49a8ce2cd453e0a0fc53cd40a320e876311c49c95c4e47f4",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
