@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-dcc5eff51c56",
+  "name": "OpenDroneMap (ODM)",
+  "summary": "Open-source command-line toolkit that reconstructs classified point clouds, textured 3D models, orthophotos and elevation models from aerial drone photographs.",
+  "category": "tools",
+  "tags": [
+    "photogrammetry",
+    "drones",
+    "3d-reconstruction"
+  ],
+  "publisher": {
+    "name": "OpenDroneMap",
+    "url": "https://github.com/OpenDroneMap"
+  },
+  "resource_url": "https://github.com/OpenDroneMap/ODM",
+  "download_url": "https://github.com/OpenDroneMap/ODM/archive/refs/heads/master.zip",
+  "access": {
+    "model": "open-source",
+    "license": "AGPL-3.0",
+    "license_url": "https://github.com/OpenDroneMap/ODM/blob/master/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "AGPL-3.0 copyleft applies to the software, including source-sharing obligations when distributing it or making modified versions available over a network."
+  },
+  "procedure": [
+    "Install Docker and run docker pull opendronemap/odm, or clone the source repository.",
+    "Place JPEG, TIFF or DNG images in a project's images folder.",
+    "Mount the parent folder as /datasets and run opendronemap/odm --project-path /datasets <project>."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "JPEG",
+      "TIFF",
+      "DNG",
+      "Point cloud",
+      "3D model",
+      "Orthophoto",
+      "DEM"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/HiringsAI/status/2138729774940065909",
+    "author": "@HiringsAI",
+    "published_at": "2026-12-31T20:11:28Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Established photogrammetry tool for producing textured 3D models from user-supplied aerial images."
+  },
+  "image": {
+    "url": "https://user-images.githubusercontent.com/1174901/96644651-5b205600-12f7-11eb-827b-8f4a3a6f3b21.png",
+    "alt": "OpenDroneMap diagram of aerial image processing",
+    "credit": "OpenDroneMap"
+  },
+  "verification": {
+    "checked_at": "2027-01-01T08:34:35Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 2301127 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2027-01-01T08:34:35Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2027-01-01T08:34:35Z",
+  "history": [
+    {
+      "operation_id": "306dcacc-5a0d-4641-8a95-59afd178d7e3",
+      "action": "submit",
+      "at": "2027-01-01T08:34:35Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "7bf34711d26b754c620c3134c1e469fc9cf45bd27a3f558f102a9482edcd7c69",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
