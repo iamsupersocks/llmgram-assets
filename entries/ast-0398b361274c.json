@@ -57,7 +57,7 @@
     "credit": "00GameDevs"
   },
   "verification": {
-    "checked_at": "2027-01-01T08:35:26Z",
+    "checked_at": "2027-01-01T08:35:32Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -77,12 +77,12 @@
       "detail": "image/jpg, 187468 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2027-01-01T08:34:23Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2027-01-01T08:35:26Z",
+  "updated_at": "2027-01-01T08:35:32Z",
   "history": [
     {
       "operation_id": "cf3df417-ef46-4849-b513-e8dfe649e188",
@@ -101,6 +101,15 @@
       "payload_sha256": "509a890f0949051fdbcf9da5177dd6702210f446161d66bd67805487fa58c9eb",
       "result": "updated",
       "status": "candidate"
+    },
+    {
+      "operation_id": "c0b022c0-0d72-482a-b9b2-8f5c25492617",
+      "action": "update",
+      "at": "2027-01-01T08:35:32Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "b61ba15d050979cd462684b093b8f243f3c8a1bb2a891c5166e4c72a988c0db2",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
