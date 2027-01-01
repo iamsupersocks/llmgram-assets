@@ -1,0 +1,97 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-0398b361274c",
+  "name": "00GameDevs VFX Library",
+  "summary": "Collection of 109 procedural 3D visual effects for Three.js, including explosions, projectiles, beams and area effects. Effects are built from JavaScript and shaders without image textures or model files.",
+  "category": "animations-mocap",
+  "tags": [
+    "vfx",
+    "threejs",
+    "procedural",
+    "shaders"
+  ],
+  "publisher": {
+    "name": "00GameDevs",
+    "url": "https://github.com/00vchannel"
+  },
+  "resource_url": "https://github.com/00vchannel/00GameDevs-VFX-Library",
+  "download_url": "https://github.com/00vchannel/00GameDevs-VFX-Library/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/00vchannel/00GameDevs-VFX-Library/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT for all code and effects in the repository; retain the copyright and license notice. The 00gamedevs.com website UI and branding are not part of the repository."
+  },
+  "procedure": [
+    "Browse effects in the gallery at https://00gamedevs.com/en/ or in the repository's effects folder.",
+    "Clone the repository or copy an effect with npx github:00vchannel/00GameDevs-VFX-Library add fireball --dir ./src/vfx.",
+    "Add the effect group to a Three.js scene and call update(deltaSeconds) in the animation loop."
+  ],
+  "stats": {
+    "count": "109 effects in 10 folders",
+    "size": "",
+    "formats": [
+      "JavaScript",
+      "TypeScript",
+      "Shaders"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/JamesDa55049936/status/2138417351460864376",
+    "author": "@JamesDa55049936",
+    "published_at": "2026-12-30T23:30:01Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Substantial library of reusable procedural game effects under MIT, each available as a self-contained file."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/00vchannel/00GameDevs-VFX-Library/main/assets/hero-montage.gif",
+    "alt": "Montage of 00GameDevs procedural visual effects",
+    "credit": "00GameDevs"
+  },
+  "verification": {
+    "checked_at": "2027-01-01T08:34:23Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": false,
+    "image": {
+      "ok": false,
+      "status": 200,
+      "detail": "too large"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2027-01-01T08:34:23Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2027-01-01T08:34:23Z",
+  "history": [
+    {
+      "operation_id": "cf3df417-ef46-4849-b513-e8dfe649e188",
+      "action": "submit",
+      "at": "2027-01-01T08:34:23Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "e77c225032bf8d53f0b7c3aa9fcfc8982a8d5d7a8a9df15d07a811ee83b8b8bc",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
