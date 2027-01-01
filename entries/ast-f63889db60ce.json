@@ -1,0 +1,103 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-f63889db60ce",
+  "name": "Subscription Calendar",
+  "summary": "SwiftUI subscription renewal calendar from OpenRenewals, with an interactive paper-page design, daily renewal details and a monthly breakdown. Includes a runnable iOS demo.",
+  "category": "icons-ui",
+  "tags": [
+    "swiftui",
+    "ios",
+    "calendar",
+    "ui"
+  ],
+  "publisher": {
+    "name": "zhast",
+    "url": "https://github.com/zhast"
+  },
+  "resource_url": "https://github.com/zhast/subscription-calendar",
+  "download_url": "https://github.com/zhast/subscription-calendar/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/zhast/subscription-calendar/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Held on 2027-01-01: repository created on 2026-12-30, less than 3 days old. MIT; retain the copyright and license notice when redistributing."
+  },
+  "procedure": [
+    "Clone https://github.com/zhast/subscription-calendar and open Demo/CalendarDemo.xcodeproj in Xcode with Swift 6.2 or later.",
+    "Run CalendarDemo on an iPhone simulator with iOS 18.6 or later.",
+    "To reuse the component, add the repository as a Swift package and link SubscriptionCalendar to an iOS target."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "Swift",
+      "Swift Package Manager"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/stevenzhang/status/2138074861264330821",
+    "author": "@stevenzhang",
+    "published_at": "2026-12-30T00:49:05Z",
+    "kind": "x_post"
+  },
+  "related_sources": [
+    {
+      "url": "https://x.com/stevenzhang/status/2138075074892574837",
+      "author": "@stevenzhang",
+      "published_at": "2026-12-30T00:49:56Z",
+      "kind": "x_post"
+    }
+  ],
+  "verdict": {
+    "score": 6,
+    "why": "Polished reusable MIT-licensed iOS interface component, but the repository was created on 2026-12-30."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/zhast/subscription-calendar/main/Docs/light.png",
+    "alt": "Subscription Calendar iOS interface in light mode",
+    "credit": "zhast"
+  },
+  "verification": {
+    "checked_at": "2027-01-01T08:34:35Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 246278 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2027-01-01T08:34:35Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2027-01-01T08:34:35Z",
+  "history": [
+    {
+      "operation_id": "422f335a-ba1d-43f0-8c88-3c8c8638d9f9",
+      "action": "submit",
+      "at": "2027-01-01T08:34:35Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "384382e9ba4706c6d258d82159658dc8626058c790d6746d0d680fb4e447d8db",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
