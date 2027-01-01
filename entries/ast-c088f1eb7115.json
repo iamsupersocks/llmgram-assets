@@ -1,0 +1,95 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-c088f1eb7115",
+  "name": "ZzFX",
+  "summary": "Tiny dependency-free JavaScript sound synthesizer for games and web applications. Twenty parameters control generated sound effects, avoiding separate audio files.",
+  "category": "audio-sfx",
+  "tags": [
+    "procedural-audio",
+    "sound-effects",
+    "javascript"
+  ],
+  "publisher": {
+    "name": "Frank Force",
+    "url": "https://github.com/KilledByAPixel"
+  },
+  "resource_url": "https://github.com/KilledByAPixel/ZzFX",
+  "download_url": "https://github.com/KilledByAPixel/ZzFX/archive/refs/heads/master.zip",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/KilledByAPixel/ZzFX/blob/master/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT; retain the copyright and license notice when redistributing."
+  },
+  "procedure": [
+    "Design a sound in the ZzFX Sound Designer at https://killedbyapixel.github.io/ZzFX.",
+    "Download the repository and import ZZFX and zzfx from ZzFX.js, or run npm install zzfx.",
+    "Play the generated sound in the browser, optionally precaching it."
+  ],
+  "stats": {
+    "count": "20 controllable parameters",
+    "size": "Less than 1 KB compressed",
+    "formats": [
+      "JavaScript",
+      "Web Audio"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/JamesDa55049936/status/2138417351460864376",
+    "author": "@JamesDa55049936",
+    "published_at": "2026-12-30T23:30:01Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Established, very small MIT-licensed sound generator suited to web games and game jams."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/KilledByAPixel/ZzFX/master/screenshot.png",
+    "alt": "ZzFX Sound Designer",
+    "credit": "Frank Force"
+  },
+  "verification": {
+    "checked_at": "2027-01-01T08:34:23Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 119070 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2027-01-01T08:34:23Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2027-01-01T08:34:23Z",
+  "history": [
+    {
+      "operation_id": "5354f46c-b6fb-4f9d-ad74-8c16b3634748",
+      "action": "submit",
+      "at": "2027-01-01T08:34:23Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "9f216dacf8e869012fc1035231db10554770c9b98ae895c9d739f189907cfc69",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
