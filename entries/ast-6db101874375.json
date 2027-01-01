@@ -1,0 +1,96 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-6db101874375",
+  "name": "Carve",
+  "summary": "Library of more than 11,500 game-ready 3D models, including props, environments and animated characters. Individual models and packs can be downloaded as GLB for use in Godot, Three.js and other engines.",
+  "category": "3d-models",
+  "tags": [
+    "glb",
+    "cc0",
+    "game-assets",
+    "characters"
+  ],
+  "publisher": {
+    "name": "Carve",
+    "url": "https://www.getcarve.app/"
+  },
+  "resource_url": "https://www.getcarve.app/",
+  "download_url": "https://www.getcarve.app/assets/collections/adventurers.zip",
+  "access": {
+    "model": "free",
+    "license": "CC0-1.0",
+    "license_url": "https://www.getcarve.app/",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Carve states that every catalog model is CC0; no attribution required. Sample code is MIT. The direct download link is the Adventurers pack."
+  },
+  "procedure": [
+    "Open https://www.getcarve.app/ and browse models or packs.",
+    "Preview the GLB, then download an individual model or a pack ZIP.",
+    "Import the files into your 3D software or game engine."
+  ],
+  "stats": {
+    "count": "11,500+ models",
+    "size": "",
+    "formats": [
+      "GLB",
+      "ZIP"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/tech_wiki/status/2138653988052725968",
+    "author": "@tech_wiki",
+    "published_at": "2026-12-31T15:10:19Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Large ready-to-use CC0 3D asset library with direct downloads and no signup."
+  },
+  "image": {
+    "url": "https://www.getcarve.app/carve-assets-share-v1.jpg",
+    "alt": "Carve library of free 3D models",
+    "credit": "Carve"
+  },
+  "verification": {
+    "checked_at": "2027-01-01T08:34:12Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 165043 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2027-01-01T08:34:12Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2027-01-01T08:34:12Z",
+  "history": [
+    {
+      "operation_id": "0de249f7-4b60-4ac5-9c4f-cf9bf7870ec5",
+      "action": "submit",
+      "at": "2027-01-01T08:34:12Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "5403b701d34453ea7d08044d955e2d62db1ce347690dd82209e62b77887f2dea",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
