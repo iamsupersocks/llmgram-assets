@@ -59,7 +59,7 @@
     "credit": "georgevibing"
   },
   "verification": {
-    "checked_at": "2027-01-01T08:34:24Z",
+    "checked_at": "2027-01-01T08:35:00Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -79,12 +79,12 @@
       "detail": "image/webp, 197248 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2027-01-01T08:34:24Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2027-01-01T08:34:24Z",
+  "updated_at": "2027-01-01T08:35:00Z",
   "history": [
     {
       "operation_id": "31ce5f26-56d8-4c0c-8da4-9d3a96aee5a7",
@@ -94,6 +94,15 @@
       "payload_sha256": "1a845f595ad920fdbba5e537a9b3ac13f99fa5563492f4b8c480bd786ad7d40c",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "1f9a9bb9-03f7-4aeb-9deb-196d8e531d03",
+      "action": "update",
+      "at": "2027-01-01T08:35:00Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "b44aa8cd5a74e39c80ad5251fe23531451f10a0ea0fa7fe32685d793cf29f5b5",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
