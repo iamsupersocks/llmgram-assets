@@ -1,0 +1,97 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-081f0091954c",
+  "name": "EZ-Tree",
+  "summary": "Procedural tree generator for Three.js with adjustable trunk, branch, bark and leaf parameters and level-of-detail support. A browser app exports trees as GLB or PNG.",
+  "category": "3d-models",
+  "tags": [
+    "procedural",
+    "trees",
+    "threejs",
+    "nature"
+  ],
+  "publisher": {
+    "name": "Daniel Greenheck",
+    "url": "https://github.com/dgreenheck"
+  },
+  "resource_url": "https://github.com/dgreenheck/ez-tree",
+  "download_url": "https://github.com/dgreenheck/ez-tree/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/dgreenheck/ez-tree/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "MIT; retain the copyright and license notice when redistributing."
+  },
+  "procedure": [
+    "Open the web app at https://eztree.dev, design a tree and export it as GLB or PNG.",
+    "Alternatively, run npm i @dgreenheck/ez-tree to generate trees in a Three.js application."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "GLB",
+      "PNG",
+      "JavaScript",
+      "Three.js"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/JamesDa55049936/status/2138417351460864376",
+    "author": "@JamesDa55049936",
+    "published_at": "2026-12-30T23:30:01Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Established MIT-licensed procedural asset generator with both a visual exporter and a reusable library."
+  },
+  "image": {
+    "url": "https://github.com/user-attachments/assets/cb5f5edd-3e1b-453d-925f-734965126b17",
+    "alt": "EZ-Tree procedural tree preview",
+    "credit": "Daniel Greenheck"
+  },
+  "verification": {
+    "checked_at": "2027-01-01T08:34:12Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/png, 2892654 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2027-01-01T08:34:12Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2027-01-01T08:34:12Z",
+  "history": [
+    {
+      "operation_id": "0b9115c8-8f63-4dc3-b1d1-9b7a80192904",
+      "action": "submit",
+      "at": "2027-01-01T08:34:12Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "60ae0dde870a69b1e4625ebb8d35c999fe92c07f3955637a0d8bd53ad5d3e464",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
