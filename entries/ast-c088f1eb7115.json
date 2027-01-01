@@ -55,7 +55,7 @@
     "credit": "Frank Force"
   },
   "verification": {
-    "checked_at": "2027-01-01T08:34:23Z",
+    "checked_at": "2027-01-01T08:34:56Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -75,12 +75,12 @@
       "detail": "image/png, 119070 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2027-01-01T08:34:23Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2027-01-01T08:34:23Z",
+  "updated_at": "2027-01-01T08:34:56Z",
   "history": [
     {
       "operation_id": "5354f46c-b6fb-4f9d-ad74-8c16b3634748",
@@ -90,6 +90,15 @@
       "payload_sha256": "9f216dacf8e869012fc1035231db10554770c9b98ae895c9d739f189907cfc69",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "4f98043f-1055-4af6-99d7-27f8ff0959ab",
+      "action": "update",
+      "at": "2027-01-01T08:34:56Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "d7ceeb3b795c9af1a375639e865bb6a53f039bd26aaacd6fb970dacde063ce48",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
