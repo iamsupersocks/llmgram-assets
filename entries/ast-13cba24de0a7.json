@@ -23,7 +23,7 @@
     "commercial_use": "yes",
     "signup_required": false,
     "price": "$0",
-    "notes": "Held on 2026-12-31: repository created on 2026-12-29, less than 3 days old. Free, no account. Bundled icons, fonts and other components retain their own licenses."
+    "notes": "Free, no account. Bundled icons, fonts and other components retain their own licenses."
   },
   "procedure": [
     "Open https://bleed.build/app to edit in the browser without an account.",
@@ -52,7 +52,7 @@
   "related_sources": [],
   "verdict": {
     "score": 7,
-    "why": "Broad free design tool under MIT with local files, but the repository was created on 2026-12-29."
+    "why": "Broad free design tool under MIT with local files; repository is more than 72 hours old."
   },
   "image": {
     "url": "https://raw.githubusercontent.com/anomalyco/bleed/HEAD/web/public/img/shot-design.webp",
@@ -60,7 +60,7 @@
     "credit": "Anomaly"
   },
   "verification": {
-    "checked_at": "2026-12-31T08:38:02Z",
+    "checked_at": "2027-01-02T08:37:42Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -80,12 +80,12 @@
       "detail": "image/webp, 163552 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-31T08:38:02Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-31T08:38:02Z",
+  "updated_at": "2027-01-02T08:37:42Z",
   "history": [
     {
       "operation_id": "822956e8-d2ce-4b70-a9eb-cf5f6811e781",
@@ -95,6 +95,15 @@
       "payload_sha256": "e4304e5d9cdee51d6fffea2f91128cc64626b18ab1848ae4b4ba229bfbd52d22",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "46e1cef5-8c9d-4a43-8b10-ee452f2e4430",
+      "action": "update",
+      "at": "2027-01-02T08:37:42Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "8c251af42a1d7988275a74172382abfe0a462f40c9dc4f29b1c982a1d561085e",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
