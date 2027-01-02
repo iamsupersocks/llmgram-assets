@@ -57,7 +57,7 @@
     "credit": "repalash"
   },
   "verification": {
-    "checked_at": "2027-01-02T08:35:35Z",
+    "checked_at": "2027-01-02T08:36:44Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -77,12 +77,12 @@
       "detail": "image/webp, 214256 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2027-01-02T08:35:35Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2027-01-02T08:35:35Z",
+  "updated_at": "2027-01-02T08:36:44Z",
   "history": [
     {
       "operation_id": "7470c4b6-6ac1-406e-aa79-8822e0e1688d",
@@ -92,6 +92,15 @@
       "payload_sha256": "42b0ad7d2ef783adc784dff144a0cae8bd925fd77c2169fd35bb83380bc1dc16",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "7e6a16f6-1098-45c7-a83f-f302d9727252",
+      "action": "update",
+      "at": "2027-01-02T08:36:44Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "c2612eccabd27f293d89f0dbb95093aa4cacc417334b0cb456377669c96423b9",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
