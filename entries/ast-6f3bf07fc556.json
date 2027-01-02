@@ -58,7 +58,7 @@
     "credit": "st-tech"
   },
   "verification": {
-    "checked_at": "2027-01-02T08:35:47Z",
+    "checked_at": "2027-01-02T08:36:55Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -78,12 +78,12 @@
       "detail": "image/jpg, 410153 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2027-01-02T08:35:47Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2027-01-02T08:35:47Z",
+  "updated_at": "2027-01-02T08:36:55Z",
   "history": [
     {
       "operation_id": "4494acd5-9099-42d3-a9e7-008d083c3d01",
@@ -93,6 +93,15 @@
       "payload_sha256": "d0c8300a767055bba35cda34553b71a30f9a1e279556fcaa60cd005a6369f436",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "8be3220c-50ff-4f2c-bde2-c158933ddf33",
+      "action": "update",
+      "at": "2027-01-02T08:36:55Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "4744942d38bfd9066753e176be6f4df358e5aa73c10484445a3e2c01783a2d72",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
