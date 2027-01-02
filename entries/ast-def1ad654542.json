@@ -57,7 +57,7 @@
     "credit": "MakeHuman Community"
   },
   "verification": {
-    "checked_at": "2027-01-02T08:35:42Z",
+    "checked_at": "2027-01-02T08:36:49Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -77,12 +77,12 @@
       "detail": "image/webp, 37206 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2027-01-02T08:35:42Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2027-01-02T08:35:42Z",
+  "updated_at": "2027-01-02T08:36:49Z",
   "history": [
     {
       "operation_id": "17c8d2da-2e91-4f0b-8070-66910b83fb6a",
@@ -92,6 +92,15 @@
       "payload_sha256": "120209a857a5722240d4182ede7a4499ffb82d51ae2dd10013239a9964e7f2fb",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "ca150ccf-9a30-4966-9a88-287c98df0286",
+      "action": "update",
+      "at": "2027-01-02T08:36:49Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "c77379fc644c677651e8d7d020c3064a7e9b18f57663aa46555d207bc7965951",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
