@@ -1,0 +1,97 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-def1ad654542",
+  "name": "MPFB 2",
+  "summary": "Free human character generator for Blender. Create and customize human bodies, rigs, skin, hair and clothing inside Blender 4.2 or later.",
+  "category": "tools",
+  "tags": [
+    "blender",
+    "characters",
+    "humans",
+    "rigging"
+  ],
+  "publisher": {
+    "name": "makehumancommunity",
+    "url": "https://github.com/makehumancommunity"
+  },
+  "resource_url": "https://github.com/makehumancommunity/mpfb2",
+  "download_url": "https://extensions.blender.org/add-ons/mpfb/",
+  "access": {
+    "model": "open-source",
+    "license": "GPL-3.0-or-later (code); CC0-1.0 (bundled assets)",
+    "license_url": "https://github.com/makehumancommunity/mpfb2/blob/master/LICENSE.md",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Source code is GPL v3 or later. MPFB's own graphical assets are CC0; separately downloaded third-party asset packs may have different licenses."
+  },
+  "procedure": [
+    "Open Blender 4.2 or later and go to Preferences.",
+    "Search for MPFB in the extensions and click Install.",
+    "Optionally download the MakeHuman system assets pack.",
+    "Open the MPFB tab in the 3D viewport sidebar and create a human."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "Blender extension",
+      "Python"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/hsianghui/status/2139207163554025815",
+    "author": "@hsianghui",
+    "published_at": "2027-01-02T03:48:26Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Mature free character creation tool; bundled assets can be reused commercially under CC0."
+  },
+  "image": {
+    "url": "https://extensions.blender.org/media/thumbnails/ea/ea708bee8ac02ec0f41472bb0d78c5ed580951c8711c10dcc7a067c81cc4c488_1920x1080.webp",
+    "alt": "Human character generator and editor in MPFB",
+    "credit": "MakeHuman Community"
+  },
+  "verification": {
+    "checked_at": "2027-01-02T08:35:42Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/webp, 37206 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2027-01-02T08:35:42Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2027-01-02T08:35:42Z",
+  "history": [
+    {
+      "operation_id": "17c8d2da-2e91-4f0b-8070-66910b83fb6a",
+      "action": "submit",
+      "at": "2027-01-02T08:35:42Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "120209a857a5722240d4182ede7a4499ffb82d51ae2dd10013239a9964e7f2fb",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
