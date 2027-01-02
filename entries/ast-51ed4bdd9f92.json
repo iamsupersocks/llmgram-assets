@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-51ed4bdd9f92",
+  "name": "LumReels",
+  "summary": "Turns text into animated MP4 videos in more than 160 styles. An AI coding model creates the scene, and LumReels renders it locally with synthesized music, sound effects and voice-over.",
+  "category": "tools",
+  "tags": [
+    "video",
+    "animation",
+    "text-to-video",
+    "audio"
+  ],
+  "publisher": {
+    "name": "lumtekvn",
+    "url": "https://github.com/lumtekvn"
+  },
+  "resource_url": "https://github.com/lumtekvn/lumreels",
+  "download_url": "https://github.com/lumtekvn/lumreels/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/lumtekvn/lumreels/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Code is MIT. Retain copyright and license notice when redistributing. Bundled fonts are OFL and other components retain their own licenses. Using a cloud AI coding model may require an account or incur costs."
+  },
+  "procedure": [
+    "Install LumReels using the installation instructions in the GitHub README (Node 22+, ffmpeg, Chrome or Chromium and git), or download the source.",
+    "Run lumreels to open the local application.",
+    "Connect a supported AI coding model, provide text and render the video."
+  ],
+  "stats": {
+    "count": "160+ video styles",
+    "size": "",
+    "formats": [
+      "MP4",
+      "HTML",
+      "SVG",
+      "WebGL"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/hsianghui/status/2138979323222847565",
+    "author": "@hsianghui",
+    "published_at": "2027-01-01T12:43:05Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Popular MIT-licensed local video creation tool with many animation styles."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/lumtekvn/lumreels/main/docs/img/readme/banner-en.jpg",
+    "alt": "LumReels banner showing examples of animated video styles",
+    "credit": "lumtekvn"
+  },
+  "verification": {
+    "checked_at": "2027-01-02T08:36:06Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 392284 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2027-01-02T08:36:06Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2027-01-02T08:36:06Z",
+  "history": [
+    {
+      "operation_id": "bea8a89d-6a4f-4e5f-bca8-635b44d237b4",
+      "action": "submit",
+      "at": "2027-01-02T08:36:06Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "0cbe86fe735346c6fc51b216afcbf3b084ef6f0884888be8d9950eca9e4187cc",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
