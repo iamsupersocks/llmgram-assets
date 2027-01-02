@@ -23,7 +23,7 @@
     "commercial_use": "yes",
     "signup_required": false,
     "price": "$0",
-    "notes": "Held on 2027-01-01: repository created on 2026-12-30, less than 3 days old. MIT; retain the copyright and license notice when redistributing."
+    "notes": "MIT; retain the copyright and license notice when redistributing."
   },
   "procedure": [
     "Clone https://github.com/zhast/subscription-calendar and open Demo/CalendarDemo.xcodeproj in Xcode with Swift 6.2 or later.",
@@ -55,7 +55,7 @@
   ],
   "verdict": {
     "score": 6,
-    "why": "Polished reusable MIT-licensed iOS interface component, but the repository was created on 2026-12-30."
+    "why": "Polished reusable MIT-licensed iOS interface component with a runnable demo; repository is more than 72 hours old."
   },
   "image": {
     "url": "https://raw.githubusercontent.com/zhast/subscription-calendar/main/Docs/light.png",
@@ -63,7 +63,7 @@
     "credit": "zhast"
   },
   "verification": {
-    "checked_at": "2027-01-01T08:34:35Z",
+    "checked_at": "2027-01-02T08:37:22Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -83,12 +83,12 @@
       "detail": "image/png, 246278 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2027-01-01T08:34:35Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2027-01-01T08:34:35Z",
+  "updated_at": "2027-01-02T08:37:22Z",
   "history": [
     {
       "operation_id": "422f335a-ba1d-43f0-8c88-3c8c8638d9f9",
@@ -98,6 +98,15 @@
       "payload_sha256": "384382e9ba4706c6d258d82159658dc8626058c790d6746d0d680fb4e447d8db",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "a6845c10-79d8-44ae-8b78-aa0fa2a4e040",
+      "action": "update",
+      "at": "2027-01-02T08:37:22Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "0dcf91aa4073c85e368aa3bde023f178153b808af4b3df0caad3d742c68798b3",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
