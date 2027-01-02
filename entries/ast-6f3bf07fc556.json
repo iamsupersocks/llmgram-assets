@@ -1,0 +1,98 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-6f3bf07fc556",
+  "name": "ZOZO Contact Solver (PPF)",
+  "summary": "Physics simulation engine for cloth, solids, rods, rigid bodies and sand, with collision handling. Usable through a Blender add-on or JupyterLab.",
+  "category": "simulation",
+  "tags": [
+    "physics",
+    "blender",
+    "cloth",
+    "simulation"
+  ],
+  "publisher": {
+    "name": "st-tech",
+    "url": "https://github.com/st-tech"
+  },
+  "resource_url": "https://github.com/st-tech/ppf-contact-solver",
+  "download_url": "https://github.com/st-tech/ppf-contact-solver/releases",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/st-tech/ppf-contact-solver/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Solver engine is Apache 2.0 and allows commercial and proprietary use. The Blender add-on is GPL-3.0-or-later. Optional rented cloud compute costs extra."
+  },
+  "procedure": [
+    "Download the solver engine for your platform from the GitHub releases, following the README.",
+    "Set up the Blender add-on or the JupyterLab frontend.",
+    "Load or create a scene and run the physics simulation."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "Blender",
+      "Python",
+      "JupyterLab",
+      "Docker"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/VibeDevHQ/status/2139075100083175760",
+    "author": "@VibeDevHQ",
+    "published_at": "2027-01-01T19:03:40Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Widely used open-source physics solver that originally came from ZOZO's internal tools."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/st-tech/ppf-contact-solver/main/asset/image/teaser-image.jpg",
+    "alt": "Physics simulation preview from ZOZO Contact Solver",
+    "credit": "st-tech"
+  },
+  "verification": {
+    "checked_at": "2027-01-02T08:35:47Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 410153 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2027-01-02T08:35:47Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2027-01-02T08:35:47Z",
+  "history": [
+    {
+      "operation_id": "4494acd5-9099-42d3-a9e7-008d083c3d01",
+      "action": "submit",
+      "at": "2027-01-02T08:35:47Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "d0c8300a767055bba35cda34553b71a30f9a1e279556fcaa60cd005a6369f436",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
