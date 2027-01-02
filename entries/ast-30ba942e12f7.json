@@ -1,0 +1,96 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-30ba942e12f7",
+  "name": "BAMANG 288 Free Pixel Art Post-Apocalyptic Items",
+  "summary": "Set of 288 post-apocalyptic inventory item icons in a consistent 16-bit pixel art style, organized into 24 themes. Each icon is a transparent 384×384 PNG.",
+  "category": "icons-ui",
+  "tags": [
+    "pixel-art",
+    "icons",
+    "post-apocalyptic",
+    "cc0"
+  ],
+  "publisher": {
+    "name": "BAMANG",
+    "url": "https://bamang.itch.io/"
+  },
+  "resource_url": "https://bamang.itch.io/288-free-pixel-art-post-apocalyptic-items-24-themes-384px-transparent-png",
+  "download_url": "https://bamang.itch.io/288-free-pixel-art-post-apocalyptic-items-24-themes-384px-transparent-png",
+  "access": {
+    "model": "free",
+    "license": "CC0-1.0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0 (name your own price; payment optional)",
+    "notes": "Publisher page states CC0 1.0, commercial use allowed and no attribution required. Publisher discloses AI-assisted graphics."
+  },
+  "procedure": [
+    "Open the publisher's itch.io page and click Download Now.",
+    "Choose the free download without paying, or optionally contribute.",
+    "Download pixel-wasteland-items-288-free-v1.0.zip and extract the PNG files."
+  ],
+  "stats": {
+    "count": "288 icons in 24 themes",
+    "size": "22 MB",
+    "formats": [
+      "PNG",
+      "ZIP"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/qiyedaqiqiyee6n/status/2139251807109136511",
+    "author": "@qiyedaqiqiyee6n",
+    "published_at": "2027-01-02T06:45:50Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Consistent, ready-to-use CC0 icon pack with free download and no attribution requirement."
+  },
+  "image": {
+    "url": "https://img.itch.zone/aW1nLzM1NzgxODc1LmdpZg==/original/yQcY1U.gif",
+    "alt": "Preview of BAMANG post-apocalyptic pixel art item icons",
+    "credit": "BAMANG"
+  },
+  "verification": {
+    "checked_at": "2027-01-02T08:36:00Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/gif, 611095 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2027-01-02T08:36:00Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2027-01-02T08:36:00Z",
+  "history": [
+    {
+      "operation_id": "054ed351-2204-44fd-ae41-3e3ffb809d90",
+      "action": "submit",
+      "at": "2027-01-02T08:36:00Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "73d2e1f6269f5e0c7bac71437783c0b1ff7c87eef7a630c64d3922db1fcf86e0",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
