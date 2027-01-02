@@ -1,0 +1,100 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-529e1bcd56b2",
+  "name": "Rare-Works game-assets",
+  "summary": "MCP server and command-line tool that finds free game art across multiple asset libraries and places it into a game project, recording each asset's license and required credits.",
+  "category": "tools",
+  "tags": [
+    "game-assets",
+    "mcp",
+    "cc0",
+    "asset-search"
+  ],
+  "publisher": {
+    "name": "Rare-Works",
+    "url": "https://github.com/Rare-Works"
+  },
+  "resource_url": "https://github.com/Rare-Works/game-assets",
+  "download_url": "https://github.com/Rare-Works/game-assets/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/Rare-Works/game-assets/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "The tool is MIT. Downloaded art retains the license of its original source: CC0 by default, with CC-BY assets available when enabled. Some sources require optional API keys."
+  },
+  "procedure": [
+    "Install uv, which provides the uvx command.",
+    "For Claude Code, run: claude mcp add game-assets -- uvx game-assets@latest. Alternatively use the command line directly.",
+    "Ask the agent to find and place assets, or search with: uvx game-assets search \"barrel\" --kind model.",
+    "Check game-assets.json and ASSET_CREDITS.md for the licenses of placed assets."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "Python",
+      "MCP",
+      "CLI",
+      "GLB",
+      "PNG"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/VibeDevHQ/status/2138965604371747154",
+    "author": "@VibeDevHQ",
+    "published_at": "2027-01-01T11:48:34Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Useful unified search for free game assets, with license tracking and a CC0-first default."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/Rare-Works/game-assets/main/docs/demo.gif",
+    "alt": "Demonstration of the Rare-Works game-assets tool",
+    "credit": "Rare-Works"
+  },
+  "verification": {
+    "checked_at": "2027-01-02T08:36:12Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/gif, 1083952 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2027-01-02T08:36:12Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2027-01-02T08:36:12Z",
+  "history": [
+    {
+      "operation_id": "70e0cef4-029a-4378-a2c2-c90049982c7c",
+      "action": "submit",
+      "at": "2027-01-02T08:36:12Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "9bfd7102f49882e027e83f2fc0c7b4a70ce4639364170d30908c1f25d927fc4e",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
