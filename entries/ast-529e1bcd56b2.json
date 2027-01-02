@@ -60,7 +60,7 @@
     "credit": "Rare-Works"
   },
   "verification": {
-    "checked_at": "2027-01-02T08:36:12Z",
+    "checked_at": "2027-01-02T08:37:17Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -80,12 +80,12 @@
       "detail": "image/gif, 1083952 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2027-01-02T08:36:12Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2027-01-02T08:36:12Z",
+  "updated_at": "2027-01-02T08:37:17Z",
   "history": [
     {
       "operation_id": "70e0cef4-029a-4378-a2c2-c90049982c7c",
@@ -95,6 +95,15 @@
       "payload_sha256": "9bfd7102f49882e027e83f2fc0c7b4a70ce4639364170d30908c1f25d927fc4e",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "3891f233-f688-4cb7-8b6b-33dbf2ca169a",
+      "action": "update",
+      "at": "2027-01-02T08:37:17Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "4cea68365084a0a771f95fee0aeb5c4143e0c4916a081d76550bf471859c7e77",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
