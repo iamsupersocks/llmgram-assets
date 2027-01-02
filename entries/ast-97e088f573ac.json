@@ -23,7 +23,7 @@
     "commercial_use": "yes",
     "signup_required": false,
     "price": "$0",
-    "notes": "Held on 2026-12-31: repository created on 2026-12-29, less than 3 days old. MIT; retain the copyright and license notice when redistributing. Offline example needs no GPU or API key; real model runs may incur compute or API costs."
+    "notes": "MIT; retain the copyright and license notice when redistributing. Offline example needs no GPU or API key; real model runs may incur compute or API costs."
   },
   "procedure": [
     "On Linux with Python 3.12+, stable Rust and a C compiler, clone https://github.com/matt-quant-heads-io/spool.",
@@ -51,7 +51,7 @@
   "related_sources": [],
   "verdict": {
     "score": 6,
-    "why": "Useful MIT-licensed research tool, but the repository was created on 2026-12-29."
+    "why": "Useful MIT-licensed research tool; repository is more than 72 hours old."
   },
   "image": {
     "url": "https://raw.githubusercontent.com/matt-quant-heads-io/spool/HEAD/docs/chat.png",
@@ -59,7 +59,7 @@
     "credit": "matt-quant-heads-io"
   },
   "verification": {
-    "checked_at": "2026-12-31T08:38:02Z",
+    "checked_at": "2027-01-02T08:37:34Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -79,12 +79,12 @@
       "detail": "image/png, 160004 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2026-12-31T08:38:02Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2026-12-31T08:38:02Z",
+  "updated_at": "2027-01-02T08:37:34Z",
   "history": [
     {
       "operation_id": "415a4a04-c8f6-4cf7-bd06-813785881cef",
@@ -94,6 +94,15 @@
       "payload_sha256": "2dfa87907a9062ddd60b75cbee24a89e6c675373b531b624ebe59b3f530ef8d0",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "6b319d90-f9bc-48be-b355-1aa8d844562c",
+      "action": "update",
+      "at": "2027-01-02T08:37:34Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "737df2b8f79a3f65d37f5fca9eef167f87a1b1ae3813236fcaf1f97587e18731",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
