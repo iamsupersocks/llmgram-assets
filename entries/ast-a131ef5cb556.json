@@ -1,0 +1,97 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-a131ef5cb556",
+  "name": "Godot Engine",
+  "summary": "Cross-platform game engine with a unified editor for 2D and 3D games. Exports to desktop, mobile and web platforms without royalties.",
+  "category": "tools",
+  "tags": [
+    "game-engine",
+    "2d",
+    "3d",
+    "gamedev"
+  ],
+  "publisher": {
+    "name": "Godot Foundation",
+    "url": "https://godotengine.org/"
+  },
+  "resource_url": "https://github.com/godotengine/godot",
+  "download_url": "https://godotengine.org/download/",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/godotengine/godot/blob/master/LICENSE.txt",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Completely free and open source under MIT, with no royalties. Games made with Godot remain the property of their creators. Third-party components retain their own licenses."
+  },
+  "procedure": [
+    "Open the official Godot download page.",
+    "Download the version for Linux, macOS or Windows and extract it if needed.",
+    "Launch Godot and create a 2D or 3D project."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "GDScript",
+      "C#",
+      "C++"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/AKhomssi/status/2138990217918833059",
+    "author": "@AKhomssi",
+    "published_at": "2027-01-01T13:26:23Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 9,
+    "why": "Mature, fully free game engine with desktop downloads and no royalty requirements."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/godotengine/godot-design/master/screenshots/editor_tps_demo_1920x1080.jpg",
+    "alt": "Godot editor showing a third-person 3D game demo",
+    "credit": "Godot Engine"
+  },
+  "verification": {
+    "checked_at": "2027-01-02T08:35:54Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/jpg, 588954 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2027-01-02T08:35:54Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2027-01-02T08:35:54Z",
+  "history": [
+    {
+      "operation_id": "d462aba4-1c3b-4f3f-b6b7-e5de19a9c6d7",
+      "action": "submit",
+      "at": "2027-01-02T08:35:54Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "724ec052f50c0d734face706c3e853edd50bdc48940d7e245da0392e79fa6750",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
