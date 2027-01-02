@@ -1,0 +1,97 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-ce08cd1dd9ab",
+  "name": "threepipe",
+  "summary": "Browser-based 3D toolkit built on three.js for creating interactive viewers, editors and rendered web scenes. Includes an online editor and examples.",
+  "category": "tools",
+  "tags": [
+    "3d",
+    "threejs",
+    "webgl",
+    "viewer"
+  ],
+  "publisher": {
+    "name": "repalash",
+    "url": "https://github.com/repalash"
+  },
+  "resource_url": "https://github.com/repalash/threepipe",
+  "download_url": "https://github.com/repalash/threepipe/archive/refs/heads/master.zip",
+  "access": {
+    "model": "open-source",
+    "license": "Apache-2.0",
+    "license_url": "https://github.com/repalash/threepipe/blob/master/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Apache 2.0 for the core and main packages, free for commercial use. The @threepipe/plugin-svg-renderer package is GPL-3.0. Third-party assets in the cloud catalog have their own licenses; optional cloud services are separate."
+  },
+  "procedure": [
+    "Install the library with npm install threepipe, or download the GitHub repository.",
+    "Import ThreeViewer and the plugins needed for the scene.",
+    "Load 3D models into the viewer in a WebGL 2 browser."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "TypeScript",
+      "JavaScript",
+      "WebGL"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/repalash/status/2138996413229076966",
+    "author": "@repalash",
+    "published_at": "2027-01-01T13:51:00Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 8,
+    "why": "Established and actively developed browser 3D toolkit with a permissive core license."
+  },
+  "image": {
+    "url": "https://files.threepipe.org/a/25c2193c368224d2/scenes.webp",
+    "alt": "3D scenes rendered with threepipe",
+    "credit": "repalash"
+  },
+  "verification": {
+    "checked_at": "2027-01-02T08:35:35Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": true,
+    "image": {
+      "ok": true,
+      "status": 200,
+      "detail": "image/webp, 214256 bytes"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2027-01-02T08:35:35Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2027-01-02T08:35:35Z",
+  "history": [
+    {
+      "operation_id": "7470c4b6-6ac1-406e-aa79-8822e0e1688d",
+      "action": "submit",
+      "at": "2027-01-02T08:35:35Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "42b0ad7d2ef783adc784dff144a0cae8bd925fd77c2169fd35bb83380bc1dc16",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
