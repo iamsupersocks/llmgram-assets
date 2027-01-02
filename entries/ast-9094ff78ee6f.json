@@ -1,0 +1,97 @@
+{
+  "schema_version": "llmgram-asset/v1",
+  "id": "ast-9094ff78ee6f",
+  "name": "Wet Pixels",
+  "summary": "AI agent skill for creating pixel art and exporting sprite sheets, with dynamic lighting, weather and time-of-day effects for pixel art scenes in Godot.",
+  "category": "tools",
+  "tags": [
+    "pixel-art",
+    "sprites",
+    "godot",
+    "agent-skills"
+  ],
+  "publisher": {
+    "name": "DeadInternetStudios",
+    "url": "https://github.com/DeadInternetStudios"
+  },
+  "resource_url": "https://github.com/DeadInternetStudios/wet-pixels",
+  "download_url": "https://github.com/DeadInternetStudios/wet-pixels/archive/refs/heads/main.zip",
+  "access": {
+    "model": "open-source",
+    "license": "MIT",
+    "license_url": "https://github.com/DeadInternetStudios/wet-pixels/blob/main/LICENSE",
+    "commercial_use": "yes",
+    "signup_required": false,
+    "price": "$0",
+    "notes": "Held on 2027-01-02: repository created on 2026-12-30T17:21:59Z, less than 72 hours old. Alpha software. Code is MIT; artwork and third-party components are listed in NOTICE.md."
+  },
+  "procedure": [
+    "Download the repository or point a coding agent to the GitHub page.",
+    "Install the Wet Pixels skill following docs/install.md and run the health check.",
+    "Use the /pixel command, or $pixel in Codex, to create and export sprites."
+  ],
+  "stats": {
+    "count": "",
+    "size": "",
+    "formats": [
+      "Godot",
+      "PNG",
+      "Markdown"
+    ],
+    "cadence": ""
+  },
+  "source": {
+    "url": "https://x.com/wpggx/status/2139109582228406323",
+    "author": "@wpggx",
+    "published_at": "2027-01-01T21:20:41Z",
+    "kind": "x_post"
+  },
+  "related_sources": [],
+  "verdict": {
+    "score": 7,
+    "why": "Widely noticed pixel art tool under MIT, but the repository is less than 72 hours old and the software is in alpha."
+  },
+  "image": {
+    "url": "https://raw.githubusercontent.com/DeadInternetStudios/wet-pixels/main/launch/last-train.webp",
+    "alt": "Wet Pixels pixel art scene showing a train station",
+    "credit": "DeadInternetStudios"
+  },
+  "verification": {
+    "checked_at": "2027-01-02T08:36:18Z",
+    "resource_ok": true,
+    "resource": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "download_ok": true,
+    "download": {
+      "ok": true,
+      "status": 200,
+      "detail": "reachable"
+    },
+    "image_ok": false,
+    "image": {
+      "ok": false,
+      "status": 200,
+      "detail": "too large"
+    }
+  },
+  "hold": true,
+  "status": "candidate",
+  "flags": [],
+  "added_at": "2027-01-02T08:36:18Z",
+  "added_by": "oauth:Cursor",
+  "updated_at": "2027-01-02T08:36:18Z",
+  "history": [
+    {
+      "operation_id": "ed11f44d-4d42-4dc5-bf5d-7255f7368f9b",
+      "action": "submit",
+      "at": "2027-01-02T08:36:18Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "e08c05bb42f8aaa22d50ac7d461253ac4bec3a816e5dad57a08212d35bdf00d0",
+      "result": "created",
+      "status": "candidate"
+    }
+  ]
+}
