@@ -57,7 +57,7 @@
     "credit": "Godot Engine"
   },
   "verification": {
-    "checked_at": "2027-01-02T08:35:54Z",
+    "checked_at": "2027-01-02T08:37:00Z",
     "resource_ok": true,
     "resource": {
       "ok": true,
@@ -77,12 +77,12 @@
       "detail": "image/jpg, 588954 bytes"
     }
   },
-  "hold": true,
-  "status": "candidate",
+  "hold": false,
+  "status": "published",
   "flags": [],
   "added_at": "2027-01-02T08:35:54Z",
   "added_by": "oauth:Cursor",
-  "updated_at": "2027-01-02T08:35:54Z",
+  "updated_at": "2027-01-02T08:37:00Z",
   "history": [
     {
       "operation_id": "d462aba4-1c3b-4f3f-b6b7-e5de19a9c6d7",
@@ -92,6 +92,15 @@
       "payload_sha256": "724ec052f50c0d734face706c3e853edd50bdc48940d7e245da0392e79fa6750",
       "result": "created",
       "status": "candidate"
+    },
+    {
+      "operation_id": "bef194f9-d10a-4f90-aa5a-abe48a7fa4f2",
+      "action": "update",
+      "at": "2027-01-02T08:37:00Z",
+      "actor": "oauth:Cursor",
+      "payload_sha256": "4be00fa626b227ba18b4a36f9207795266e096391eb06f595543453e1ead495c",
+      "result": "updated",
+      "status": "published"
     }
   ]
 }
